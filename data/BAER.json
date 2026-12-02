@@ -1,20 +1,20 @@
 {
   "ticker": "BAER",
   "name": "Bridger Aerospace Group Holding",
-  "price": 0.35,
-  "updated": "2026-12-01T10:09:32.326981+00:00",
-  "as_of_date": "2026-11-30",
-  "score": 40,
+  "price": 0.28,
+  "updated": "2026-12-02T17:00:43.898627+00:00",
+  "as_of_date": "2026-12-01",
+  "score": 24,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 13.5,
+      "volume_diff_pct_3m": 12.1,
       "volume_trend_pct_3d": -39.7,
       "volume_trend_up": false,
-      "daily_change_pct": 1.1,
+      "daily_change_pct": 1.8,
       "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,69 +22,62 @@
     },
     "2_fundamentals": {
       "status": "warn",
-      "upside_pct": 163.4,
+      "upside_pct": 229.7,
       "forward_pe": null,
       "peg": null
     },
     "3_divergence_gate": {
-      "status": "neutral",
+      "status": "fail",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.03,
-      "macd_hist_change": 0.001,
+      "macd_hist": 0.025,
+      "macd_hist_change": -0.005,
       "divergence_present": false,
-      "gap_days": 7,
+      "gap_days": 9,
       "signal_fresh": null,
       "divergence_quality": null,
-      "rsi_improvement": 8.8
+      "rsi_improvement": 18.0
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 49.4,
-      "rsi_zscore_1y": 0.43,
-      "zscore_quality": 0.192,
+      "rsi": 41.2,
+      "rsi_zscore_1y": -0.09,
+      "zscore_quality": 0.322,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "pass",
+      "status": "fail",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
-      "long_lower_wick": true,
-      "wick_days_ago": 8,
-      "adx_reference": 36.6,
-      "volume_confirmed": true,
-      "trigger_day_volume": 10942500,
-      "avg_volume_divergence_window": 3376662,
-      "order_block": {
-        "low": 0.16,
-        "high": 0.19,
-        "strong": false,
-        "breach": false,
-        "trigger_day_idx": 243,
-        "gap_confirmed": true
-      }
+      "long_lower_wick": false,
+      "wick_days_ago": null,
+      "adx_reference": 34.7,
+      "volume_confirmed": false,
+      "trigger_day_volume": null,
+      "avg_volume_divergence_window": null,
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 27.9,
-  "score_addon": 41,
+  "entry_atr_stop_pct": 35.4,
+  "score_addon": 11,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 13.5,
+      "volume_diff_pct_3m": 12.1,
       "volume_trend_pct_3d": -39.7,
       "volume_trend_up": false,
-      "daily_change_pct": 1.1,
+      "daily_change_pct": 1.8,
       "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,7 +85,7 @@
     },
     "2_fundamentals": {
       "status": "warn",
-      "upside_pct": 163.4,
+      "upside_pct": 229.7,
       "forward_pe": null,
       "peg": null
     },
@@ -112,20 +105,20 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 49.4,
-      "rsi_zone_quality": 0.376,
+      "rsi": 41.2,
+      "rsi_zone_quality": 0.048,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "pass",
+      "status": "fail",
       "has_reversal_candle": false,
       "reversal_volume_confirmed": false,
-      "wick_present": true,
-      "wick_volume_confirmed": true,
-      "trigger_weight_tier": "wick_volume"
+      "wick_present": false,
+      "wick_volume_confirmed": false,
+      "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 22.9
+      "stop_pct_from_20sma": 5.3
     }
   },
   "sector": "Industrials",
@@ -133,15 +126,15 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 8,
-    "days_since_trend_start": 7,
-    "gain_since_low_pct": 83.2,
-    "divergence_date_index": 242
+    "days_since_divergence": 9,
+    "days_since_trend_start": 8,
+    "gain_since_low_pct": 46.3,
+    "divergence_date_index": 241
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 0.19,
+    "stop_reference_price": 0.28,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

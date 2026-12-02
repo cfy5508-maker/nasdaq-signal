@@ -1,9 +1,9 @@
 {
   "ticker": "NET",
   "name": "Cloudflare, Inc.",
-  "price": 331.75,
-  "updated": "2026-12-01T10:09:22.916661+00:00",
-  "as_of_date": "2026-11-30",
+  "price": 332.5,
+  "updated": "2026-12-02T17:00:34.043205+00:00",
+  "as_of_date": "2026-12-01",
   "score": 18,
   "stages": {
     "1_market_health": {
@@ -11,10 +11,10 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 21.9,
-      "volume_trend_pct_3d": -43.0,
+      "volume_diff_pct_3m": -14.9,
+      "volume_trend_pct_3d": -36.9,
       "volume_trend_up": false,
-      "daily_change_pct": 0.63,
+      "daily_change_pct": 0.84,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 3.5,
-      "forward_pe": 178.04433,
+      "upside_pct": 3.1,
+      "forward_pe": 174.59079,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 3.573,
-      "macd_hist_change": 2.654,
+      "macd_hist": 5.145,
+      "macd_hist_change": 1.572,
       "divergence_present": false,
       "gap_days": 11,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 59.0,
-      "rsi_zscore_1y": 0.64,
-      "zscore_quality": 0.141,
+      "rsi": 59.1,
+      "rsi_zscore_1y": 0.65,
+      "zscore_quality": 0.137,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -58,15 +58,15 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 2,
-      "adx_reference": 15.9,
+      "wick_days_ago": 3,
+      "adx_reference": 15.5,
       "volume_confirmed": false,
       "trigger_day_volume": 2557400,
       "avg_volume_divergence_window": 5094117,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 10.1,
+  "entry_atr_stop_pct": 9.8,
   "score_addon": 29,
   "stages_addon": {
     "1_market_health": {
@@ -74,10 +74,10 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 21.9,
-      "volume_trend_pct_3d": -43.0,
+      "volume_diff_pct_3m": -14.9,
+      "volume_trend_pct_3d": -36.9,
       "volume_trend_up": false,
-      "daily_change_pct": 0.63,
+      "daily_change_pct": 0.84,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 3.5,
-      "forward_pe": 178.04433,
+      "upside_pct": 3.1,
+      "forward_pe": 174.59079,
       "peg": null
     },
     "3_pullback_gate": {
@@ -99,14 +99,14 @@
       "near_ma_count": 0,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
-      "was_above_40_recently": false,
+      "was_above_40_recently": true,
       "is_jeong_baeyeol": false,
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 59.0,
-      "rsi_zone_quality": 0.759,
+      "rsi": 59.1,
+      "rsi_zone_quality": 0.766,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 12.5
+      "stop_pct_from_20sma": 11.7
     }
   },
   "sector": "Technology",
@@ -127,10 +127,10 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_trend_start": 5,
-    "divergence_date_index": 230,
-    "price_vs_low_pct": 18.2
+    "phase": "ongoing",
+    "days_since_trend_start": 6,
+    "divergence_date_index": 229,
+    "price_vs_low_pct": 18.5
   },
   "pullback_stop_signal": {
     "stop_reference_price": 274.96,

@@ -1,20 +1,20 @@
 {
   "ticker": "PG",
   "name": "Procter & Gamble Company (The)",
-  "price": 172.96,
-  "updated": "2026-12-01T10:09:45.808127+00:00",
-  "as_of_date": "2026-11-30",
-  "score": 16,
+  "price": 172.02,
+  "updated": "2026-12-02T17:00:57.793340+00:00",
+  "as_of_date": "2026-12-01",
+  "score": 17,
   "stages": {
     "1_market_health": {
       "status": "fail",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -42.6,
-      "volume_trend_pct_3d": -35.7,
+      "volume_diff_pct_3m": -39.9,
+      "volume_trend_pct_3d": -49.9,
       "volume_trend_up": false,
-      "daily_change_pct": -0.03,
+      "daily_change_pct": 0.34,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,20 +22,20 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 2.5,
-      "forward_pe": 23.276972,
-      "peg": 6.6
+      "upside_pct": 3.0,
+      "forward_pe": 23.392036,
+      "peg": 6.59
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 4,
+      "retest_days_ago": 5,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.207,
-      "macd_hist_change": -0.015,
+      "macd_hist": -0.302,
+      "macd_hist_change": -0.095,
       "divergence_present": true,
       "gap_days": null,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 66.4,
-      "rsi_zscore_1y": 1.21,
-      "zscore_quality": 0.0,
+      "rsi": 63.4,
+      "rsi_zscore_1y": 0.92,
+      "zscore_quality": 0.02,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 36.4,
+      "adx_reference": 35.4,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,23 +68,23 @@
         "high": 169.6,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 247,
+        "trigger_day_idx": 246,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 2.6,
-  "score_addon": 34,
+  "entry_atr_stop_pct": 2.5,
+  "score_addon": 33,
   "stages_addon": {
     "1_market_health": {
       "status": "fail",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -42.6,
-      "volume_trend_pct_3d": -35.7,
+      "volume_diff_pct_3m": -39.9,
+      "volume_trend_pct_3d": -49.9,
       "volume_trend_up": false,
-      "daily_change_pct": -0.03,
+      "daily_change_pct": 0.34,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 2.5,
-      "forward_pe": 23.276972,
-      "peg": 6.6
+      "upside_pct": 3.0,
+      "forward_pe": 23.392036,
+      "peg": 6.59
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 66.4,
-      "rsi_zone_quality": 1.0,
+      "rsi": 63.4,
+      "rsi_zone_quality": 0.935,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.3
+      "stop_pct_from_20sma": 1.5
     }
   },
   "sector": "Consumer Defensive",

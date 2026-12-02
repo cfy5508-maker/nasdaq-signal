@@ -1,20 +1,20 @@
 {
   "ticker": "VST",
   "name": "Vistra Corp.",
-  "price": 126.87,
-  "updated": "2026-12-01T10:09:15.006195+00:00",
-  "as_of_date": "2026-11-30",
-  "score": 50,
+  "price": 131.01,
+  "updated": "2026-12-02T17:00:25.587075+00:00",
+  "as_of_date": "2026-12-01",
+  "score": 45,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 21.9,
-      "volume_trend_pct_3d": -43.0,
+      "volume_diff_pct_3m": -14.9,
+      "volume_trend_pct_3d": -36.9,
       "volume_trend_up": false,
-      "daily_change_pct": 0.63,
+      "daily_change_pct": 0.84,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,9 +22,9 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 55.3,
-      "forward_pe": 13.005451,
-      "peg": 1.51
+      "upside_pct": 50.4,
+      "forward_pe": 13.7960415,
+      "peg": 1.57
     },
     "3_divergence_gate": {
       "status": "neutral",
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.271,
-      "macd_hist_change": 0.483,
+      "macd_hist": 0.87,
+      "macd_hist_change": 0.6,
       "divergence_present": false,
       "gap_days": 11,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 46.8,
-      "rsi_zscore_1y": -0.15,
-      "zscore_quality": 0.288,
+      "rsi": 50.5,
+      "rsi_zscore_1y": 0.34,
+      "zscore_quality": 0.165,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 21.9,
+      "adx_reference": 21.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,23 +68,23 @@
         "high": 121.72,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 245,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 8.2,
-  "score_addon": 25,
+  "entry_atr_stop_pct": 7.8,
+  "score_addon": 27,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 21.9,
-      "volume_trend_pct_3d": -43.0,
+      "volume_diff_pct_3m": -14.9,
+      "volume_trend_pct_3d": -36.9,
       "volume_trend_up": false,
-      "daily_change_pct": 0.63,
+      "daily_change_pct": 0.84,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 55.3,
-      "forward_pe": 13.005451,
-      "peg": 1.51
+      "upside_pct": 50.4,
+      "forward_pe": 13.7960415,
+      "peg": 1.57
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -111,9 +111,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "fail",
-      "rsi": 46.8,
-      "rsi_zone_quality": 0.27,
+      "status": "warn",
+      "rsi": 50.5,
+      "rsi_zone_quality": 0.42,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.1
+      "stop_pct_from_20sma": 3.4
     }
   },
   "sector": "Utilities",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 5,
-    "days_since_trend_start": 4,
-    "gain_since_low_pct": 10.1,
-    "divergence_date_index": 245
+    "days_since_divergence": 6,
+    "days_since_trend_start": 5,
+    "gain_since_low_pct": 13.7,
+    "divergence_date_index": 244
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
