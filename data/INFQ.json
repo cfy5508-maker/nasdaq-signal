@@ -1,20 +1,20 @@
 {
   "ticker": "INFQ",
   "name": "Infleqtion, Inc.",
-  "price": 8.06,
-  "updated": "2026-12-02T17:00:23.600709+00:00",
-  "as_of_date": "2026-12-01",
-  "score": 41,
+  "price": 10.11,
+  "updated": "2026-12-03T21:08:46.803590+00:00",
+  "as_of_date": "2026-12-03",
+  "score": 35,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 125.1,
-      "forward_pe": -27.307617,
+      "upside_pct": 79.5,
+      "forward_pe": -32.192326,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.095,
-      "macd_hist_change": 0.096,
+      "macd_hist": 0.367,
+      "macd_hist_change": 0.138,
       "divergence_present": false,
       "gap_days": 25,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 48.9,
-      "rsi_zscore_1y": 0.23,
-      "zscore_quality": 0.242,
+      "rsi": 62.1,
+      "rsi_zscore_1y": 1.42,
+      "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,25 +59,25 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 29.7,
+      "adx_reference": 27.8,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 14.4,
-  "score_addon": 26,
+  "entry_atr_stop_pct": 12.7,
+  "score_addon": 36,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 125.1,
-      "forward_pe": -27.307617,
+      "upside_pct": 79.5,
+      "forward_pe": -32.192326,
       "peg": null
     },
     "3_pullback_gate": {
@@ -98,15 +98,15 @@
       "near_sma200": false,
       "near_ma_count": 0,
       "ma_converged_ignored": false,
-      "was_above_20_recently": false,
-      "was_above_40_recently": false,
+      "was_above_20_recently": true,
+      "was_above_40_recently": true,
       "is_jeong_baeyeol": false,
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "fail",
-      "rsi": 48.9,
-      "rsi_zone_quality": 0.354,
+      "status": "pass",
+      "rsi": 62.1,
+      "rsi_zone_quality": 0.883,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.2
+      "stop_pct_from_20sma": 20.9
     }
   },
   "sector": "Technology",
@@ -126,9 +126,9 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 7,
-    "days_since_trend_start": 0,
-    "gain_since_low_pct": 10.4,
+    "days_since_divergence": 9,
+    "days_since_trend_start": 2,
+    "gain_since_low_pct": 38.5,
     "divergence_date_index": 192
   },
   "divergence_invalidated_signal": null,

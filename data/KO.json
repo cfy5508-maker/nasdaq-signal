@@ -1,30 +1,30 @@
 {
   "ticker": "KO",
   "name": "Coca-Cola Company (The)",
-  "price": 93.98,
-  "updated": "2026-12-02T17:01:16.301101+00:00",
-  "as_of_date": "2026-12-01",
-  "score": 31,
+  "price": 94.83,
+  "updated": "2026-12-03T21:09:28.441989+00:00",
+  "as_of_date": "2026-12-03",
+  "score": 29,
   "stages": {
     "1_market_health": {
-      "status": "fail",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -39.9,
-      "volume_trend_pct_3d": -49.9,
+      "volume_diff_pct_3m": -43.8,
+      "volume_trend_pct_3d": -33.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.34,
+      "daily_change_pct": -0.17,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
-      "dead_cross_recent": true
+      "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 6.2,
-      "forward_pe": 27.006147,
-      "peg": 2.62
+      "upside_pct": 5.3,
+      "forward_pe": 26.836351,
+      "peg": 2.58
     },
     "3_divergence_gate": {
       "status": "warn",
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.526,
-      "macd_hist_change": -0.145,
+      "macd_hist": -0.553,
+      "macd_hist_change": 0.01,
       "divergence_present": true,
       "gap_days": 24,
-      "signal_fresh": true,
+      "signal_fresh": false,
       "divergence_quality": 0.503,
       "rsi_improvement": -7.7
     },
     "4_zscore": {
-      "status": "warn",
-      "rsi": 45.5,
-      "rsi_zscore_1y": -1.1,
-      "zscore_quality": 0.525,
+      "status": "fail",
+      "rsi": 49.2,
+      "rsi_zscore_1y": -0.75,
+      "zscore_quality": 0.438,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -56,56 +56,56 @@
       "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
-      "morning_star": false,
+      "morning_star": true,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 21.2,
+      "adx_reference": 20.3,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 2.9,
-  "score_addon": 38,
+  "entry_atr_stop_pct": 2.8,
+  "score_addon": 31,
   "stages_addon": {
     "1_market_health": {
-      "status": "fail",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -39.9,
-      "volume_trend_pct_3d": -49.9,
+      "volume_diff_pct_3m": -43.8,
+      "volume_trend_pct_3d": -33.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.34,
+      "daily_change_pct": -0.17,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
-      "dead_cross_recent": true
+      "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 6.2,
-      "forward_pe": 27.006147,
-      "peg": 2.62
+      "upside_pct": 5.3,
+      "forward_pe": 26.836351,
+      "peg": 2.58
     },
     "3_pullback_gate": {
       "status": "pass",
-      "near_sma20": true,
+      "near_sma20": false,
       "near_sma40": true,
-      "near_sma60": true,
+      "near_sma60": false,
       "near_sma120": false,
       "near_sma200": false,
-      "near_ma_count": 2,
+      "near_ma_count": 1,
       "ma_converged_ignored": false,
-      "was_above_20_recently": true,
+      "was_above_20_recently": false,
       "was_above_40_recently": true,
       "is_jeong_baeyeol": true,
-      "ma_spread_widening": true
+      "ma_spread_widening": false
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 45.5,
+      "rsi": 49.2,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": true
     },
@@ -118,11 +118,11 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.5
+      "stop_pct_from_20sma": 1.6
     }
   },
   "sector": "Consumer Defensive",
-  "sector_relative_strength_up": true,
+  "sector_relative_strength_up": false,
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

@@ -1,41 +1,41 @@
 {
   "ticker": "CVX",
   "name": "Chevron Corporation",
-  "price": 213.61,
-  "updated": "2026-12-02T17:01:12.754769+00:00",
-  "as_of_date": "2026-12-01",
+  "price": 212.34,
+  "updated": "2026-12-03T21:09:25.642811+00:00",
+  "as_of_date": "2026-12-03",
   "score": 60,
   "stages": {
     "1_market_health": {
-      "status": "fail",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -39.9,
-      "volume_trend_pct_3d": -49.9,
+      "volume_diff_pct_3m": -43.8,
+      "volume_trend_pct_3d": -33.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.34,
+      "daily_change_pct": -0.17,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
-      "dead_cross_recent": true
+      "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 13.4,
-      "forward_pe": 13.16712,
-      "peg": 0.73
+      "upside_pct": 14.1,
+      "forward_pe": 12.883388,
+      "peg": 0.74
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 3,
+      "retest_days_ago": 5,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.107,
-      "macd_hist_change": 0.286,
+      "macd_hist": 0.406,
+      "macd_hist_change": -0.021,
       "divergence_present": true,
       "gap_days": 7,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 50.6,
-      "rsi_zscore_1y": -0.55,
-      "zscore_quality": 0.387,
+      "rsi": 48.5,
+      "rsi_zscore_1y": -0.71,
+      "zscore_quality": 0.428,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 19.9,
+      "adx_reference": 18.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,33 +68,33 @@
         "high": 210.95,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 248,
+        "trigger_day_idx": 246,
         "gap_confirmed": true
       }
     }
   },
   "entry_atr_stop_pct": 3.3,
-  "score_addon": 28,
+  "score_addon": 29,
   "stages_addon": {
     "1_market_health": {
-      "status": "fail",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -39.9,
-      "volume_trend_pct_3d": -49.9,
+      "volume_diff_pct_3m": -43.8,
+      "volume_trend_pct_3d": -33.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.34,
+      "daily_change_pct": -0.17,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
-      "dead_cross_recent": true
+      "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 13.4,
-      "forward_pe": 13.16712,
-      "peg": 0.73
+      "upside_pct": 14.1,
+      "forward_pe": 12.883388,
+      "peg": 0.74
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -111,9 +111,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 50.6,
-      "rsi_zone_quality": 0.425,
+      "status": "fail",
+      "rsi": 48.5,
+      "rsi_zone_quality": 0.339,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.8
+      "stop_pct_from_20sma": 0.5
     }
   },
   "sector": "Energy",

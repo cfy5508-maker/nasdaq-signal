@@ -1,20 +1,20 @@
 {
   "ticker": "LLY",
   "name": "Eli Lilly and Company",
-  "price": 1376.94,
-  "updated": "2026-12-02T17:00:44.322486+00:00",
-  "as_of_date": "2026-12-01",
-  "score": 27,
+  "price": 1390.82,
+  "updated": "2026-12-03T21:09:03.070423+00:00",
+  "as_of_date": "2026-12-03",
+  "score": 31,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,20 +22,20 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 7.7,
-      "forward_pe": 27.673948,
-      "peg": 1.25
+      "upside_pct": 6.6,
+      "forward_pe": 27.22966,
+      "peg": 1.26
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 5,
+      "retest_days_ago": 7,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -9.216,
-      "macd_hist_change": -0.465,
+      "macd_hist": -7.027,
+      "macd_hist_change": 0.136,
       "divergence_present": true,
       "gap_days": 10,
       "signal_fresh": false,
@@ -44,47 +44,47 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 52.9,
-      "rsi_zscore_1y": -0.07,
-      "zscore_quality": 0.316,
+      "rsi": 54.5,
+      "rsi_zscore_1y": 0.06,
+      "zscore_quality": 0.286,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "warn",
-      "breakout_confirmed": false,
-      "pattern": null,
-      "days_ago": null,
+      "status": "pass",
+      "breakout_confirmed": true,
+      "pattern": "불리시엔걸핑",
+      "days_ago": 7,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 3,
-      "adx_reference": 28.7,
+      "wick_days_ago": 5,
+      "adx_reference": 27.8,
       "volume_confirmed": false,
-      "trigger_day_volume": 2927400,
+      "trigger_day_volume": 2930600,
       "avg_volume_divergence_window": 2970773,
       "order_block": {
         "low": 1345.11,
         "high": 1364.6,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 244,
         "gap_confirmed": true
       }
     }
   },
   "entry_atr_stop_pct": 4.5,
-  "score_addon": 43,
+  "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,28 +92,28 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 7.7,
-      "forward_pe": 27.673948,
-      "peg": 1.25
+      "upside_pct": 6.6,
+      "forward_pe": 27.22966,
+      "peg": 1.26
     },
     "3_pullback_gate": {
-      "status": "pass",
-      "near_sma20": true,
+      "status": "fail",
+      "near_sma20": false,
       "near_sma40": false,
       "near_sma60": false,
       "near_sma120": false,
       "near_sma200": false,
-      "near_ma_count": 1,
+      "near_ma_count": 0,
       "ma_converged_ignored": false,
-      "was_above_20_recently": true,
+      "was_above_20_recently": false,
       "was_above_40_recently": true,
       "is_jeong_baeyeol": true,
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 52.9,
-      "rsi_zone_quality": 0.516,
+      "rsi": 54.5,
+      "rsi_zone_quality": 0.578,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.5
+      "stop_pct_from_20sma": 0.4
     }
   },
   "sector": "Healthcare",
@@ -133,9 +133,9 @@
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": {
     "active": true,
-    "prior_divergence_date_index": 241,
-    "days_since_prior_divergence": 9,
-    "price_drop_since_pct": 2.7,
+    "prior_divergence_date_index": 239,
+    "days_since_prior_divergence": 11,
+    "price_drop_since_pct": 1.7,
     "rescue_attempted": true
   },
   "downtrend_signal": null,

@@ -1,9 +1,9 @@
 {
   "ticker": "NVDA",
   "name": "NVIDIA Corporation",
-  "price": 156.67,
-  "updated": "2026-12-02T17:01:31.818090+00:00",
-  "as_of_date": "2026-12-01",
+  "price": 150.57,
+  "updated": "2026-12-03T21:09:40.818118+00:00",
+  "as_of_date": "2026-12-03",
   "score": 30,
   "stages": {
     "1_market_health": {
@@ -11,19 +11,19 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 12.1,
-      "volume_trend_pct_3d": -39.7,
+      "volume_diff_pct_3m": -20.3,
+      "volume_trend_pct_3d": -26.5,
       "volume_trend_up": false,
-      "daily_change_pct": 1.8,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.89,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 52.6,
-      "forward_pe": 9.12243,
+      "upside_pct": 58.8,
+      "forward_pe": 9.067598,
       "peg": 0.17
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 1.345,
-      "macd_hist_change": 0.788,
+      "macd_hist": 1.758,
+      "macd_hist_change": 0.149,
       "divergence_present": false,
       "gap_days": 5,
       "signal_fresh": null,
@@ -43,10 +43,10 @@
       "rsi_improvement": -9.8
     },
     "4_zscore": {
-      "status": "fail",
-      "rsi": 41.8,
-      "rsi_zscore_1y": -0.83,
-      "zscore_quality": 0.458,
+      "status": "warn",
+      "rsi": 39.3,
+      "rsi_zscore_1y": -1.04,
+      "zscore_quality": 0.51,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,42 +58,42 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 5,
-      "adx_reference": 45.2,
+      "wick_days_ago": 7,
+      "adx_reference": 43.6,
       "volume_confirmed": true,
       "trigger_day_volume": 782593300,
       "avg_volume_divergence_window": 402125617,
       "order_block": {
-        "low": 125.53,
-        "high": 143.52,
+        "low": 125.33,
+        "high": 143.29,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 245,
+        "trigger_day_idx": 243,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 11.6,
-  "score_addon": 49,
+  "entry_atr_stop_pct": 11.3,
+  "score_addon": 52,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 12.1,
-      "volume_trend_pct_3d": -39.7,
+      "volume_diff_pct_3m": -20.3,
+      "volume_trend_pct_3d": -26.5,
       "volume_trend_up": false,
-      "daily_change_pct": 1.8,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.89,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 52.6,
-      "forward_pe": 9.12243,
+      "upside_pct": 58.8,
+      "forward_pe": 9.067598,
       "peg": 0.17
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 41.8,
-      "rsi_zone_quality": 0.071,
+      "rsi": 39.3,
+      "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.0
+      "stop_pct_from_20sma": 5.6
     }
   },
   "sector": "Technology",
@@ -133,14 +133,14 @@
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": {
     "active": true,
-    "prior_divergence_date_index": 238,
-    "days_since_prior_divergence": 12,
-    "price_drop_since_pct": 5.7,
+    "prior_divergence_date_index": 236,
+    "days_since_prior_divergence": 14,
+    "price_drop_since_pct": 9.3,
     "rescue_attempted": true
   },
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 125.53,
+    "stop_reference_price": 125.33,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

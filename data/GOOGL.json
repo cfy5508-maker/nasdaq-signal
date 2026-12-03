@@ -1,30 +1,30 @@
 {
   "ticker": "GOOGL",
   "name": "Alphabet Inc.",
-  "price": 299.98,
-  "updated": "2026-12-02T17:00:32.425866+00:00",
-  "as_of_date": "2026-12-01",
-  "score": 52,
+  "price": 291.71,
+  "updated": "2026-12-03T21:08:53.602132+00:00",
+  "as_of_date": "2026-12-03",
+  "score": 54,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 12.1,
-      "volume_trend_pct_3d": -39.7,
+      "volume_diff_pct_3m": -20.3,
+      "volume_trend_pct_3d": -26.5,
       "volume_trend_up": false,
-      "daily_change_pct": 1.8,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.89,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 31.5,
-      "forward_pe": 19.156874,
-      "peg": 0.52
+      "upside_pct": 35.2,
+      "forward_pe": 18.933367,
+      "peg": 0.51
     },
     "3_divergence_gate": {
       "status": "neutral",
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 3.474,
-      "macd_hist_change": 1.22,
+      "macd_hist": 3.627,
+      "macd_hist_change": 0.002,
       "divergence_present": false,
       "gap_days": 14,
       "signal_fresh": null,
@@ -44,29 +44,29 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 53.6,
-      "rsi_zscore_1y": 0.31,
-      "zscore_quality": 0.174,
+      "rsi": 49.0,
+      "rsi_zscore_1y": -0.04,
+      "zscore_quality": 0.261,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "해머",
-      "days_ago": 5,
+      "days_ago": 7,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 5,
-      "adx_reference": 20.0,
+      "wick_days_ago": 7,
+      "adx_reference": 17.7,
       "volume_confirmed": true,
       "trigger_day_volume": 44375600,
       "avg_volume_divergence_window": 38967560,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 6.0,
+  "entry_atr_stop_pct": 5.7,
   "score_addon": 47,
   "stages_addon": {
     "1_market_health": {
@@ -74,20 +74,20 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 12.1,
-      "volume_trend_pct_3d": -39.7,
+      "volume_diff_pct_3m": -20.3,
+      "volume_trend_pct_3d": -26.5,
       "volume_trend_up": false,
-      "daily_change_pct": 1.8,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.89,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 31.5,
-      "forward_pe": 19.156874,
-      "peg": 0.52
+      "upside_pct": 35.2,
+      "forward_pe": 18.933367,
+      "peg": 0.51
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -104,9 +104,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 53.6,
-      "rsi_zone_quality": 0.543,
+      "status": "fail",
+      "rsi": 49.0,
+      "rsi_zone_quality": 0.36,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,18 +118,18 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.2
+      "stop_pct_from_20sma": 2.3
     }
   },
   "sector": "Communication Services",
   "sector_relative_strength_up": false,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 13.1,
-    "divergence_date_index": 244
+    "phase": "ongoing",
+    "days_since_divergence": 8,
+    "days_since_trend_start": 7,
+    "gain_since_low_pct": 10.0,
+    "divergence_date_index": 242
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

@@ -1,29 +1,29 @@
 {
   "ticker": "ABSI",
   "name": "Absci Corporation",
-  "price": 10.01,
-  "updated": "2026-12-02T17:00:49.505525+00:00",
-  "as_of_date": "2026-12-01",
-  "score": 56,
+  "price": 10.61,
+  "updated": "2026-12-03T21:09:06.948055+00:00",
+  "as_of_date": "2026-12-03",
+  "score": 52,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 12.1,
-      "volume_trend_pct_3d": -39.7,
+      "volume_diff_pct_3m": -20.3,
+      "volume_trend_pct_3d": -26.5,
       "volume_trend_up": false,
-      "daily_change_pct": 1.8,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.89,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 50.8,
-      "forward_pe": -13.68784,
+      "upside_pct": 43.1,
+      "forward_pe": -13.700752,
       "peg": null
     },
     "3_divergence_gate": {
@@ -31,11 +31,11 @@
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 6,
+      "retest_days_ago": 8,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.146,
-      "macd_hist_change": 0.063,
+      "macd_hist": 0.261,
+      "macd_hist_change": 0.032,
       "divergence_present": true,
       "gap_days": 21,
       "signal_fresh": false,
@@ -44,22 +44,22 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 55.2,
-      "rsi_zscore_1y": 0.12,
-      "zscore_quality": 0.22,
+      "rsi": 58.1,
+      "rsi_zscore_1y": 0.41,
+      "zscore_quality": 0.147,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "불리시엔걸핑",
-      "days_ago": 4,
+      "days_ago": 6,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 5,
-      "adx_reference": 12.2,
+      "wick_days_ago": 7,
+      "adx_reference": 14.0,
       "volume_confirmed": true,
       "trigger_day_volume": 6384400,
       "avg_volume_divergence_window": 4339418,
@@ -68,32 +68,32 @@
         "high": 7.91,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 245,
+        "trigger_day_idx": 243,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 14.6,
-  "score_addon": 58,
+  "entry_atr_stop_pct": 13.8,
+  "score_addon": 64,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 12.1,
-      "volume_trend_pct_3d": -39.7,
+      "volume_diff_pct_3m": -20.3,
+      "volume_trend_pct_3d": -26.5,
       "volume_trend_up": false,
-      "daily_change_pct": 1.8,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.89,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 50.8,
-      "forward_pe": -13.68784,
+      "upside_pct": 43.1,
+      "forward_pe": -13.700752,
       "peg": null
     },
     "3_pullback_gate": {
@@ -106,14 +106,14 @@
       "near_ma_count": 0,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
-      "was_above_40_recently": false,
+      "was_above_40_recently": true,
       "is_jeong_baeyeol": false,
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 55.2,
-      "rsi_zone_quality": 0.606,
+      "rsi": 58.1,
+      "rsi_zone_quality": 0.724,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,18 +125,18 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 8.6
+      "stop_pct_from_20sma": 13.3
     }
   },
   "sector": "Healthcare",
   "sector_relative_strength_up": true,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 11,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 18.5,
-    "divergence_date_index": 239
+    "phase": "ongoing",
+    "days_since_divergence": 13,
+    "days_since_trend_start": 7,
+    "gain_since_low_pct": 25.6,
+    "divergence_date_index": 237
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

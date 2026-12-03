@@ -1,20 +1,20 @@
 {
   "ticker": "AVEX",
   "name": "AEVEX Corp.",
-  "price": 15.38,
-  "updated": "2026-12-02T17:00:15.257430+00:00",
-  "as_of_date": "2026-12-01",
-  "score": 48,
+  "price": 16.71,
+  "updated": "2026-12-03T21:08:40.207242+00:00",
+  "as_of_date": "2026-12-03",
+  "score": 46,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 48.9,
-      "forward_pe": 26.357332,
+      "upside_pct": 37.0,
+      "forward_pe": 27.849997,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.399,
-      "macd_hist_change": 0.099,
+      "macd_hist": 0.552,
+      "macd_hist_change": 0.072,
       "divergence_present": false,
       "gap_days": 11,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 60.7,
-      "rsi_zscore_1y": 1.91,
+      "rsi": 64.9,
+      "rsi_zscore_1y": 2.32,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
@@ -53,31 +53,31 @@
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "해머",
-      "days_ago": 5,
+      "days_ago": 7,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 5,
-      "adx_reference": 18.0,
+      "wick_days_ago": 7,
+      "adx_reference": 18.6,
       "volume_confirmed": false,
       "trigger_day_volume": 1089500,
       "avg_volume_divergence_window": 2025417,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 13.0,
-  "score_addon": 51,
+  "entry_atr_stop_pct": 11.7,
+  "score_addon": 56,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 48.9,
-      "forward_pe": 26.357332,
+      "upside_pct": 37.0,
+      "forward_pe": 27.849997,
       "peg": null
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 60.7,
-      "rsi_zone_quality": 0.827,
+      "rsi": 64.9,
+      "rsi_zone_quality": 0.998,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,17 +118,17 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 19.5
+      "stop_pct_from_20sma": 22.8
     }
   },
   "sector": "Industrials",
-  "sector_relative_strength_up": false,
+  "sector_relative_strength_up": true,
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 17,
-    "days_since_trend_start": 16,
-    "gain_since_low_pct": 66.1,
+    "days_since_divergence": 19,
+    "days_since_trend_start": 18,
+    "gain_since_low_pct": 80.5,
     "divergence_date_index": 140
   },
   "divergence_invalidated_signal": null,

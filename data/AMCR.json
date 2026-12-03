@@ -1,20 +1,20 @@
 {
   "ticker": "AMCR",
   "name": "Amcor plc",
-  "price": 44.9,
-  "updated": "2026-12-02T17:01:39.088761+00:00",
-  "as_of_date": "2026-12-01",
+  "price": 44.69,
+  "updated": "2026-12-03T21:09:46.660607+00:00",
+  "as_of_date": "2026-12-03",
   "score": 60,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,20 +22,20 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 9.3,
-      "forward_pe": 10.69909,
-      "peg": 0.36
+      "upside_pct": 9.8,
+      "forward_pe": 10.730303,
+      "peg": 0.35
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 5,
+      "retest_days_ago": 7,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.186,
-      "macd_hist_change": -0.0,
+      "macd_hist": 0.133,
+      "macd_hist_change": -0.019,
       "divergence_present": true,
       "gap_days": 6,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 54.7,
-      "rsi_zscore_1y": 0.25,
-      "zscore_quality": 0.189,
+      "rsi": 53.3,
+      "rsi_zscore_1y": 0.11,
+      "zscore_quality": 0.221,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 18.0,
+      "adx_reference": 15.8,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,23 +68,23 @@
         "high": 42.82,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 244,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 3.9,
-  "score_addon": 30,
+  "entry_atr_stop_pct": 3.7,
+  "score_addon": 32,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -14.9,
-      "volume_trend_pct_3d": -36.9,
+      "volume_diff_pct_3m": -32.6,
+      "volume_trend_pct_3d": -36.6,
       "volume_trend_up": false,
-      "daily_change_pct": 0.84,
+      "daily_change_pct": 0.06,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 9.3,
-      "forward_pe": 10.69909,
-      "peg": 0.36
+      "upside_pct": 9.8,
+      "forward_pe": 10.730303,
+      "peg": 0.35
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -107,13 +107,13 @@
       "ma_converged_ignored": true,
       "was_above_20_recently": false,
       "was_above_40_recently": true,
-      "is_jeong_baeyeol": true,
+      "is_jeong_baeyeol": false,
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 54.7,
-      "rsi_zone_quality": 0.59,
+      "rsi": 53.3,
+      "rsi_zone_quality": 0.534,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.6
+      "stop_pct_from_20sma": 1.7
     }
   },
   "sector": "Consumer Cyclical",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 9,
-    "days_since_trend_start": 3,
-    "gain_since_low_pct": 4.9,
-    "divergence_date_index": 241
+    "days_since_divergence": 11,
+    "days_since_trend_start": 5,
+    "gain_since_low_pct": 4.4,
+    "divergence_date_index": 239
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
