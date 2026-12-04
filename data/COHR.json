@@ -1,20 +1,20 @@
 {
   "ticker": "COHR",
   "name": "Coherent Corp.",
-  "price": 270.12,
-  "updated": "2026-12-03T21:09:15.588943+00:00",
+  "price": 270.04,
+  "updated": "2026-12-04T10:47:49.396643+00:00",
   "as_of_date": "2026-12-03",
   "score": 42,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -32.6,
-      "volume_trend_pct_3d": -36.6,
+      "volume_diff_pct_3m": -25.9,
+      "volume_trend_pct_3d": -34.7,
       "volume_trend_up": false,
-      "daily_change_pct": 0.06,
+      "daily_change_pct": 0.04,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -23,7 +23,7 @@
     "2_fundamentals": {
       "status": "pass",
       "upside_pct": 35.9,
-      "forward_pe": 17.14928,
+      "forward_pe": 17.143885,
       "peg": 3.78
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 9.456,
-      "macd_hist_change": 0.874,
+      "macd_hist": 9.45,
+      "macd_hist_change": 0.868,
       "divergence_present": false,
       "gap_days": 11,
       "signal_fresh": null,
@@ -46,7 +46,7 @@
       "status": "fail",
       "rsi": 60.5,
       "rsi_zscore_1y": 0.84,
-      "zscore_quality": 0.089,
+      "zscore_quality": 0.09,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -77,14 +77,14 @@
   "score_addon": 35,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -32.6,
-      "volume_trend_pct_3d": -36.6,
+      "volume_diff_pct_3m": -25.9,
+      "volume_trend_pct_3d": -34.7,
       "volume_trend_up": false,
-      "daily_change_pct": 0.06,
+      "daily_change_pct": 0.04,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -93,7 +93,7 @@
     "2_fundamentals": {
       "status": "pass",
       "upside_pct": 35.9,
-      "forward_pe": 17.14928,
+      "forward_pe": 17.143885,
       "peg": 3.78
     },
     "3_pullback_gate": {
@@ -113,7 +113,7 @@
     "4_rsi_zone": {
       "status": "pass",
       "rsi": 60.5,
-      "rsi_zone_quality": 0.82,
+      "rsi_zone_quality": 0.819,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -137,7 +137,7 @@
     "phase": "ongoing",
     "days_since_trend_start": 8,
     "divergence_date_index": 230,
-    "price_vs_low_pct": 38.5
+    "price_vs_low_pct": 38.4
   },
   "pullback_stop_signal": {
     "stop_reference_price": 187.22,

@@ -1,20 +1,20 @@
 {
   "ticker": "AMT",
   "name": "American Tower Corporation (REI",
-  "price": 181.83,
-  "updated": "2026-12-03T21:09:20.448411+00:00",
+  "price": 181.78,
+  "updated": "2026-12-04T10:47:54.075669+00:00",
   "as_of_date": "2026-12-03",
   "score": 51,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -32.6,
-      "volume_trend_pct_3d": -36.6,
+      "volume_diff_pct_3m": -25.9,
+      "volume_trend_pct_3d": -34.7,
       "volume_trend_up": false,
-      "daily_change_pct": 0.06,
+      "daily_change_pct": 0.04,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 18.9,
-      "forward_pe": 26.050255,
+      "upside_pct": 19.4,
+      "forward_pe": 26.043093,
       "peg": 4.92
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.801,
-      "macd_hist_change": 0.017,
+      "macd_hist": -0.804,
+      "macd_hist_change": 0.013,
       "divergence_present": true,
       "gap_days": 7,
       "signal_fresh": true,
-      "divergence_quality": 0.405,
-      "rsi_improvement": 3.5
+      "divergence_quality": 0.403,
+      "rsi_improvement": 3.4
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 46.1,
-      "rsi_zscore_1y": -0.55,
-      "zscore_quality": 0.388,
+      "rsi": 46.0,
+      "rsi_zscore_1y": -0.56,
+      "zscore_quality": 0.39,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -70,14 +70,14 @@
   "score_addon": 50,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -32.6,
-      "volume_trend_pct_3d": -36.6,
+      "volume_diff_pct_3m": -25.9,
+      "volume_trend_pct_3d": -34.7,
       "volume_trend_up": false,
-      "daily_change_pct": 0.06,
+      "daily_change_pct": 0.04,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 18.9,
-      "forward_pe": 26.050255,
+      "upside_pct": 19.4,
+      "forward_pe": 26.043093,
       "peg": 4.92
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 46.1,
-      "rsi_zone_quality": 0.244,
+      "rsi": 46.0,
+      "rsi_zone_quality": 0.241,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -127,7 +127,7 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 181.83,
+    "stop_reference_price": 181.78,
     "stopped_out": false
   },
   "divergence_stop_signal": null,
