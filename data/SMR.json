@@ -1,29 +1,29 @@
 {
   "ticker": "SMR",
   "name": "NuScale Power Corporation",
-  "price": 3.91,
-  "updated": "2026-12-04T10:48:59.105467+00:00",
-  "as_of_date": "2026-12-03",
-  "score": 51,
+  "price": 3.56,
+  "updated": "2026-12-05T03:02:20.459517+00:00",
+  "as_of_date": "2026-12-04",
+  "score": 57,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 107.0,
-      "forward_pe": -6.632965,
+      "upside_pct": 127.4,
+      "forward_pe": -6.0392213,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.095,
-      "macd_hist_change": 0.026,
+      "macd_hist": 0.09,
+      "macd_hist_change": -0.005,
       "divergence_present": false,
       "gap_days": 14,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 39.4,
-      "rsi_zscore_1y": -0.31,
-      "zscore_quality": 0.329,
+      "rsi": 34.9,
+      "rsi_zscore_1y": -0.79,
+      "zscore_quality": 0.447,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,8 +58,8 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 4,
-      "adx_reference": 38.6,
+      "wick_days_ago": 5,
+      "adx_reference": 38.0,
       "volume_confirmed": false,
       "trigger_day_volume": 11471800,
       "avg_volume_divergence_window": 33023893,
@@ -68,32 +68,32 @@
         "high": 3.25,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 245,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 15.4,
-  "score_addon": 43,
+  "entry_atr_stop_pct": 16.9,
+  "score_addon": 45,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 107.0,
-      "forward_pe": -6.632965,
+      "upside_pct": 127.4,
+      "forward_pe": -6.0392213,
       "peg": null
     },
     "3_pullback_gate": {
@@ -112,7 +112,7 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 39.4,
+      "rsi": 34.9,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 6.3
+      "stop_pct_from_20sma": 15.6
     }
   },
   "sector": "Industrials",
@@ -135,9 +135,9 @@
   "downtrend_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_trend_start": 6,
-    "divergence_date_index": 242,
-    "price_vs_low_pct": 16.4
+    "days_since_trend_start": 7,
+    "divergence_date_index": 241,
+    "price_vs_low_pct": 6.0
   },
   "pullback_stop_signal": {
     "stop_reference_price": 3.25,

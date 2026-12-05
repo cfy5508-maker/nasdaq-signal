@@ -1,29 +1,29 @@
 {
   "ticker": "GEV",
   "name": "GE Vernova Inc.",
-  "price": 841.39,
-  "updated": "2026-12-04T10:48:08.980126+00:00",
-  "as_of_date": "2026-12-03",
-  "score": 46,
+  "price": 785.17,
+  "updated": "2026-12-05T03:01:31.623057+00:00",
+  "as_of_date": "2026-12-04",
+  "score": 54,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 36.1,
-      "forward_pe": 32.06827,
+      "upside_pct": 45.9,
+      "forward_pe": 29.925533,
       "peg": 0.04
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 14.186,
-      "macd_hist_change": 3.723,
+      "macd_hist": 12.494,
+      "macd_hist_change": -1.692,
       "divergence_present": false,
       "gap_days": 20,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 54.9,
-      "rsi_zscore_1y": 0.22,
-      "zscore_quality": 0.195,
+      "rsi": 47.4,
+      "rsi_zscore_1y": -0.47,
+      "zscore_quality": 0.367,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 25.5,
+      "adx_reference": 24.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 737.49,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 243,
+        "trigger_day_idx": 242,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 8.9,
-  "score_addon": 32,
+  "entry_atr_stop_pct": 9.8,
+  "score_addon": 30,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 36.1,
-      "forward_pe": 32.06827,
+      "upside_pct": 45.9,
+      "forward_pe": 29.925533,
       "peg": 0.04
     },
     "3_pullback_gate": {
@@ -111,9 +111,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 54.9,
-      "rsi_zone_quality": 0.596,
+      "status": "fail",
+      "rsi": 47.4,
+      "rsi_zone_quality": 0.297,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 7.7
+      "stop_pct_from_20sma": 1.0
     }
   },
   "sector": "Industrials",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 9,
-    "days_since_trend_start": 3,
-    "gain_since_low_pct": 11.3,
-    "divergence_date_index": 241
+    "days_since_divergence": 10,
+    "days_since_trend_start": 4,
+    "gain_since_low_pct": 3.8,
+    "divergence_date_index": 240
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

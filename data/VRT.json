@@ -1,29 +1,29 @@
 {
   "ticker": "VRT",
   "name": "Vertiv Holdings, LLC",
-  "price": 205.54,
-  "updated": "2026-12-04T10:48:32.740368+00:00",
-  "as_of_date": "2026-12-03",
-  "score": 49,
+  "price": 191.54,
+  "updated": "2026-12-05T03:01:54.847477+00:00",
+  "as_of_date": "2026-12-04",
+  "score": 55,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 58.0,
-      "forward_pe": 20.816559,
+      "upside_pct": 69.6,
+      "forward_pe": 19.398676,
       "peg": 0.58
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 3.701,
-      "macd_hist_change": 0.791,
+      "macd_hist": 3.193,
+      "macd_hist_change": -0.508,
       "divergence_present": false,
       "gap_days": 11,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 52.8,
-      "rsi_zscore_1y": 0.12,
-      "zscore_quality": 0.271,
+      "rsi": 47.2,
+      "rsi_zscore_1y": -0.37,
+      "zscore_quality": 0.391,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 18.9,
+      "adx_reference": 18.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 180.9,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 243,
+        "trigger_day_idx": 242,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 11.4,
-  "score_addon": 31,
+  "entry_atr_stop_pct": 12.5,
+  "score_addon": 30,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 58.0,
-      "forward_pe": 20.816559,
+      "upside_pct": 69.6,
+      "forward_pe": 19.398676,
       "peg": 0.58
     },
     "3_pullback_gate": {
@@ -111,9 +111,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 52.8,
-      "rsi_zone_quality": 0.512,
+      "status": "fail",
+      "rsi": 47.2,
+      "rsi_zone_quality": 0.287,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 7.4
+      "stop_pct_from_20sma": 0.2
     }
   },
   "sector": "Industrials",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 8,
-    "days_since_trend_start": 7,
-    "gain_since_low_pct": 23.7,
-    "divergence_date_index": 242
+    "days_since_divergence": 9,
+    "days_since_trend_start": 8,
+    "gain_since_low_pct": 15.3,
+    "divergence_date_index": 241
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

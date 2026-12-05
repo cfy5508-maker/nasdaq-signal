@@ -1,29 +1,29 @@
 {
   "ticker": "IONQ",
   "name": "IonQ, Inc.",
-  "price": 34.64,
-  "updated": "2026-12-04T10:49:05.876701+00:00",
-  "as_of_date": "2026-12-03",
-  "score": 45,
+  "price": 30.99,
+  "updated": "2026-12-05T03:02:27.215918+00:00",
+  "as_of_date": "2026-12-04",
+  "score": 51,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 56.7,
-      "forward_pe": -24.38063,
+      "upside_pct": 75.1,
+      "forward_pe": -21.811655,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 1.142,
-      "macd_hist_change": 0.519,
+      "macd_hist": 1.194,
+      "macd_hist_change": 0.052,
       "divergence_present": false,
       "gap_days": 27,
       "signal_fresh": null,
@@ -44,22 +44,22 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 61.9,
-      "rsi_zscore_1y": 1.29,
-      "zscore_quality": 0.0,
+      "rsi": 54.0,
+      "rsi_zscore_1y": 0.62,
+      "zscore_quality": 0.095,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "불리시엔걸핑",
-      "days_ago": 5,
+      "days_ago": 6,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 28.5,
+      "adx_reference": 27.8,
       "volume_confirmed": false,
       "trigger_day_volume": 23116900,
       "avg_volume_divergence_window": 24386596,
@@ -68,32 +68,32 @@
         "high": 22.3,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 243,
+        "trigger_day_idx": 242,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 12.5,
-  "score_addon": 36,
+  "entry_atr_stop_pct": 14.9,
+  "score_addon": 33,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -25.9,
-      "volume_trend_pct_3d": -34.7,
+      "volume_diff_pct_3m": 8.8,
+      "volume_trend_pct_3d": -12.2,
       "volume_trend_up": false,
-      "daily_change_pct": 0.04,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.5,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 56.7,
-      "forward_pe": -24.38063,
+      "upside_pct": 75.1,
+      "forward_pe": -21.811655,
       "peg": null
     },
     "3_pullback_gate": {
@@ -106,14 +106,14 @@
       "near_ma_count": 0,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
-      "was_above_40_recently": false,
+      "was_above_40_recently": true,
       "is_jeong_baeyeol": false,
-      "ma_spread_widening": false
+      "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "pass",
-      "rsi": 61.9,
-      "rsi_zone_quality": 0.878,
+      "status": "warn",
+      "rsi": 54.0,
+      "rsi_zone_quality": 0.558,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,18 +125,18 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 20.1
+      "stop_pct_from_20sma": 10.0
     }
   },
   "sector": "Technology",
   "sector_relative_strength_up": false,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 9,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 52.5,
-    "divergence_date_index": 241
+    "phase": "ongoing",
+    "days_since_divergence": 10,
+    "days_since_trend_start": 6,
+    "gain_since_low_pct": 36.5,
+    "divergence_date_index": 240
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

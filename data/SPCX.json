@@ -1,56 +1,56 @@
 {
   "ticker": "SPCX",
   "name": "Space Exploration Technologies ",
-  "price": 138.74,
-  "updated": "2026-12-04T10:47:48.753555+00:00",
-  "as_of_date": "2026-12-03",
-  "score": 46,
+  "price": 132.01,
+  "updated": "2026-12-05T03:01:11.939784+00:00",
+  "as_of_date": "2026-12-04",
+  "score": 67,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -12.2,
-      "volume_trend_pct_3d": -24.3,
+      "volume_diff_pct_3m": 17.7,
+      "volume_trend_pct_3d": -4.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.89,
-      "volatility_label": "정상",
+      "daily_change_pct": -2.64,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 83.9,
-      "forward_pe": 47.604347,
+      "upside_pct": 93.3,
+      "forward_pe": 45.29515,
       "peg": null
     },
     "3_divergence_gate": {
-      "status": "neutral",
+      "status": "pass",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.973,
-      "macd_hist_change": 0.157,
-      "divergence_present": false,
-      "gap_days": 13,
-      "signal_fresh": null,
-      "divergence_quality": null,
-      "rsi_improvement": 6.0
+      "macd_hist": 0.618,
+      "macd_hist_change": -0.355,
+      "divergence_present": true,
+      "gap_days": 20,
+      "signal_fresh": true,
+      "divergence_quality": 1.0,
+      "rsi_improvement": 11.6
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 50.2,
-      "rsi_zscore_1y": 0.25,
-      "zscore_quality": 0.187,
-      "zscore_direction_bonus_applied": false
+      "rsi": 44.5,
+      "rsi_zscore_1y": -0.34,
+      "zscore_quality": 0.386,
+      "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "warn",
+      "status": "fail",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,41 +59,34 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 16.3,
+      "adx_reference": 16.7,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": {
-        "low": 125.81,
-        "high": 131.9,
-        "strong": false,
-        "breach": false,
-        "trigger_day_idx": 116,
-        "gap_confirmed": true
-      }
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 8.5,
-  "score_addon": 30,
+  "entry_atr_stop_pct": 9.0,
+  "score_addon": 28,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -12.2,
-      "volume_trend_pct_3d": -24.3,
+      "volume_diff_pct_3m": 17.7,
+      "volume_trend_pct_3d": -4.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.89,
-      "volatility_label": "정상",
+      "daily_change_pct": -2.64,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 83.9,
-      "forward_pe": 47.604347,
+      "upside_pct": 93.3,
+      "forward_pe": 45.29515,
       "peg": null
     },
     "3_pullback_gate": {
@@ -111,9 +104,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 50.2,
-      "rsi_zone_quality": 0.406,
+      "status": "fail",
+      "rsi": 44.5,
+      "rsi_zone_quality": 0.178,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,23 +118,16 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.8
+      "stop_pct_from_20sma": 3.5
     }
   },
   "sector": "Industrials",
   "sector_relative_strength_up": false,
-  "uptrend_entry_signal": {
-    "active": true,
-    "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 4,
-    "gain_since_low_pct": 10.3,
-    "divergence_date_index": 114
-  },
+  "uptrend_entry_signal": null,
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 125.81,
+    "stop_reference_price": 132.01,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

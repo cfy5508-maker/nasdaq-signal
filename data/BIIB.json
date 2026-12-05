@@ -1,29 +1,29 @@
 {
   "ticker": "BIIB",
   "name": "Biogen Inc.",
-  "price": 308.25,
-  "updated": "2026-12-04T10:47:58.831393+00:00",
-  "as_of_date": "2026-12-03",
-  "score": 19,
+  "price": 301.54,
+  "updated": "2026-12-05T03:01:21.865992+00:00",
+  "as_of_date": "2026-12-04",
+  "score": 20,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -12.2,
-      "volume_trend_pct_3d": -24.3,
+      "volume_diff_pct_3m": 17.7,
+      "volume_trend_pct_3d": -4.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.89,
-      "volatility_label": "정상",
+      "daily_change_pct": -2.64,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -10.3,
-      "forward_pe": 18.980713,
+      "upside_pct": -8.3,
+      "forward_pe": 18.567541,
       "peg": 3.54
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 2.807,
-      "macd_hist_change": 3.001,
+      "macd_hist": 4.06,
+      "macd_hist_change": 1.253,
       "divergence_present": false,
       "gap_days": 17,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 76.9,
-      "rsi_zscore_1y": 2.9,
+      "rsi": 71.9,
+      "rsi_zscore_1y": 2.22,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 31.4,
+      "adx_reference": 34.4,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 261.56,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 250,
+        "trigger_day_idx": 249,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 5.4,
-  "score_addon": 13,
+  "entry_atr_stop_pct": 5.6,
+  "score_addon": 12,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -12.2,
-      "volume_trend_pct_3d": -24.3,
+      "volume_diff_pct_3m": 17.7,
+      "volume_trend_pct_3d": -4.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.89,
-      "volatility_label": "정상",
+      "daily_change_pct": -2.64,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -10.3,
-      "forward_pe": 18.980713,
+      "upside_pct": -8.3,
+      "forward_pe": 18.567541,
       "peg": 3.54
     },
     "3_pullback_gate": {
@@ -108,11 +108,11 @@
       "was_above_20_recently": true,
       "was_above_40_recently": true,
       "is_jeong_baeyeol": true,
-      "ma_spread_widening": false
+      "ma_spread_widening": true
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 76.9,
+      "rsi": 71.9,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 16.6
+      "stop_pct_from_20sma": 13.7
     }
   },
   "sector": "Healthcare",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 2,
-    "days_since_trend_start": 0,
-    "gain_since_low_pct": 20.6,
-    "divergence_date_index": 248
+    "days_since_divergence": 3,
+    "days_since_trend_start": 1,
+    "gain_since_low_pct": 18.0,
+    "divergence_date_index": 247
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
