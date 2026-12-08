@@ -1,9 +1,9 @@
 {
   "ticker": "PFE",
   "name": "Pfizer, Inc.",
-  "price": 28.86,
-  "updated": "2026-12-07T02:51:15.112279+00:00",
-  "as_of_date": "2026-12-04",
+  "price": 28.92,
+  "updated": "2026-12-08T07:16:14.035250+00:00",
+  "as_of_date": "2026-12-07",
   "score": 20,
   "stages": {
     "1_market_health": {
@@ -11,19 +11,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 8.8,
-      "volume_trend_pct_3d": -12.2,
+      "volume_diff_pct_3m": -19.6,
+      "volume_trend_pct_3d": -4.2,
       "volume_trend_up": false,
-      "daily_change_pct": -1.5,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.95,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 4.8,
-      "forward_pe": 9.772285,
+      "upside_pct": 4.6,
+      "forward_pe": 9.796018,
       "peg": 14.05
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.031,
-      "macd_hist_change": 0.038,
+      "macd_hist": 0.058,
+      "macd_hist_change": 0.027,
       "divergence_present": false,
       "gap_days": 6,
       "signal_fresh": null,
@@ -44,22 +44,22 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 53.3,
-      "rsi_zscore_1y": 0.02,
-      "zscore_quality": 0.246,
+      "rsi": 54.0,
+      "rsi_zscore_1y": 0.06,
+      "zscore_quality": 0.234,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "모닝스타",
-      "days_ago": 7,
+      "days_ago": 8,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 6,
-      "adx_reference": 16.7,
+      "wick_days_ago": 7,
+      "adx_reference": 16.6,
       "volume_confirmed": false,
       "trigger_day_volume": 31080400,
       "avg_volume_divergence_window": 34199386,
@@ -68,12 +68,12 @@
         "high": 27.8,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 243,
+        "trigger_day_idx": 242,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 3.3,
+  "entry_atr_stop_pct": 3.2,
   "score_addon": 25,
   "stages_addon": {
     "1_market_health": {
@@ -81,19 +81,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 8.8,
-      "volume_trend_pct_3d": -12.2,
+      "volume_diff_pct_3m": -19.6,
+      "volume_trend_pct_3d": -4.2,
       "volume_trend_up": false,
-      "daily_change_pct": -1.5,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.95,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 4.8,
-      "forward_pe": 9.772285,
+      "upside_pct": 4.6,
+      "forward_pe": 9.796018,
       "peg": 14.05
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 53.3,
-      "rsi_zone_quality": 0.532,
+      "rsi": 54.0,
+      "rsi_zone_quality": 0.559,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.1
+      "stop_pct_from_20sma": 1.4
     }
   },
   "sector": "Healthcare",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 15,
-    "days_since_trend_start": 0,
-    "gain_since_low_pct": 0.1,
-    "divergence_date_index": 235
+    "days_since_divergence": 16,
+    "days_since_trend_start": 1,
+    "gain_since_low_pct": 0.3,
+    "divergence_date_index": 234
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

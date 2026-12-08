@@ -1,29 +1,29 @@
 {
   "ticker": "EIX",
   "name": "Edison International",
-  "price": 64.37,
-  "updated": "2026-12-07T02:52:27.215725+00:00",
-  "as_of_date": "2026-12-04",
-  "score": 14,
+  "price": 63.88,
+  "updated": "2026-12-08T07:17:32.987171+00:00",
+  "as_of_date": "2026-12-07",
+  "score": 16,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 8.8,
-      "volume_trend_pct_3d": -12.2,
+      "volume_diff_pct_3m": -19.6,
+      "volume_trend_pct_3d": -4.2,
       "volume_trend_up": false,
-      "daily_change_pct": -1.5,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.95,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -0.2,
-      "forward_pe": 9.906476,
+      "upside_pct": 0.6,
+      "forward_pe": 9.831065,
       "peg": 0.19
     },
     "3_divergence_gate": {
@@ -31,11 +31,11 @@
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 2,
+      "retest_days_ago": 3,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.042,
-      "macd_hist_change": 0.021,
+      "macd_hist": 0.01,
+      "macd_hist_change": -0.032,
       "divergence_present": true,
       "gap_days": null,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 69.1,
-      "rsi_zscore_1y": 1.16,
-      "zscore_quality": 0.0,
+      "rsi": 64.8,
+      "rsi_zscore_1y": 0.76,
+      "zscore_quality": 0.06,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 33.1,
+      "adx_reference": 32.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,42 +68,42 @@
         "high": 63.53,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 249,
+        "trigger_day_idx": 248,
         "gap_confirmed": true
       }
     }
   },
   "entry_atr_stop_pct": 3.3,
-  "score_addon": 12,
+  "score_addon": 29,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 8.8,
-      "volume_trend_pct_3d": -12.2,
+      "volume_diff_pct_3m": -19.6,
+      "volume_trend_pct_3d": -4.2,
       "volume_trend_up": false,
-      "daily_change_pct": -1.5,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.95,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -0.2,
-      "forward_pe": 9.906476,
+      "upside_pct": 0.6,
+      "forward_pe": 9.831065,
       "peg": 0.19
     },
     "3_pullback_gate": {
-      "status": "fail",
-      "near_sma20": false,
+      "status": "pass",
+      "near_sma20": true,
       "near_sma40": false,
       "near_sma60": false,
       "near_sma120": false,
       "near_sma200": false,
-      "near_ma_count": 0,
+      "near_ma_count": 1,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
       "was_above_40_recently": true,
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 69.1,
-      "rsi_zone_quality": 1.0,
+      "rsi": 64.8,
+      "rsi_zone_quality": 0.993,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.6
+      "stop_pct_from_20sma": 2.5
     }
   },
   "sector": "Utilities",

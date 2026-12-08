@@ -1,29 +1,29 @@
 {
   "ticker": "PEP",
   "name": "Pepsico, Inc.",
-  "price": 138.17,
-  "updated": "2026-12-07T02:52:00.365655+00:00",
-  "as_of_date": "2026-12-04",
-  "score": 16,
+  "price": 137.65,
+  "updated": "2026-12-08T07:17:03.344661+00:00",
+  "as_of_date": "2026-12-07",
+  "score": 18,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 17.7,
-      "volume_trend_pct_3d": -4.1,
+      "volume_diff_pct_3m": -13.5,
+      "volume_trend_pct_3d": -4.2,
       "volume_trend_up": false,
-      "daily_change_pct": -2.64,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": -1.57,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 2.3,
-      "forward_pe": 16.08238,
+      "upside_pct": 2.7,
+      "forward_pe": 16.021854,
       "peg": 2.81
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.69,
-      "macd_hist_change": -0.07,
+      "macd_hist": -0.745,
+      "macd_hist_change": -0.056,
       "divergence_present": true,
-      "gap_days": 25,
-      "signal_fresh": false,
-      "divergence_quality": 0.315,
-      "rsi_improvement": -3.4
+      "gap_days": 27,
+      "signal_fresh": true,
+      "divergence_quality": 0.355,
+      "rsi_improvement": -4.3
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 48.5,
-      "rsi_zscore_1y": 0.0,
-      "zscore_quality": 0.249,
+      "rsi": 47.2,
+      "rsi_zscore_1y": -0.1,
+      "zscore_quality": 0.275,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 20.4,
+      "adx_reference": 19.2,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -74,26 +74,26 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 17.7,
-      "volume_trend_pct_3d": -4.1,
+      "volume_diff_pct_3m": -13.5,
+      "volume_trend_pct_3d": -4.2,
       "volume_trend_up": false,
-      "daily_change_pct": -2.64,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": -1.57,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 2.3,
-      "forward_pe": 16.08238,
+      "upside_pct": 2.7,
+      "forward_pe": 16.021854,
       "peg": 2.81
     },
     "3_pullback_gate": {
       "status": "pass",
       "near_sma20": false,
       "near_sma40": true,
-      "near_sma60": false,
+      "near_sma60": true,
       "near_sma120": true,
       "near_sma200": false,
       "near_ma_count": 1,
@@ -105,7 +105,7 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 48.5,
+      "rsi": 47.2,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": true
     },
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.8
+      "stop_pct_from_20sma": 2.1
     }
   },
   "sector": "Consumer Defensive",
@@ -126,15 +126,15 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 26,
-    "days_since_trend_start": 24,
-    "gain_since_low_pct": 5.3,
-    "divergence_date_index": 224
+    "days_since_divergence": 27,
+    "days_since_trend_start": 25,
+    "gain_since_low_pct": 4.9,
+    "divergence_date_index": 223
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 138.03,
+    "stop_reference_price": 137.65,
     "stopped_out": false
   },
   "divergence_stop_signal": null,
