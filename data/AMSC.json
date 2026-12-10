@@ -1,9 +1,9 @@
 {
   "ticker": "AMSC",
   "name": "American Superconductor Corpora",
-  "price": 24.47,
-  "updated": "2026-12-09T06:04:17.859516+00:00",
-  "as_of_date": "2026-12-08",
+  "price": 25.41,
+  "updated": "2026-12-10T09:55:55.477281+00:00",
+  "as_of_date": "2026-12-09",
   "score": 47,
   "stages": {
     "1_market_health": {
@@ -11,10 +11,10 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -28.3,
-      "volume_trend_pct_3d": -1.4,
+      "volume_diff_pct_3m": -2.7,
+      "volume_trend_pct_3d": -10.4,
       "volume_trend_up": false,
-      "daily_change_pct": 0.86,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 107.4,
-      "forward_pe": 18.608364,
+      "upside_pct": 99.7,
+      "forward_pe": 19.323193,
       "peg": 0.01
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.436,
-      "macd_hist_change": -0.059,
+      "macd_hist": 0.442,
+      "macd_hist_change": 0.006,
       "divergence_present": true,
       "gap_days": 10,
       "signal_fresh": true,
-      "divergence_quality": 0.364,
+      "divergence_quality": 0.464,
       "rsi_improvement": 19.5
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 50.0,
-      "rsi_zscore_1y": 0.22,
-      "zscore_quality": 0.244,
+      "rsi": 53.0,
+      "rsi_zscore_1y": 0.51,
+      "zscore_quality": 0.172,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,25 +59,25 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 27.9,
+      "adx_reference": 26.4,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 11.2,
-  "score_addon": 31,
+  "entry_atr_stop_pct": 10.6,
+  "score_addon": 32,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -28.3,
-      "volume_trend_pct_3d": -1.4,
+      "volume_diff_pct_3m": -2.7,
+      "volume_trend_pct_3d": -10.4,
       "volume_trend_up": false,
-      "daily_change_pct": 0.86,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 107.4,
-      "forward_pe": 18.608364,
+      "upside_pct": 99.7,
+      "forward_pe": 19.323193,
       "peg": 0.01
     },
     "3_pullback_gate": {
@@ -104,9 +104,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "fail",
-      "rsi": 50.0,
-      "rsi_zone_quality": 0.4,
+      "status": "warn",
+      "rsi": 53.0,
+      "rsi_zone_quality": 0.52,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,18 +118,18 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.9
+      "stop_pct_from_20sma": 7.5
     }
   },
   "sector": "Industrials",
   "sector_relative_strength_up": false,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 15,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 7.4,
-    "divergence_date_index": 235
+    "phase": "ongoing",
+    "days_since_divergence": 16,
+    "days_since_trend_start": 6,
+    "gain_since_low_pct": 11.5,
+    "divergence_date_index": 234
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

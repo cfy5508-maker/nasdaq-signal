@@ -1,20 +1,20 @@
 {
   "ticker": "AXP",
   "name": "American Express Company",
-  "price": 309.88,
-  "updated": "2026-12-09T06:05:52.534452+00:00",
-  "as_of_date": "2026-12-08",
+  "price": 311.72,
+  "updated": "2026-12-10T09:57:12.032137+00:00",
+  "as_of_date": "2026-12-09",
   "score": 60,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -46.7,
-      "volume_trend_pct_3d": -7.5,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.61,
+      "volume_diff_pct_3m": -13.3,
+      "volume_trend_pct_3d": 18.0,
+      "volume_trend_up": true,
+      "daily_change_pct": 0.02,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,9 +22,9 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 17.6,
-      "forward_pe": 15.328066,
-      "peg": 1.33
+      "upside_pct": 16.9,
+      "forward_pe": 15.427857,
+      "peg": 1.32
     },
     "3_divergence_gate": {
       "status": "warn",
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": true,
-      "macd_hist": -0.472,
-      "macd_hist_change": -0.016,
+      "macd_hist": -0.327,
+      "macd_hist_change": 0.144,
       "divergence_present": true,
       "gap_days": 10,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 44.9,
-      "rsi_zscore_1y": -0.24,
-      "zscore_quality": 0.31,
+      "rsi": 47.1,
+      "rsi_zscore_1y": -0.0,
+      "zscore_quality": 0.251,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,26 +58,26 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 0,
-      "adx_reference": 15.9,
+      "wick_days_ago": 1,
+      "adx_reference": 15.7,
       "volume_confirmed": false,
       "trigger_day_volume": 2571400,
       "avg_volume_divergence_window": 2619182,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 3.4,
-  "score_addon": 47,
+  "entry_atr_stop_pct": 3.5,
+  "score_addon": 48,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -46.7,
-      "volume_trend_pct_3d": -7.5,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.61,
+      "volume_diff_pct_3m": -13.3,
+      "volume_trend_pct_3d": 18.0,
+      "volume_trend_up": true,
+      "daily_change_pct": 0.02,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,9 +85,9 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 17.6,
-      "forward_pe": 15.328066,
-      "peg": 1.33
+      "upside_pct": 16.9,
+      "forward_pe": 15.427857,
+      "peg": 1.32
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 44.9,
-      "rsi_zone_quality": 0.197,
+      "rsi": 47.1,
+      "rsi_zone_quality": 0.283,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.4
+      "stop_pct_from_20sma": 0.6
     }
   },
   "sector": "Financial Services",

@@ -1,9 +1,9 @@
 {
   "ticker": "NXT",
   "name": "Nextpower Inc.",
-  "price": 71.56,
-  "updated": "2026-12-09T06:04:21.662847+00:00",
-  "as_of_date": "2026-12-08",
+  "price": 72.5,
+  "updated": "2026-12-10T09:55:58.596350+00:00",
+  "as_of_date": "2026-12-09",
   "score": 60,
   "stages": {
     "1_market_health": {
@@ -11,10 +11,10 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -28.3,
-      "volume_trend_pct_3d": -1.4,
+      "volume_diff_pct_3m": -2.7,
+      "volume_trend_pct_3d": -10.4,
       "volume_trend_up": false,
-      "daily_change_pct": 0.86,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 74.1,
-      "forward_pe": 13.097208,
+      "upside_pct": 71.9,
+      "forward_pe": 13.269251,
       "peg": 0.32
     },
     "3_divergence_gate": {
@@ -34,50 +34,57 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": true,
-      "macd_hist": -0.35,
-      "macd_hist_change": 0.013,
+      "macd_hist": -0.232,
+      "macd_hist_change": 0.117,
       "divergence_present": true,
       "gap_days": 9,
-      "signal_fresh": true,
+      "signal_fresh": false,
       "divergence_quality": 0.635,
       "rsi_improvement": 7.7
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 41.0,
-      "rsi_zscore_1y": -0.86,
-      "zscore_quality": 0.516,
+      "rsi": 42.3,
+      "rsi_zscore_1y": -0.73,
+      "zscore_quality": 0.482,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "warn",
+      "status": "pass",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
-      "bullish_engulfing": false,
+      "bullish_engulfing": true,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 0,
-      "adx_reference": 22.6,
+      "wick_days_ago": 1,
+      "adx_reference": 22.5,
       "volume_confirmed": false,
       "trigger_day_volume": 1885400,
       "avg_volume_divergence_window": 2474280,
-      "order_block": null
+      "order_block": {
+        "low": 71.56,
+        "high": 72.23,
+        "strong": false,
+        "breach": false,
+        "trigger_day_idx": 250,
+        "gap_confirmed": false
+      }
     }
   },
-  "entry_atr_stop_pct": 11.8,
-  "score_addon": 45,
+  "entry_atr_stop_pct": 11.4,
+  "score_addon": 61,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -28.3,
-      "volume_trend_pct_3d": -1.4,
+      "volume_diff_pct_3m": -2.7,
+      "volume_trend_pct_3d": -10.4,
       "volume_trend_up": false,
-      "daily_change_pct": 0.86,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +92,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 74.1,
-      "forward_pe": 13.097208,
+      "upside_pct": 71.9,
+      "forward_pe": 13.269251,
       "peg": 0.32
     },
     "3_pullback_gate": {
@@ -105,20 +112,20 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 41.0,
-      "rsi_zone_quality": 0.041,
+      "rsi": 42.3,
+      "rsi_zone_quality": 0.092,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "warn",
-      "has_reversal_candle": false,
+      "status": "pass",
+      "has_reversal_candle": true,
       "reversal_volume_confirmed": false,
       "wick_present": true,
       "wick_volume_confirmed": false,
-      "trigger_weight_tier": null
+      "trigger_weight_tier": "reversal_only"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 10.5
+      "stop_pct_from_20sma": 7.2
     }
   },
   "sector": "Technology",
@@ -131,6 +138,6 @@
     "stopped_out": false
   },
   "divergence_stop_signal": null,
-  "today_reversal_candle": false,
+  "today_reversal_candle": true,
   "today_reversal_volume_confirmed": false
 }

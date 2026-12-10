@@ -1,20 +1,20 @@
 {
   "ticker": "CLX",
   "name": "Clorox Company (The)",
-  "price": 113.39,
-  "updated": "2026-12-09T06:05:34.606558+00:00",
-  "as_of_date": "2026-12-08",
+  "price": 114.94,
+  "updated": "2026-12-10T09:56:57.749716+00:00",
+  "as_of_date": "2026-12-09",
   "score": 20,
   "stages": {
     "1_market_health": {
-      "status": "pass",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -32.4,
-      "volume_trend_pct_3d": 12.7,
-      "volume_trend_up": true,
-      "daily_change_pct": 0.45,
+      "volume_diff_pct_3m": -6.6,
+      "volume_trend_pct_3d": -4.1,
+      "volume_trend_up": false,
+      "daily_change_pct": 0.05,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,9 +22,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -13.6,
-      "forward_pe": 18.3824,
-      "peg": 2.06
+      "upside_pct": -13.4,
+      "forward_pe": 18.633682,
+      "peg": 2.08
     },
     "3_divergence_gate": {
       "status": "neutral",
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.169,
-      "macd_hist_change": -0.023,
+      "macd_hist": -0.12,
+      "macd_hist_change": 0.05,
       "divergence_present": false,
       "gap_days": 23,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 70.0,
-      "rsi_zscore_1y": 1.09,
+      "rsi": 72.2,
+      "rsi_zscore_1y": 1.23,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
@@ -53,13 +53,13 @@
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "모닝스타",
-      "days_ago": 9,
+      "days_ago": 10,
       "hammer": false,
       "bullish_engulfing": false,
-      "morning_star": true,
+      "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 10,
-      "adx_reference": 38.1,
+      "wick_days_ago": 11,
+      "adx_reference": 38.4,
       "volume_confirmed": false,
       "trigger_day_volume": 2174600,
       "avg_volume_divergence_window": 3511317,
@@ -68,23 +68,23 @@
         "high": 104.12,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 241,
+        "trigger_day_idx": 240,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 4.0,
+  "entry_atr_stop_pct": 3.9,
   "score_addon": 31,
   "stages_addon": {
     "1_market_health": {
-      "status": "pass",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -32.4,
-      "volume_trend_pct_3d": 12.7,
-      "volume_trend_up": true,
-      "daily_change_pct": 0.45,
+      "volume_diff_pct_3m": -6.6,
+      "volume_trend_pct_3d": -4.1,
+      "volume_trend_up": false,
+      "daily_change_pct": 0.05,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -13.6,
-      "forward_pe": 18.3824,
-      "peg": 2.06
+      "upside_pct": -13.4,
+      "forward_pe": 18.633682,
+      "peg": 2.08
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -112,7 +112,7 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 70.0,
+      "rsi": 72.2,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.8
+      "stop_pct_from_20sma": 4.7
     }
   },
   "sector": "Consumer Defensive",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 33,
-    "days_since_trend_start": 32,
-    "gain_since_low_pct": 35.7,
-    "divergence_date_index": 217
+    "days_since_divergence": 34,
+    "days_since_trend_start": 33,
+    "gain_since_low_pct": 37.6,
+    "divergence_date_index": 216
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
