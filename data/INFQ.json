@@ -1,52 +1,52 @@
 {
   "ticker": "INFQ",
   "name": "Infleqtion, Inc.",
-  "price": 9.07,
-  "updated": "2026-12-10T09:56:17.387382+00:00",
-  "as_of_date": "2026-12-09",
-  "score": 40,
+  "price": 8.56,
+  "updated": "2026-12-11T11:06:25.946862+00:00",
+  "as_of_date": "2026-12-10",
+  "score": 30,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -6.6,
-      "volume_trend_pct_3d": -4.1,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.05,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 40.2,
+      "volume_trend_pct_3d": 14.6,
+      "volume_trend_up": true,
+      "daily_change_pct": -2.93,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 100.0,
-      "forward_pe": -28.88075,
+      "upside_pct": 111.9,
+      "forward_pe": -27.25681,
       "peg": null
     },
     "3_divergence_gate": {
-      "status": "neutral",
+      "status": "fail",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.307,
-      "macd_hist_change": -0.023,
+      "macd_hist": 0.247,
+      "macd_hist_change": -0.06,
       "divergence_present": false,
-      "gap_days": 25,
+      "gap_days": 13,
       "signal_fresh": null,
       "divergence_quality": null,
-      "rsi_improvement": 6.2
+      "rsi_improvement": 19.9
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 54.0,
-      "rsi_zscore_1y": 0.67,
-      "zscore_quality": 0.132,
+      "rsi": 50.0,
+      "rsi_zscore_1y": 0.31,
+      "zscore_quality": 0.223,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,44 +59,44 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 23.5,
+      "adx_reference": 22.2,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 13.5,
-  "score_addon": 33,
+  "entry_atr_stop_pct": 14.5,
+  "score_addon": 47,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -6.6,
-      "volume_trend_pct_3d": -4.1,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.05,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 40.2,
+      "volume_trend_pct_3d": 14.6,
+      "volume_trend_up": true,
+      "daily_change_pct": -2.93,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 100.0,
-      "forward_pe": -28.88075,
+      "upside_pct": 111.9,
+      "forward_pe": -27.25681,
       "peg": null
     },
     "3_pullback_gate": {
-      "status": "fail",
+      "status": "pass",
       "near_sma20": false,
-      "near_sma40": false,
+      "near_sma40": true,
       "near_sma60": false,
       "near_sma120": false,
       "near_sma200": false,
-      "near_ma_count": 0,
+      "near_ma_count": 1,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
       "was_above_40_recently": true,
@@ -104,9 +104,9 @@
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 54.0,
-      "rsi_zone_quality": 0.558,
+      "status": "fail",
+      "rsi": 50.0,
+      "rsi_zone_quality": 0.399,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 11.4
+      "stop_pct_from_20sma": 6.6
     }
   },
   "sector": "Technology",
@@ -126,15 +126,15 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 13,
-    "days_since_trend_start": 6,
-    "gain_since_low_pct": 24.2,
+    "days_since_divergence": 14,
+    "days_since_trend_start": 7,
+    "gain_since_low_pct": 17.3,
     "divergence_date_index": 192
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 6.32,
+    "stop_reference_price": 8.56,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

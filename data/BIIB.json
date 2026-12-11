@@ -1,29 +1,29 @@
 {
   "ticker": "BIIB",
   "name": "Biogen Inc.",
-  "price": 302.15,
-  "updated": "2026-12-10T09:56:22.006908+00:00",
-  "as_of_date": "2026-12-09",
+  "price": 301.41,
+  "updated": "2026-12-11T11:06:30.374690+00:00",
+  "as_of_date": "2026-12-10",
   "score": 20,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -2.7,
-      "volume_trend_pct_3d": -10.4,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.61,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 26.1,
+      "volume_trend_pct_3d": 2.5,
+      "volume_trend_up": true,
+      "daily_change_pct": -3.23,
+      "volatility_label": "급변",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -5.2,
-      "forward_pe": 18.6051,
+      "upside_pct": -4.9,
+      "forward_pe": 18.559536,
       "peg": 4.02
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 4.134,
-      "macd_hist_change": -0.112,
+      "macd_hist": 3.71,
+      "macd_hist_change": -0.424,
       "divergence_present": false,
       "gap_days": 17,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 69.7,
-      "rsi_zscore_1y": 1.83,
+      "rsi": 69.1,
+      "rsi_zscore_1y": 1.68,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 39.8,
+      "adx_reference": 41.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 261.56,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 245,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 5.4,
+  "entry_atr_stop_pct": 5.2,
   "score_addon": 12,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -2.7,
-      "volume_trend_pct_3d": -10.4,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.61,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 26.1,
+      "volume_trend_pct_3d": 2.5,
+      "volume_trend_up": true,
+      "daily_change_pct": -3.23,
+      "volatility_label": "급변",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -5.2,
-      "forward_pe": 18.6051,
+      "upside_pct": -4.9,
+      "forward_pe": 18.559536,
       "peg": 4.02
     },
     "3_pullback_gate": {
@@ -112,7 +112,7 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 69.7,
+      "rsi": 69.1,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 11.6
+      "stop_pct_from_20sma": 10.6
     }
   },
   "sector": "Healthcare",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 4,
-    "gain_since_low_pct": 18.2,
-    "divergence_date_index": 244
+    "days_since_divergence": 7,
+    "days_since_trend_start": 5,
+    "gain_since_low_pct": 17.9,
+    "divergence_date_index": 243
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

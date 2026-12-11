@@ -1,41 +1,41 @@
 {
   "ticker": "LMT",
   "name": "Lockheed Martin Corporation",
-  "price": 621.81,
-  "updated": "2026-12-10T09:56:13.140112+00:00",
-  "as_of_date": "2026-12-09",
-  "score": 20,
+  "price": 618.35,
+  "updated": "2026-12-11T11:06:21.801656+00:00",
+  "as_of_date": "2026-12-10",
+  "score": 21,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -6.6,
-      "volume_trend_pct_3d": -4.1,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.05,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 40.2,
+      "volume_trend_pct_3d": 14.6,
+      "volume_trend_up": true,
+      "daily_change_pct": -2.93,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 7.1,
-      "forward_pe": 18.653973,
-      "peg": 4.16
+      "upside_pct": 7.7,
+      "forward_pe": 18.550173,
+      "peg": 4.1
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 11,
+      "retest_days_ago": 12,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 2.493,
-      "macd_hist_change": -0.288,
+      "macd_hist": 1.878,
+      "macd_hist_change": -0.614,
       "divergence_present": true,
       "gap_days": 10,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 60.8,
-      "rsi_zscore_1y": 0.53,
-      "zscore_quality": 0.166,
+      "rsi": 59.0,
+      "rsi_zscore_1y": 0.43,
+      "zscore_quality": 0.194,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -58,8 +58,8 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 8,
-      "adx_reference": 23.4,
+      "wick_days_ago": 9,
+      "adx_reference": 23.9,
       "volume_confirmed": false,
       "trigger_day_volume": 533100,
       "avg_volume_divergence_window": 1070500,
@@ -68,33 +68,33 @@
         "high": 568.3,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 240,
+        "trigger_day_idx": 239,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 3.7,
-  "score_addon": 29,
+  "entry_atr_stop_pct": 3.6,
+  "score_addon": 28,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -6.6,
-      "volume_trend_pct_3d": -4.1,
-      "volume_trend_up": false,
-      "daily_change_pct": 0.05,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 40.2,
+      "volume_trend_pct_3d": 14.6,
+      "volume_trend_up": true,
+      "daily_change_pct": -2.93,
+      "volatility_label": "변동성큼",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 7.1,
-      "forward_pe": 18.653973,
-      "peg": 4.16
+      "upside_pct": 7.7,
+      "forward_pe": 18.550173,
+      "peg": 4.1
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -111,9 +111,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "pass",
-      "rsi": 60.8,
-      "rsi_zone_quality": 0.832,
+      "status": "warn",
+      "rsi": 59.0,
+      "rsi_zone_quality": 0.76,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 4.0
+      "stop_pct_from_20sma": 3.3
     }
   },
   "sector": "Industrials",
