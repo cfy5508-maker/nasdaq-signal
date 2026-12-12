@@ -1,56 +1,56 @@
 {
   "ticker": "VST",
   "name": "Vistra Corp.",
-  "price": 131.62,
-  "updated": "2026-12-11T11:07:10.106970+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 47,
+  "price": 125.45,
+  "updated": "2026-12-12T11:28:00.683410+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 30,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 49.8,
-      "forward_pe": 13.250219,
-      "peg": 1.6
+      "upside_pct": 57.4,
+      "forward_pe": 12.825782,
+      "peg": 1.63
     },
     "3_divergence_gate": {
-      "status": "neutral",
+      "status": "fail",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 1.535,
-      "macd_hist_change": -0.21,
+      "macd_hist": 0.949,
+      "macd_hist_change": -0.586,
       "divergence_present": false,
-      "gap_days": 11,
+      "gap_days": 25,
       "signal_fresh": null,
       "divergence_quality": null,
-      "rsi_improvement": 5.2
+      "rsi_improvement": 15.6
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 50.4,
-      "rsi_zscore_1y": 0.31,
-      "zscore_quality": 0.173,
-      "zscore_direction_bonus_applied": false
+      "rsi": 44.9,
+      "rsi_zscore_1y": -0.45,
+      "zscore_quality": 0.413,
+      "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "warn",
+      "status": "fail",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,42 +59,35 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 15.2,
+      "adx_reference": 14.8,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": {
-        "low": 115.25,
-        "high": 121.72,
-        "strong": false,
-        "breach": false,
-        "trigger_day_idx": 238,
-        "gap_confirmed": true
-      }
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 7.2,
-  "score_addon": 48,
+  "entry_atr_stop_pct": 7.9,
+  "score_addon": 44,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 49.8,
-      "forward_pe": 13.250219,
-      "peg": 1.6
+      "upside_pct": 57.4,
+      "forward_pe": 12.825782,
+      "peg": 1.63
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -111,9 +104,9 @@
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 50.4,
-      "rsi_zone_quality": 0.417,
+      "status": "fail",
+      "rsi": 44.9,
+      "rsi_zone_quality": 0.194,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.7
+      "stop_pct_from_20sma": 1.8
     }
   },
   "sector": "Utilities",
@@ -133,15 +126,15 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 13,
-    "days_since_trend_start": 12,
-    "gain_since_low_pct": 14.2,
-    "divergence_date_index": 237
+    "days_since_divergence": 14,
+    "days_since_trend_start": 13,
+    "gain_since_low_pct": 8.9,
+    "divergence_date_index": 236
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 115.25,
+    "stop_reference_price": 125.45,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

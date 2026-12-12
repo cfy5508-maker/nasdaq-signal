@@ -1,30 +1,30 @@
 {
   "ticker": "TSLA",
   "name": "Tesla, Inc.",
-  "price": 347.87,
-  "updated": "2026-12-11T11:07:49.290196+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 58,
+  "price": 349.17,
+  "updated": "2026-12-12T11:28:40.218805+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 57,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 26.1,
-      "volume_trend_pct_3d": 2.5,
+      "volume_diff_pct_3m": 18.3,
+      "volume_trend_pct_3d": 25.7,
       "volume_trend_up": true,
-      "daily_change_pct": -3.23,
-      "volatility_label": "급변",
+      "daily_change_pct": 1.26,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 17.8,
-      "forward_pe": 160.67973,
-      "peg": 36.29
+      "upside_pct": 17.3,
+      "forward_pe": 161.2802,
+      "peg": 35.95
     },
     "3_divergence_gate": {
       "status": "warn",
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -6.19,
-      "macd_hist_change": -1.469,
+      "macd_hist": -6.729,
+      "macd_hist_change": -0.539,
       "divergence_present": true,
       "gap_days": 24,
-      "signal_fresh": true,
+      "signal_fresh": false,
       "divergence_quality": 0.368,
       "rsi_improvement": 2.3
     },
     "4_zscore": {
       "status": "warn",
-      "rsi": 38.1,
-      "rsi_zscore_1y": -1.12,
-      "zscore_quality": 0.579,
+      "rsi": 38.6,
+      "rsi_zscore_1y": -1.02,
+      "zscore_quality": 0.555,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,35 +59,35 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 14.9,
+      "adx_reference": 16.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 8.5,
+  "entry_atr_stop_pct": 8.1,
   "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 26.1,
-      "volume_trend_pct_3d": 2.5,
+      "volume_diff_pct_3m": 18.3,
+      "volume_trend_pct_3d": 25.7,
       "volume_trend_up": true,
-      "daily_change_pct": -3.23,
-      "volatility_label": "급변",
+      "daily_change_pct": 1.26,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 17.8,
-      "forward_pe": 160.67973,
-      "peg": 36.29
+      "upside_pct": 17.3,
+      "forward_pe": 161.2802,
+      "peg": 35.95
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -105,7 +105,7 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 38.1,
+      "rsi": 38.6,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 11.1
+      "stop_pct_from_20sma": 10.0
     }
   },
   "sector": "Consumer Cyclical",

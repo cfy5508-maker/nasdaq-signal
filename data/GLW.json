@@ -1,9 +1,9 @@
 {
   "ticker": "GLW",
   "name": "Corning Incorporated",
-  "price": 101.04,
-  "updated": "2026-12-11T11:07:11.296485+00:00",
-  "as_of_date": "2026-12-10",
+  "price": 101.88,
+  "updated": "2026-12-12T11:28:01.914098+00:00",
+  "as_of_date": "2026-12-11",
   "score": 72,
   "stages": {
     "1_market_health": {
@@ -11,19 +11,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 70.1,
-      "forward_pe": 22.203323,
+      "upside_pct": 66.8,
+      "forward_pe": 22.385305,
       "peg": 2.21
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.658,
-      "macd_hist_change": -0.622,
+      "macd_hist": 0.329,
+      "macd_hist_change": -0.329,
       "divergence_present": true,
       "gap_days": 13,
-      "signal_fresh": true,
+      "signal_fresh": false,
       "divergence_quality": 1.0,
       "rsi_improvement": 10.2
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 40.7,
-      "rsi_zscore_1y": -0.93,
-      "zscore_quality": 0.532,
+      "rsi": 41.5,
+      "rsi_zscore_1y": -0.91,
+      "zscore_quality": 0.527,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -66,27 +66,27 @@
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 11.5,
-  "score_addon": 26,
+  "entry_atr_stop_pct": 11.0,
+  "score_addon": 27,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 70.1,
-      "forward_pe": 22.203323,
+      "upside_pct": 66.8,
+      "forward_pe": 22.385305,
       "peg": 2.21
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 40.7,
-      "rsi_zone_quality": 0.029,
+      "rsi": 41.5,
+      "rsi_zone_quality": 0.06,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 7.4
+      "stop_pct_from_20sma": 5.7
     }
   },
   "sector": "Technology",

@@ -1,30 +1,30 @@
 {
   "ticker": "PFE",
   "name": "Pfizer, Inc.",
-  "price": 28.05,
-  "updated": "2026-12-11T11:06:30.153216+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 31,
+  "price": 27.82,
+  "updated": "2026-12-12T11:27:20.525332+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 32,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.6,
-      "forward_pe": 9.526882,
-      "peg": 14.34
+      "upside_pct": 9.5,
+      "forward_pe": 9.448766,
+      "peg": 14.25
     },
     "3_divergence_gate": {
       "status": "warn",
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.002,
-      "macd_hist_change": -0.036,
+      "macd_hist": -0.035,
+      "macd_hist_change": -0.037,
       "divergence_present": true,
-      "gap_days": 13,
+      "gap_days": 14,
       "signal_fresh": true,
-      "divergence_quality": 0.585,
-      "rsi_improvement": 9.5
+      "divergence_quality": 0.511,
+      "rsi_improvement": 7.0
     },
     "4_zscore": {
-      "status": "fail",
-      "rsi": 43.3,
-      "rsi_zscore_1y": -0.99,
-      "zscore_quality": 0.498,
+      "status": "warn",
+      "rsi": 40.8,
+      "rsi_zscore_1y": -1.24,
+      "zscore_quality": 0.56,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 15.3,
+      "adx_reference": 14.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -67,34 +67,34 @@
     }
   },
   "entry_atr_stop_pct": 3.4,
-  "score_addon": 2,
+  "score_addon": 22,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.6,
-      "forward_pe": 9.526882,
-      "peg": 14.34
+      "upside_pct": 9.5,
+      "forward_pe": 9.448766,
+      "peg": 14.25
     },
     "3_pullback_gate": {
-      "status": "fail",
+      "status": "pass",
       "near_sma20": false,
       "near_sma40": false,
       "near_sma60": false,
-      "near_sma120": false,
+      "near_sma120": true,
       "near_sma200": false,
       "near_ma_count": 0,
       "ma_converged_ignored": false,
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 43.3,
-      "rsi_zone_quality": 0.13,
+      "rsi": 40.8,
+      "rsi_zone_quality": 0.032,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.2
+      "stop_pct_from_20sma": 1.8
     }
   },
   "sector": "Healthcare",
@@ -127,7 +127,7 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 28.05,
+    "stop_reference_price": 27.82,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

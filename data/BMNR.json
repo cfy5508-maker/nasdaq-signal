@@ -1,29 +1,29 @@
 {
   "ticker": "BMNR",
   "name": "BitMine Immersion Technologies,",
-  "price": 11.65,
-  "updated": "2026-12-11T11:07:26.372764+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 79,
+  "price": 11.31,
+  "updated": "2026-12-12T11:28:17.181882+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 63,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 288.8,
-      "forward_pe": 12.393617,
+      "upside_pct": 300.5,
+      "forward_pe": 12.031916,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,66 +34,59 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.047,
-      "macd_hist_change": 0.006,
+      "macd_hist": 0.045,
+      "macd_hist_change": -0.002,
       "divergence_present": true,
-      "gap_days": 11,
-      "signal_fresh": false,
-      "divergence_quality": 0.74,
-      "rsi_improvement": 4.8
+      "gap_days": 5,
+      "signal_fresh": true,
+      "divergence_quality": 0.514,
+      "rsi_improvement": 0.3
     },
     "4_zscore": {
       "status": "warn",
-      "rsi": 31.7,
-      "rsi_zscore_1y": -1.31,
-      "zscore_quality": 0.577,
+      "rsi": 30.6,
+      "rsi_zscore_1y": -1.44,
+      "zscore_quality": 0.61,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
-      "status": "pass",
+      "status": "fail",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
-      "long_lower_wick": true,
-      "wick_days_ago": 2,
-      "adx_reference": 39.6,
-      "volume_confirmed": true,
-      "trigger_day_volume": 45030100,
-      "avg_volume_divergence_window": 43437975,
-      "order_block": {
-        "low": 11.65,
-        "high": 11.8,
-        "strong": true,
-        "breach": false,
-        "trigger_day_idx": 249,
-        "gap_confirmed": true
-      }
+      "long_lower_wick": false,
+      "wick_days_ago": null,
+      "adx_reference": 40.3,
+      "volume_confirmed": false,
+      "trigger_day_volume": null,
+      "avg_volume_divergence_window": null,
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 15.6,
-  "score_addon": 55,
+  "entry_atr_stop_pct": 15.5,
+  "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 288.8,
-      "forward_pe": 12.393617,
+      "upside_pct": 300.5,
+      "forward_pe": 12.031916,
       "peg": null
     },
     "3_pullback_gate": {
@@ -112,36 +105,29 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 31.7,
+      "rsi": 30.6,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "pass",
+      "status": "fail",
       "has_reversal_candle": false,
       "reversal_volume_confirmed": false,
-      "wick_present": true,
-      "wick_volume_confirmed": true,
-      "trigger_weight_tier": "wick_volume"
+      "wick_present": false,
+      "wick_volume_confirmed": false,
+      "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 20.7
+      "stop_pct_from_20sma": 21.2
     }
   },
   "sector": "Financial Services",
   "sector_relative_strength_up": false,
-  "uptrend_entry_signal": {
-    "active": true,
-    "phase": "entry",
-    "days_since_divergence": 2,
-    "days_since_trend_start": 1,
-    "gain_since_low_pct": 0.0,
-    "divergence_date_index": 248
-  },
+  "uptrend_entry_signal": null,
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 11.65,
+    "stop_reference_price": 11.31,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

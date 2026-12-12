@@ -1,30 +1,30 @@
 {
   "ticker": "MRK",
   "name": "Merck & Company, Inc.",
-  "price": 139.48,
-  "updated": "2026-12-11T11:07:06.470220+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 72,
+  "price": 139.17,
+  "updated": "2026-12-12T11:27:57.089331+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 73,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": 32.5,
-      "volume_trend_pct_3d": 51.4,
+      "volume_diff_pct_3m": 4.8,
+      "volume_trend_pct_3d": 93.4,
       "volume_trend_up": true,
-      "daily_change_pct": -3.16,
-      "volatility_label": "급변",
+      "daily_change_pct": -0.28,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 15.6,
-      "forward_pe": 15.558334,
-      "peg": 10.7
+      "upside_pct": 15.8,
+      "forward_pe": 15.539407,
+      "peg": 10.76
     },
     "3_divergence_gate": {
       "status": "pass",
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.19,
-      "macd_hist_change": -0.245,
+      "macd_hist": 0.015,
+      "macd_hist_change": -0.176,
       "divergence_present": true,
-      "gap_days": 14,
+      "gap_days": 15,
       "signal_fresh": true,
       "divergence_quality": 1.0,
-      "rsi_improvement": 11.9
+      "rsi_improvement": 11.4
     },
     "4_zscore": {
       "status": "warn",
-      "rsi": 43.9,
-      "rsi_zscore_1y": -1.15,
-      "zscore_quality": 0.538,
+      "rsi": 43.3,
+      "rsi_zscore_1y": -1.2,
+      "zscore_quality": 0.55,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,35 +59,35 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 12.3,
+      "adx_reference": 11.7,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 4.2,
+  "entry_atr_stop_pct": 4.0,
   "score_addon": 51,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": 32.5,
-      "volume_trend_pct_3d": 51.4,
+      "volume_diff_pct_3m": 4.8,
+      "volume_trend_pct_3d": 93.4,
       "volume_trend_up": true,
-      "daily_change_pct": -3.16,
-      "volatility_label": "급변",
+      "daily_change_pct": -0.28,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 15.6,
-      "forward_pe": 15.558334,
-      "peg": 10.7
+      "upside_pct": 15.8,
+      "forward_pe": 15.539407,
+      "peg": 10.76
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 43.9,
-      "rsi_zone_quality": 0.154,
+      "rsi": 43.3,
+      "rsi_zone_quality": 0.133,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -127,7 +127,7 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 139.48,
+    "stop_reference_price": 139.17,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

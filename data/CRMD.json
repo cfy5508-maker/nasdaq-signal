@@ -1,52 +1,52 @@
 {
   "ticker": "CRMD",
   "name": "CorMedix Inc.",
-  "price": 5.2,
-  "updated": "2026-12-11T11:07:35.509447+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 30,
+  "price": 5.31,
+  "updated": "2026-12-12T11:28:26.331189+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 48,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 26.1,
-      "volume_trend_pct_3d": 2.5,
+      "volume_diff_pct_3m": 18.3,
+      "volume_trend_pct_3d": 25.7,
       "volume_trend_up": true,
-      "daily_change_pct": -3.23,
-      "volatility_label": "급변",
+      "daily_change_pct": 1.26,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 165.4,
-      "forward_pe": 14.857142,
+      "upside_pct": 159.9,
+      "forward_pe": 15.171429,
       "peg": 0.05
     },
     "3_divergence_gate": {
-      "status": "fail",
+      "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
-      "retest_divergence": false,
-      "retest_days_ago": null,
+      "retest_divergence": true,
+      "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.08,
-      "macd_hist_change": -0.036,
-      "divergence_present": false,
+      "macd_hist": 0.063,
+      "macd_hist_change": -0.017,
+      "divergence_present": true,
       "gap_days": 15,
-      "signal_fresh": null,
-      "divergence_quality": null,
+      "signal_fresh": true,
+      "divergence_quality": 0.349,
       "rsi_improvement": 15.9
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 40.6,
-      "rsi_zscore_1y": -0.42,
-      "zscore_quality": 0.356,
+      "rsi": 43.1,
+      "rsi_zscore_1y": -0.22,
+      "zscore_quality": 0.305,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,34 +59,34 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 17.4,
+      "adx_reference": 17.3,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 10.7,
-  "score_addon": 42,
+  "entry_atr_stop_pct": 10.2,
+  "score_addon": 43,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 26.1,
-      "volume_trend_pct_3d": 2.5,
+      "volume_diff_pct_3m": 18.3,
+      "volume_trend_pct_3d": 25.7,
       "volume_trend_up": true,
-      "daily_change_pct": -3.23,
-      "volatility_label": "급변",
+      "daily_change_pct": 1.26,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 165.4,
-      "forward_pe": 14.857142,
+      "upside_pct": 159.9,
+      "forward_pe": 15.171429,
       "peg": 0.05
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 40.6,
-      "rsi_zone_quality": 0.025,
+      "rsi": 43.1,
+      "rsi_zone_quality": 0.124,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.9
+      "stop_pct_from_20sma": 0.2
     }
   },
   "sector": "Healthcare",
@@ -126,9 +126,9 @@
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": {
     "active": true,
-    "prior_divergence_date_index": 221,
-    "days_since_prior_divergence": 29,
-    "price_drop_since_pct": 31.9,
+    "prior_divergence_date_index": 220,
+    "days_since_prior_divergence": 30,
+    "price_drop_since_pct": 30.5,
     "rescue_attempted": false
   },
   "downtrend_signal": null,
@@ -138,8 +138,8 @@
   },
   "divergence_stop_signal": {
     "active": true,
-    "days_since_break": 28,
-    "reason": "무효화 이후 28일간 반등시도(음봉고가 돌파) 없음"
+    "days_since_break": 29,
+    "reason": "무효화 이후 29일간 반등시도(음봉고가 돌파) 없음"
   },
   "today_reversal_candle": false,
   "today_reversal_volume_confirmed": false

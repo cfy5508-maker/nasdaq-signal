@@ -1,29 +1,29 @@
 {
   "ticker": "STZ",
   "name": "Constellation Brands, Inc.",
-  "price": 142.65,
-  "updated": "2026-12-11T11:06:31.504584+00:00",
-  "as_of_date": "2026-12-10",
-  "score": 49,
+  "price": 143.57,
+  "updated": "2026-12-12T11:27:21.853098+00:00",
+  "as_of_date": "2026-12-11",
+  "score": 45,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 8.8,
-      "forward_pe": 11.76619,
+      "upside_pct": 8.1,
+      "forward_pe": 11.842075,
       "peg": 0.53
     },
     "3_divergence_gate": {
@@ -33,20 +33,20 @@
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
-      "macd_recovery_bonus_applied": true,
-      "macd_hist": -0.296,
-      "macd_hist_change": -0.218,
+      "macd_recovery_bonus_applied": false,
+      "macd_hist": -0.381,
+      "macd_hist_change": -0.085,
       "divergence_present": true,
       "gap_days": 11,
-      "signal_fresh": true,
-      "divergence_quality": 0.536,
+      "signal_fresh": false,
+      "divergence_quality": 0.433,
       "rsi_improvement": 4.4
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 52.7,
-      "rsi_zscore_1y": 0.24,
-      "zscore_quality": 0.189,
+      "rsi": 54.5,
+      "rsi_zscore_1y": 0.38,
+      "zscore_quality": 0.154,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,34 +59,34 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 23.9,
+      "adx_reference": 23.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 3.8,
-  "score_addon": 51,
+  "entry_atr_stop_pct": 3.7,
+  "score_addon": 52,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 40.2,
-      "volume_trend_pct_3d": 14.6,
+      "volume_diff_pct_3m": 22.1,
+      "volume_trend_pct_3d": 38.8,
       "volume_trend_up": true,
-      "daily_change_pct": -2.93,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 0.25,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 8.8,
-      "forward_pe": 11.76619,
+      "upside_pct": 8.1,
+      "forward_pe": 11.842075,
       "peg": 0.53
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 52.7,
-      "rsi_zone_quality": 0.508,
+      "rsi": 54.5,
+      "rsi_zone_quality": 0.582,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.4
+      "stop_pct_from_20sma": 0.3
     }
   },
   "sector": "Consumer Defensive",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 14,
-    "days_since_trend_start": 4,
-    "gain_since_low_pct": 0.9,
-    "divergence_date_index": 236
+    "days_since_divergence": 15,
+    "days_since_trend_start": 5,
+    "gain_since_low_pct": 1.5,
+    "divergence_date_index": 235
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
