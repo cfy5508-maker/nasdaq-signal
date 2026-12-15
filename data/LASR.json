@@ -1,9 +1,9 @@
 {
   "ticker": "LASR",
   "name": "nLIGHT, Inc.",
-  "price": 39.4,
-  "updated": "2026-12-14T09:40:08.965400+00:00",
-  "as_of_date": "2026-12-11",
+  "price": 38.37,
+  "updated": "2026-12-15T15:39:31.968469+00:00",
+  "as_of_date": "2026-12-14",
   "score": 48,
   "stages": {
     "1_market_health": {
@@ -11,10 +11,10 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 18.3,
-      "volume_trend_pct_3d": 25.7,
+      "volume_diff_pct_3m": -18.3,
+      "volume_trend_pct_3d": 29.4,
       "volume_trend_up": true,
-      "daily_change_pct": 1.26,
+      "daily_change_pct": -1.37,
       "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 44.7,
-      "forward_pe": 45.7549,
+      "upside_pct": 48.6,
+      "forward_pe": 44.941998,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.113,
-      "macd_hist_change": 0.015,
+      "macd_hist": 0.049,
+      "macd_hist_change": -0.064,
       "divergence_present": true,
       "gap_days": 22,
       "signal_fresh": true,
-      "divergence_quality": 0.39,
+      "divergence_quality": 0.323,
       "rsi_improvement": 20.5
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 51.8,
-      "rsi_zscore_1y": 0.09,
-      "zscore_quality": 0.278,
+      "rsi": 49.8,
+      "rsi_zscore_1y": -0.08,
+      "zscore_quality": 0.32,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,25 +59,25 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 13.2,
+      "adx_reference": 12.7,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 10.8,
-  "score_addon": 53,
+  "entry_atr_stop_pct": 10.9,
+  "score_addon": 52,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 18.3,
-      "volume_trend_pct_3d": 25.7,
+      "volume_diff_pct_3m": -18.3,
+      "volume_trend_pct_3d": 29.4,
       "volume_trend_up": true,
-      "daily_change_pct": 1.26,
+      "daily_change_pct": -1.37,
       "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,18 +85,18 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 44.7,
-      "forward_pe": 45.7549,
+      "upside_pct": 48.6,
+      "forward_pe": 44.941998,
       "peg": null
     },
     "3_pullback_gate": {
       "status": "pass",
       "near_sma20": false,
-      "near_sma40": false,
+      "near_sma40": true,
       "near_sma60": true,
       "near_sma120": false,
       "near_sma200": false,
-      "near_ma_count": 0,
+      "near_ma_count": 1,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
       "was_above_40_recently": true,
@@ -104,9 +104,9 @@
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 51.8,
-      "rsi_zone_quality": 0.471,
+      "status": "fail",
+      "rsi": 49.8,
+      "rsi_zone_quality": 0.391,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.4
+      "stop_pct_from_20sma": 1.2
     }
   },
   "sector": "Technology",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 25,
-    "days_since_trend_start": 24,
-    "gain_since_low_pct": 34.3,
-    "divergence_date_index": 225
+    "days_since_divergence": 26,
+    "days_since_trend_start": 25,
+    "gain_since_low_pct": 30.8,
+    "divergence_date_index": 224
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

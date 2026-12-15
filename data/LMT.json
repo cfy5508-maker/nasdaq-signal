@@ -1,21 +1,21 @@
 {
   "ticker": "LMT",
   "name": "Lockheed Martin Corporation",
-  "price": 610.34,
-  "updated": "2026-12-14T09:40:07.030814+00:00",
-  "as_of_date": "2026-12-11",
-  "score": 34,
+  "price": 610.31,
+  "updated": "2026-12-15T15:39:29.504553+00:00",
+  "as_of_date": "2026-12-14",
+  "score": 40,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
@@ -23,7 +23,7 @@
     "2_fundamentals": {
       "status": "fail",
       "upside_pct": 9.1,
-      "forward_pe": 18.30988,
+      "forward_pe": 18.16618,
       "peg": 4.05
     },
     "3_divergence_gate": {
@@ -33,52 +33,52 @@
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
-      "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.796,
-      "macd_hist_change": -1.082,
+      "macd_recovery_bonus_applied": true,
+      "macd_hist": -0.014,
+      "macd_hist_change": -0.81,
       "divergence_present": true,
-      "gap_days": 14,
+      "gap_days": 15,
       "signal_fresh": true,
       "divergence_quality": 1.0,
-      "rsi_improvement": 11.2
+      "rsi_improvement": 11.1
     },
     "4_zscore": {
       "status": "fail",
       "rsi": 55.0,
-      "rsi_zscore_1y": 0.16,
-      "zscore_quality": 0.259,
+      "rsi_zscore_1y": 0.17,
+      "zscore_quality": 0.258,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "warn",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
-      "long_lower_wick": false,
-      "wick_days_ago": null,
-      "adx_reference": 23.5,
+      "long_lower_wick": true,
+      "wick_days_ago": 0,
+      "adx_reference": 22.5,
       "volume_confirmed": false,
-      "trigger_day_volume": null,
-      "avg_volume_divergence_window": null,
+      "trigger_day_volume": 683400,
+      "avg_volume_divergence_window": 1102581,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 3.6,
-  "score_addon": 23,
+  "entry_atr_stop_pct": 3.5,
+  "score_addon": 44,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
@@ -86,7 +86,7 @@
     "2_fundamentals": {
       "status": "fail",
       "upside_pct": 9.1,
-      "forward_pe": 18.30988,
+      "forward_pe": 18.16618,
       "peg": 4.05
     },
     "3_pullback_gate": {
@@ -106,19 +106,19 @@
     "4_rsi_zone": {
       "status": "warn",
       "rsi": 55.0,
-      "rsi_zone_quality": 0.599,
+      "rsi_zone_quality": 0.598,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "fail",
+      "status": "warn",
       "has_reversal_candle": false,
       "reversal_volume_confirmed": false,
-      "wick_present": false,
+      "wick_present": true,
       "wick_volume_confirmed": false,
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.0
+      "stop_pct_from_20sma": 1.8
     }
   },
   "sector": "Industrials",
@@ -127,7 +127,7 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 610.34,
+    "stop_reference_price": 610.31,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

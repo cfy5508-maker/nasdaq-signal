@@ -1,29 +1,29 @@
 {
   "ticker": "OKLO",
   "name": "Oklo Inc.",
-  "price": 18.13,
-  "updated": "2026-12-14T09:40:55.322786+00:00",
-  "as_of_date": "2026-12-11",
-  "score": 71,
+  "price": 18.41,
+  "updated": "2026-12-15T15:40:33.416447+00:00",
+  "as_of_date": "2026-12-14",
+  "score": 70,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 166.8,
-      "forward_pe": -15.953047,
+      "upside_pct": 154.1,
+      "forward_pe": -15.724268,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.014,
-      "macd_hist_change": -0.047,
+      "macd_hist": 0.019,
+      "macd_hist_change": 0.004,
       "divergence_present": true,
       "gap_days": 25,
-      "signal_fresh": true,
+      "signal_fresh": false,
       "divergence_quality": 1.0,
       "rsi_improvement": 17.4
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 35.9,
-      "rsi_zscore_1y": -0.76,
-      "zscore_quality": 0.491,
+      "rsi": 37.2,
+      "rsi_zscore_1y": -0.63,
+      "zscore_quality": 0.457,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,14 +59,14 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 29.1,
+      "adx_reference": 28.8,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 15.1,
+  "entry_atr_stop_pct": 14.4,
   "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
@@ -74,19 +74,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 166.8,
-      "forward_pe": -15.953047,
+      "upside_pct": 154.1,
+      "forward_pe": -15.724268,
       "peg": null
     },
     "3_pullback_gate": {
@@ -105,7 +105,7 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 35.9,
+      "rsi": 37.2,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 14.7
+      "stop_pct_from_20sma": 11.4
     }
   },
   "sector": "Utilities",

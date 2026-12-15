@@ -1,52 +1,52 @@
 {
   "ticker": "GLW",
   "name": "Corning Incorporated",
-  "price": 101.88,
-  "updated": "2026-12-14T09:40:34.288728+00:00",
-  "as_of_date": "2026-12-11",
-  "score": 72,
+  "price": 100.25,
+  "updated": "2026-12-15T15:40:05.565131+00:00",
+  "as_of_date": "2026-12-14",
+  "score": 60,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 66.8,
-      "forward_pe": 22.385305,
-      "peg": 2.11
+      "upside_pct": 69.5,
+      "forward_pe": 21.98541,
+      "peg": 2.07
     },
     "3_divergence_gate": {
-      "status": "pass",
+      "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.329,
-      "macd_hist_change": -0.329,
+      "macd_hist": 0.043,
+      "macd_hist_change": -0.286,
       "divergence_present": true,
-      "gap_days": 13,
-      "signal_fresh": false,
-      "divergence_quality": 1.0,
-      "rsi_improvement": 10.2
+      "gap_days": 15,
+      "signal_fresh": true,
+      "divergence_quality": 0.595,
+      "rsi_improvement": 9.8
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 41.5,
-      "rsi_zscore_1y": -0.91,
-      "zscore_quality": 0.527,
+      "rsi": 40.4,
+      "rsi_zscore_1y": -0.99,
+      "zscore_quality": 0.548,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,35 +59,35 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 21.5,
+      "adx_reference": 21.4,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 11.0,
-  "score_addon": 27,
+  "entry_atr_stop_pct": 10.8,
+  "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 66.8,
-      "forward_pe": 22.385305,
-      "peg": 2.11
+      "upside_pct": 69.5,
+      "forward_pe": 21.98541,
+      "peg": 2.07
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 41.5,
-      "rsi_zone_quality": 0.06,
+      "rsi": 40.4,
+      "rsi_zone_quality": 0.016,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.7
+      "stop_pct_from_20sma": 6.7
     }
   },
   "sector": "Technology",
@@ -127,7 +127,7 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 101.04,
+    "stop_reference_price": 100.25,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

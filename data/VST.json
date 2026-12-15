@@ -1,52 +1,52 @@
 {
   "ticker": "VST",
   "name": "Vistra Corp.",
-  "price": 125.45,
-  "updated": "2026-12-14T09:40:33.305154+00:00",
-  "as_of_date": "2026-12-11",
-  "score": 30,
+  "price": 127.6,
+  "updated": "2026-12-15T15:40:04.303965+00:00",
+  "as_of_date": "2026-12-14",
+  "score": 49,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 57.4,
-      "forward_pe": 12.825782,
-      "peg": 1.56
+      "upside_pct": 54.8,
+      "forward_pe": 13.231815,
+      "peg": 1.58
     },
     "3_divergence_gate": {
-      "status": "fail",
+      "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
-      "retest_divergence": false,
-      "retest_days_ago": null,
+      "retest_divergence": true,
+      "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.949,
-      "macd_hist_change": -0.586,
-      "divergence_present": false,
+      "macd_hist": 0.687,
+      "macd_hist_change": -0.262,
+      "divergence_present": true,
       "gap_days": 25,
-      "signal_fresh": null,
-      "divergence_quality": null,
+      "signal_fresh": true,
+      "divergence_quality": 0.34,
       "rsi_improvement": 15.6
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 44.9,
-      "rsi_zscore_1y": -0.45,
-      "zscore_quality": 0.413,
+      "rsi": 47.0,
+      "rsi_zscore_1y": -0.16,
+      "zscore_quality": 0.341,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,35 +59,35 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 14.8,
+      "adx_reference": 14.4,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 7.9,
-  "score_addon": 44,
+  "entry_atr_stop_pct": 7.6,
+  "score_addon": 46,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 22.1,
-      "volume_trend_pct_3d": 38.8,
+      "volume_diff_pct_3m": 1.7,
+      "volume_trend_pct_3d": 51.2,
       "volume_trend_up": true,
-      "daily_change_pct": 0.25,
-      "volatility_label": "정상",
+      "daily_change_pct": -1.11,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 57.4,
-      "forward_pe": 12.825782,
-      "peg": 1.56
+      "upside_pct": 54.8,
+      "forward_pe": 13.231815,
+      "peg": 1.58
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 44.9,
-      "rsi_zone_quality": 0.194,
+      "rsi": 47.0,
+      "rsi_zone_quality": 0.282,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.8
+      "stop_pct_from_20sma": 0.2
     }
   },
   "sector": "Utilities",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 14,
-    "days_since_trend_start": 13,
-    "gain_since_low_pct": 8.9,
-    "divergence_date_index": 236
+    "days_since_divergence": 15,
+    "days_since_trend_start": 14,
+    "gain_since_low_pct": 10.7,
+    "divergence_date_index": 235
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
