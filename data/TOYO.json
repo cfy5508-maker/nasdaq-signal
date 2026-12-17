@@ -1,9 +1,9 @@
 {
   "ticker": "TOYO",
   "name": "TOYO Co., Ltd",
-  "price": 2.92,
-  "updated": "2026-12-16T09:36:40.977861+00:00",
-  "as_of_date": "2026-12-14",
+  "price": 3.51,
+  "updated": "2026-12-17T01:54:24.689085+00:00",
+  "as_of_date": "2026-12-15",
   "score": 30,
   "stages": {
     "1_market_health": {
@@ -11,19 +11,19 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -16.8,
-      "volume_trend_pct_3d": 30.0,
+      "volume_diff_pct_3m": -8.4,
+      "volume_trend_pct_3d": 0.1,
       "volume_trend_up": true,
-      "daily_change_pct": -1.37,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.83,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 379.5,
-      "forward_pe": 0.86453205,
+      "upside_pct": 298.9,
+      "forward_pe": 0.91871923,
       "peg": 0.0
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.055,
-      "macd_hist_change": 0.004,
+      "macd_hist": -0.009,
+      "macd_hist_change": 0.046,
       "divergence_present": false,
       "gap_days": 5,
       "signal_fresh": null,
@@ -43,14 +43,14 @@
       "rsi_improvement": -0.8
     },
     "4_zscore": {
-      "status": "warn",
-      "rsi": 31.7,
-      "rsi_zscore_1y": -1.16,
-      "zscore_quality": 0.541,
+      "status": "fail",
+      "rsi": 46.9,
+      "rsi_zscore_1y": -0.1,
+      "zscore_quality": 0.274,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "pass",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,34 +59,41 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 35.2,
+      "adx_reference": 33.9,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": null
+      "order_block": {
+        "low": 2.92,
+        "high": 3.08,
+        "strong": true,
+        "breach": false,
+        "trigger_day_idx": 249,
+        "gap_confirmed": true
+      }
     }
   },
-  "entry_atr_stop_pct": 14.9,
-  "score_addon": 26,
+  "entry_atr_stop_pct": 13.4,
+  "score_addon": 29,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -16.8,
-      "volume_trend_pct_3d": 30.0,
+      "volume_diff_pct_3m": -8.4,
+      "volume_trend_pct_3d": 0.1,
       "volume_trend_up": true,
-      "daily_change_pct": -1.37,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.83,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 379.5,
-      "forward_pe": 0.86453205,
+      "upside_pct": 298.9,
+      "forward_pe": 0.91871923,
       "peg": 0.0
     },
     "3_pullback_gate": {
@@ -105,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 31.7,
-      "rsi_zone_quality": 0.0,
+      "rsi": 46.9,
+      "rsi_zone_quality": 0.277,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,29 +125,25 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 21.4
+      "stop_pct_from_20sma": 0.0
     }
   },
   "sector": "Technology",
-  "sector_relative_strength_up": false,
+  "sector_relative_strength_up": true,
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": {
     "active": true,
-    "prior_divergence_date_index": 243,
-    "days_since_prior_divergence": 6,
-    "price_drop_since_pct": 15.9,
-    "rescue_attempted": false
+    "prior_divergence_date_index": 242,
+    "days_since_prior_divergence": 7,
+    "price_drop_since_pct": -1.2,
+    "rescue_attempted": true
   },
   "downtrend_signal": null,
   "pullback_stop_signal": {
     "stop_reference_price": 2.92,
     "stopped_out": false
   },
-  "divergence_stop_signal": {
-    "active": true,
-    "days_since_break": 5,
-    "reason": "무효화 이후 5일간 반등시도(음봉고가 돌파) 없음"
-  },
+  "divergence_stop_signal": null,
   "today_reversal_candle": false,
   "today_reversal_volume_confirmed": false
 }

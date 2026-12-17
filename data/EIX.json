@@ -1,20 +1,20 @@
 {
   "ticker": "EIX",
   "name": "Edison International",
-  "price": 62.88,
-  "updated": "2026-12-16T09:37:59.135849+00:00",
-  "as_of_date": "2026-12-14",
-  "score": 10,
+  "price": 63.33,
+  "updated": "2026-12-17T01:55:38.376096+00:00",
+  "as_of_date": "2026-12-15",
+  "score": 15,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 3.0,
-      "volume_trend_pct_3d": 51.8,
+      "volume_diff_pct_3m": 51.2,
+      "volume_trend_pct_3d": 25.7,
       "volume_trend_up": true,
-      "daily_change_pct": -1.11,
+      "daily_change_pct": -1.27,
       "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 1.5,
-      "forward_pe": 9.752199,
+      "upside_pct": 0.8,
+      "forward_pe": 9.636245,
       "peg": 0.19
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.335,
-      "macd_hist_change": 0.034,
+      "macd_hist": -0.277,
+      "macd_hist_change": 0.058,
       "divergence_present": false,
       "gap_days": 12,
       "signal_fresh": null,
@@ -44,13 +44,13 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 54.4,
-      "rsi_zscore_1y": -0.02,
-      "zscore_quality": 0.304,
+      "rsi": 56.3,
+      "rsi_zscore_1y": 0.15,
+      "zscore_quality": 0.263,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "warn",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,25 +59,32 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 26.5,
+      "adx_reference": 25.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": null
+      "order_block": {
+        "low": 60.62,
+        "high": 62.91,
+        "strong": false,
+        "breach": false,
+        "trigger_day_idx": 249,
+        "gap_confirmed": true
+      }
     }
   },
-  "entry_atr_stop_pct": 3.7,
-  "score_addon": 7,
+  "entry_atr_stop_pct": 3.8,
+  "score_addon": 8,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 3.0,
-      "volume_trend_pct_3d": 51.8,
+      "volume_diff_pct_3m": 51.2,
+      "volume_trend_pct_3d": 25.7,
       "volume_trend_up": true,
-      "daily_change_pct": -1.11,
+      "daily_change_pct": -1.27,
       "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +92,8 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 1.5,
-      "forward_pe": 9.752199,
+      "upside_pct": 0.8,
+      "forward_pe": 9.636245,
       "peg": 0.19
     },
     "3_pullback_gate": {
@@ -105,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 54.4,
-      "rsi_zone_quality": 0.576,
+      "rsi": 56.3,
+      "rsi_zone_quality": 0.652,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.1
+      "stop_pct_from_20sma": 0.5
     }
   },
   "sector": "Utilities",

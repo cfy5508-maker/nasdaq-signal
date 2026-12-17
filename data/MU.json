@@ -1,29 +1,29 @@
 {
   "ticker": "MU",
   "name": "Micron Technology, Inc.",
-  "price": 739.65,
-  "updated": "2026-12-16T09:37:13.820722+00:00",
-  "as_of_date": "2026-12-14",
-  "score": 62,
+  "price": 743.26,
+  "updated": "2026-12-17T01:54:55.650320+00:00",
+  "as_of_date": "2026-12-15",
+  "score": 61,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -16.8,
-      "volume_trend_pct_3d": 30.0,
+      "volume_diff_pct_3m": -8.4,
+      "volume_trend_pct_3d": 0.1,
       "volume_trend_up": true,
-      "daily_change_pct": -1.37,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.83,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 88.5,
-      "forward_pe": 3.647576,
+      "upside_pct": 87.6,
+      "forward_pe": 3.934814,
       "peg": 0.14
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 14.813,
-      "macd_hist_change": 0.013,
+      "macd_hist": 14.581,
+      "macd_hist_change": -0.232,
       "divergence_present": false,
       "gap_days": 11,
       "signal_fresh": null,
@@ -44,36 +44,36 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 50.1,
-      "rsi_zscore_1y": -0.44,
-      "zscore_quality": 0.41,
+      "rsi": 50.4,
+      "rsi_zscore_1y": -0.41,
+      "zscore_quality": 0.403,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
       "status": "pass",
-      "breakout_confirmed": false,
-      "pattern": null,
-      "days_ago": null,
+      "breakout_confirmed": true,
+      "pattern": "불리시엔걸핑",
+      "days_ago": 4,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 21.1,
-      "volume_confirmed": false,
-      "trigger_day_volume": null,
-      "avg_volume_divergence_window": null,
+      "adx_reference": 20.3,
+      "volume_confirmed": true,
+      "trigger_day_volume": 50280700,
+      "avg_volume_divergence_window": 38988683,
       "order_block": {
         "low": 665.15,
         "high": 682.31,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 245,
         "gap_confirmed": false
       }
     }
   },
-  "entry_atr_stop_pct": 12.8,
+  "entry_atr_stop_pct": 12.3,
   "score_addon": 31,
   "stages_addon": {
     "1_market_health": {
@@ -81,19 +81,19 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -16.8,
-      "volume_trend_pct_3d": 30.0,
+      "volume_diff_pct_3m": -8.4,
+      "volume_trend_pct_3d": 0.1,
       "volume_trend_up": true,
-      "daily_change_pct": -1.37,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.83,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 88.5,
-      "forward_pe": 3.647576,
+      "upside_pct": 87.6,
+      "forward_pe": 3.934814,
       "peg": 0.14
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 50.1,
-      "rsi_zone_quality": 0.403,
+      "rsi": 50.4,
+      "rsi_zone_quality": 0.417,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.9
+      "stop_pct_from_20sma": 6.2
     }
   },
   "sector": "Technology",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 15,
-    "days_since_trend_start": 14,
-    "gain_since_low_pct": 24.4,
-    "divergence_date_index": 234
+    "days_since_divergence": 16,
+    "days_since_trend_start": 15,
+    "gain_since_low_pct": 25.0,
+    "divergence_date_index": 233
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

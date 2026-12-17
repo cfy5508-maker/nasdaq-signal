@@ -1,52 +1,52 @@
 {
   "ticker": "AEP",
   "name": "American Electric Power Company",
-  "price": 122.81,
-  "updated": "2026-12-16T09:37:50.498682+00:00",
-  "as_of_date": "2026-12-14",
-  "score": 59,
+  "price": 121.02,
+  "updated": "2026-12-17T01:55:30.060087+00:00",
+  "as_of_date": "2026-12-15",
+  "score": 30,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -16.8,
-      "volume_trend_pct_3d": 30.0,
+      "volume_diff_pct_3m": -8.4,
+      "volume_trend_pct_3d": 0.1,
       "volume_trend_up": true,
-      "daily_change_pct": -1.37,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.83,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 15.2,
-      "forward_pe": 17.529222,
+      "upside_pct": 17.5,
+      "forward_pe": 17.596392,
       "peg": 3.89
     },
     "3_divergence_gate": {
-      "status": "warn",
+      "status": "fail",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
-      "retest_divergence": true,
-      "retest_days_ago": 0,
+      "retest_divergence": false,
+      "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.778,
-      "macd_hist_change": -0.065,
-      "divergence_present": true,
-      "gap_days": 15,
-      "signal_fresh": true,
-      "divergence_quality": 0.453,
-      "rsi_improvement": -10.2
+      "macd_hist": -0.893,
+      "macd_hist_change": -0.116,
+      "divergence_present": false,
+      "gap_days": 17,
+      "signal_fresh": null,
+      "divergence_quality": null,
+      "rsi_improvement": -8.2
     },
     "4_zscore": {
       "status": "warn",
-      "rsi": 39.7,
-      "rsi_zscore_1y": -1.17,
-      "zscore_quality": 0.543,
+      "rsi": 36.1,
+      "rsi_zscore_1y": -1.47,
+      "zscore_quality": 0.618,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,14 +59,14 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 17.5,
+      "adx_reference": 18.8,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 3.1,
+  "entry_atr_stop_pct": 3.2,
   "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
@@ -74,19 +74,19 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -16.8,
-      "volume_trend_pct_3d": 30.0,
+      "volume_diff_pct_3m": -8.4,
+      "volume_trend_pct_3d": 0.1,
       "volume_trend_up": true,
-      "daily_change_pct": -1.37,
-      "volatility_label": "다소변동",
+      "daily_change_pct": -0.83,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 15.2,
-      "forward_pe": 17.529222,
+      "upside_pct": 17.5,
+      "forward_pe": 17.596392,
       "peg": 3.89
     },
     "3_pullback_gate": {
@@ -105,7 +105,7 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 39.7,
+      "rsi": 36.1,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.3
+      "stop_pct_from_20sma": 4.5
     }
   },
   "sector": "Utilities",
@@ -126,14 +126,14 @@
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": {
     "active": true,
-    "prior_divergence_date_index": 245,
-    "days_since_prior_divergence": 4,
-    "price_drop_since_pct": 2.7,
+    "prior_divergence_date_index": 244,
+    "days_since_prior_divergence": 5,
+    "price_drop_since_pct": 4.1,
     "rescue_attempted": false
   },
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 121.17,
+    "stop_reference_price": 121.02,
     "stopped_out": false
   },
   "divergence_stop_signal": null,
