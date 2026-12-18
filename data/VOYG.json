@@ -1,29 +1,29 @@
 {
   "ticker": "VOYG",
   "name": "Voyager Technologies, Inc.",
-  "price": 18.74,
-  "updated": "2026-12-17T01:54:36.353166+00:00",
-  "as_of_date": "2026-12-15",
-  "score": 59,
+  "price": 19.24,
+  "updated": "2026-12-18T00:58:02.939736+00:00",
+  "as_of_date": "2026-12-17",
+  "score": 60,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 51.2,
-      "volume_trend_pct_3d": 25.7,
+      "volume_diff_pct_3m": 47.4,
+      "volume_trend_pct_3d": 17.8,
       "volume_trend_up": true,
-      "daily_change_pct": -1.27,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 3.3,
+      "volatility_label": "급변",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 115.4,
-      "forward_pe": -11.534832,
+      "upside_pct": 107.4,
+      "forward_pe": -12.02222,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,23 +34,23 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.079,
-      "macd_hist_change": -0.105,
+      "macd_hist": 0.018,
+      "macd_hist_change": 0.014,
       "divergence_present": true,
-      "gap_days": 14,
-      "signal_fresh": true,
-      "divergence_quality": 0.42,
-      "rsi_improvement": 4.0
+      "gap_days": 15,
+      "signal_fresh": false,
+      "divergence_quality": 0.394,
+      "rsi_improvement": 3.1
     },
     "4_zscore": {
-      "status": "warn",
-      "rsi": 36.5,
-      "rsi_zscore_1y": -1.06,
-      "zscore_quality": 0.564,
+      "status": "fail",
+      "rsi": 39.8,
+      "rsi_zscore_1y": -0.77,
+      "zscore_quality": 0.493,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "warn",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,14 +59,21 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 24.0,
+      "adx_reference": 24.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": null
+      "order_block": {
+        "low": 18.46,
+        "high": 19.0,
+        "strong": false,
+        "breach": false,
+        "trigger_day_idx": 250,
+        "gap_confirmed": true
+      }
     }
   },
-  "entry_atr_stop_pct": 15.7,
+  "entry_atr_stop_pct": 14.7,
   "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
@@ -74,19 +81,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 51.2,
-      "volume_trend_pct_3d": 25.7,
+      "volume_diff_pct_3m": 47.4,
+      "volume_trend_pct_3d": 17.8,
       "volume_trend_up": true,
-      "daily_change_pct": -1.27,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 3.3,
+      "volatility_label": "급변",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 115.4,
-      "forward_pe": -11.534832,
+      "upside_pct": 107.4,
+      "forward_pe": -12.02222,
       "peg": null
     },
     "3_pullback_gate": {
@@ -105,7 +112,7 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 36.5,
+      "rsi": 39.8,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
@@ -118,16 +125,23 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 9.9
+      "stop_pct_from_20sma": 4.5
     }
   },
   "sector": "Industrials",
   "sector_relative_strength_up": false,
-  "uptrend_entry_signal": null,
+  "uptrend_entry_signal": {
+    "active": true,
+    "phase": "entry",
+    "days_since_divergence": 1,
+    "days_since_trend_start": 0,
+    "gain_since_low_pct": 4.2,
+    "divergence_date_index": 249
+  },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 18.74,
+    "stop_reference_price": 18.46,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

@@ -1,52 +1,52 @@
 {
   "ticker": "TER",
   "name": "Teradyne, Inc.",
-  "price": 217.92,
-  "updated": "2026-12-17T01:54:46.852869+00:00",
-  "as_of_date": "2026-12-15",
-  "score": 72,
+  "price": 255.2,
+  "updated": "2026-12-18T00:58:12.911504+00:00",
+  "as_of_date": "2026-12-17",
+  "score": 45,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -8.4,
-      "volume_trend_pct_3d": 0.1,
-      "volume_trend_up": true,
-      "daily_change_pct": -0.83,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 23.6,
+      "volume_trend_pct_3d": -1.3,
+      "volume_trend_up": false,
+      "daily_change_pct": 4.45,
+      "volatility_label": "급변",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 75.8,
-      "forward_pe": 19.744827,
-      "peg": 2.44
+      "upside_pct": 47.7,
+      "forward_pe": 21.199377,
+      "peg": 2.63
     },
     "3_divergence_gate": {
-      "status": "pass",
+      "status": "neutral",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 2.253,
-      "macd_hist_change": -0.281,
-      "divergence_present": true,
+      "macd_hist": 5.144,
+      "macd_hist_change": 1.777,
+      "divergence_present": false,
       "gap_days": 13,
-      "signal_fresh": false,
-      "divergence_quality": 1.0,
+      "signal_fresh": null,
+      "divergence_quality": null,
       "rsi_improvement": 10.1
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 42.2,
-      "rsi_zscore_1y": -0.85,
-      "zscore_quality": 0.513,
+      "rsi": 54.2,
+      "rsi_zscore_1y": 0.11,
+      "zscore_quality": 0.273,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,35 +59,35 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 25.2,
+      "adx_reference": 22.6,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 12.5,
-  "score_addon": 27,
+  "entry_atr_stop_pct": 10.9,
+  "score_addon": 33,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -8.4,
-      "volume_trend_pct_3d": 0.1,
-      "volume_trend_up": true,
-      "daily_change_pct": -0.83,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": 23.6,
+      "volume_trend_pct_3d": -1.3,
+      "volume_trend_up": false,
+      "daily_change_pct": 4.45,
+      "volatility_label": "급변",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 75.8,
-      "forward_pe": 19.744827,
-      "peg": 2.44
+      "upside_pct": 47.7,
+      "forward_pe": 21.199377,
+      "peg": 2.63
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -104,9 +104,9 @@
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "fail",
-      "rsi": 42.2,
-      "rsi_zone_quality": 0.088,
+      "status": "warn",
+      "rsi": 54.2,
+      "rsi_zone_quality": 0.568,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 4.3
+      "stop_pct_from_20sma": 10.5
     }
   },
   "sector": "Technology",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 3,
-    "days_since_trend_start": 2,
-    "gain_since_low_pct": 3.1,
-    "divergence_date_index": 246
+    "days_since_divergence": 5,
+    "days_since_trend_start": 4,
+    "gain_since_low_pct": 20.7,
+    "divergence_date_index": 245
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
