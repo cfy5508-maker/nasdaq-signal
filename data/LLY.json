@@ -1,9 +1,9 @@
 {
   "ticker": "LLY",
   "name": "Eli Lilly and Company",
-  "price": 1325.0,
-  "updated": "2026-12-18T00:58:20.355673+00:00",
-  "as_of_date": "2026-12-17",
+  "price": 1315.0,
+  "updated": "2026-12-19T00:53:03.738349+00:00",
+  "as_of_date": "2026-12-18",
   "score": 30,
   "stages": {
     "1_market_health": {
@@ -11,20 +11,20 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 47.4,
-      "volume_trend_pct_3d": 17.8,
+      "volume_diff_pct_3m": 95.9,
+      "volume_trend_pct_3d": 27.7,
       "volume_trend_up": true,
-      "daily_change_pct": 3.3,
-      "volatility_label": "급변",
+      "daily_change_pct": 1.15,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 15.3,
-      "forward_pe": 25.92676,
-      "peg": 1.19
+      "upside_pct": 16.2,
+      "forward_pe": 25.731087,
+      "peg": 1.18
     },
     "3_divergence_gate": {
       "status": "fail",
@@ -34,60 +34,60 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -12.931,
-      "macd_hist_change": -0.932,
+      "macd_hist": -13.568,
+      "macd_hist_change": -0.637,
       "divergence_present": false,
-      "gap_days": 18,
+      "gap_days": 19,
       "signal_fresh": null,
       "divergence_quality": null,
-      "rsi_improvement": -9.9
+      "rsi_improvement": -11.6
     },
     "4_zscore": {
       "status": "warn",
-      "rsi": 39.8,
-      "rsi_zscore_1y": -1.23,
-      "zscore_quality": 0.558,
+      "rsi": 38.1,
+      "rsi_zscore_1y": -1.36,
+      "zscore_quality": 0.591,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "pass",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
-      "long_lower_wick": false,
-      "wick_days_ago": null,
-      "adx_reference": 21.2,
-      "volume_confirmed": false,
-      "trigger_day_volume": null,
-      "avg_volume_divergence_window": null,
+      "long_lower_wick": true,
+      "wick_days_ago": 0,
+      "adx_reference": 21.9,
+      "volume_confirmed": true,
+      "trigger_day_volume": 5561157,
+      "avg_volume_divergence_window": 3159123,
       "order_block": null
     }
   },
   "entry_atr_stop_pct": 4.0,
-  "score_addon": 47,
+  "score_addon": 82,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 47.4,
-      "volume_trend_pct_3d": 17.8,
+      "volume_diff_pct_3m": 95.9,
+      "volume_trend_pct_3d": 27.7,
       "volume_trend_up": true,
-      "daily_change_pct": 3.3,
-      "volatility_label": "급변",
+      "daily_change_pct": 1.15,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 15.3,
-      "forward_pe": 25.92676,
-      "peg": 1.19
+      "upside_pct": 16.2,
+      "forward_pe": 25.731087,
+      "peg": 1.18
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -105,20 +105,20 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 39.8,
+      "rsi": 38.1,
       "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "fail",
+      "status": "pass",
       "has_reversal_candle": false,
       "reversal_volume_confirmed": false,
-      "wick_present": false,
-      "wick_volume_confirmed": false,
-      "trigger_weight_tier": null
+      "wick_present": true,
+      "wick_volume_confirmed": true,
+      "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 4.2
+      "stop_pct_from_20sma": 4.9
     }
   },
   "sector": "Healthcare",
@@ -128,12 +128,12 @@
   "downtrend_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_trend_start": 6,
-    "divergence_date_index": 229,
-    "price_vs_low_pct": -6.4
+    "days_since_trend_start": 7,
+    "divergence_date_index": 228,
+    "price_vs_low_pct": -7.1
   },
   "pullback_stop_signal": {
-    "stop_reference_price": 1325.0,
+    "stop_reference_price": 1315.0,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

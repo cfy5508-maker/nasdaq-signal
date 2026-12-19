@@ -1,52 +1,52 @@
 {
   "ticker": "KO",
   "name": "Coca-Cola Company (The)",
-  "price": 92.79,
-  "updated": "2026-12-18T00:58:45.228424+00:00",
-  "as_of_date": "2026-12-17",
-  "score": 23,
+  "price": 93.38,
+  "updated": "2026-12-19T00:53:30.244802+00:00",
+  "as_of_date": "2026-12-18",
+  "score": 32,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -2.2,
-      "volume_trend_pct_3d": -14.5,
+      "volume_diff_pct_3m": 26.7,
+      "volume_trend_pct_3d": -1.4,
       "volume_trend_up": false,
-      "daily_change_pct": 2.25,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 1.04,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.6,
-      "forward_pe": 26.259043,
-      "peg": 2.54
+      "upside_pct": 7.9,
+      "forward_pe": 26.426008,
+      "peg": 2.53
     },
     "3_divergence_gate": {
-      "status": "fail",
+      "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
-      "retest_divergence": false,
-      "retest_days_ago": null,
+      "retest_divergence": true,
+      "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.503,
-      "macd_hist_change": -0.01,
-      "divergence_present": false,
+      "macd_hist": -0.447,
+      "macd_hist_change": 0.056,
+      "divergence_present": true,
       "gap_days": 12,
-      "signal_fresh": null,
-      "divergence_quality": null,
+      "signal_fresh": true,
+      "divergence_quality": 0.385,
       "rsi_improvement": -5.7
     },
     "4_zscore": {
-      "status": "pass",
-      "rsi": 39.8,
-      "rsi_zscore_1y": -1.78,
-      "zscore_quality": 0.695,
+      "status": "warn",
+      "rsi": 43.3,
+      "rsi_zscore_1y": -1.42,
+      "zscore_quality": 0.605,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 20.0,
+      "adx_reference": 20.1,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -67,27 +67,27 @@
     }
   },
   "entry_atr_stop_pct": 2.6,
-  "score_addon": 0,
+  "score_addon": 2,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -2.2,
-      "volume_trend_pct_3d": -14.5,
+      "volume_diff_pct_3m": 26.7,
+      "volume_trend_pct_3d": -1.4,
       "volume_trend_up": false,
-      "daily_change_pct": 2.25,
-      "volatility_label": "변동성큼",
+      "daily_change_pct": 1.04,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.6,
-      "forward_pe": 26.259043,
-      "peg": 2.54
+      "upside_pct": 7.9,
+      "forward_pe": 26.426008,
+      "peg": 2.53
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 39.8,
-      "rsi_zone_quality": 0.0,
+      "rsi": 43.3,
+      "rsi_zone_quality": 0.133,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.6
+      "stop_pct_from_20sma": 1.9
     }
   },
   "sector": "Consumer Defensive",
