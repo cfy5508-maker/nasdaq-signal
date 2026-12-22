@@ -1,29 +1,29 @@
 {
   "ticker": "UUUU",
   "name": "Energy Fuels Inc",
-  "price": 5.91,
-  "updated": "2026-12-21T00:40:32.598244+00:00",
-  "as_of_date": "2026-12-18",
-  "score": 47,
+  "price": 5.82,
+  "updated": "2026-12-22T02:51:03.305501+00:00",
+  "as_of_date": "2026-12-21",
+  "score": 48,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 99.2,
-      "volume_trend_pct_3d": 28.6,
+      "volume_diff_pct_3m": -4.2,
+      "volume_trend_pct_3d": 18.4,
       "volume_trend_up": true,
-      "daily_change_pct": 1.48,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.56,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 194.0,
-      "forward_pe": 12.185566,
+      "upside_pct": 198.5,
+      "forward_pe": 12.0,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.108,
-      "macd_hist_change": 0.037,
+      "macd_hist": 0.124,
+      "macd_hist_change": 0.016,
       "divergence_present": false,
       "gap_days": 17,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 48.4,
-      "rsi_zscore_1y": 0.32,
-      "zscore_quality": 0.221,
+      "rsi": 47.1,
+      "rsi_zscore_1y": 0.23,
+      "zscore_quality": 0.243,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 29.2,
+      "adx_reference": 28.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 5.3,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 249,
+        "trigger_day_idx": 248,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 11.7,
-  "score_addon": 29,
+  "entry_atr_stop_pct": 12.5,
+  "score_addon": 28,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": 99.2,
-      "volume_trend_pct_3d": 28.6,
+      "volume_diff_pct_3m": -4.2,
+      "volume_trend_pct_3d": 18.4,
       "volume_trend_up": true,
-      "daily_change_pct": 1.48,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.56,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 194.0,
-      "forward_pe": 12.185566,
+      "upside_pct": 198.5,
+      "forward_pe": 12.0,
       "peg": null
     },
     "3_pullback_gate": {
@@ -105,15 +105,15 @@
       "near_sma200": false,
       "near_ma_count": 0,
       "ma_converged_ignored": false,
-      "was_above_20_recently": false,
+      "was_above_20_recently": true,
       "was_above_40_recently": false,
       "is_jeong_baeyeol": false,
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 48.4,
-      "rsi_zone_quality": 0.337,
+      "rsi": 47.1,
+      "rsi_zone_quality": 0.284,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.3
+      "stop_pct_from_20sma": 3.1
     }
   },
   "sector": "Energy",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 2,
-    "days_since_trend_start": 1,
-    "gain_since_low_pct": 15.0,
-    "divergence_date_index": 248
+    "days_since_divergence": 3,
+    "days_since_trend_start": 2,
+    "gain_since_low_pct": 13.2,
+    "divergence_date_index": 247
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

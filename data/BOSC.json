@@ -1,29 +1,29 @@
 {
   "ticker": "BOSC",
   "name": "B.O.S. Better Online Solutions",
-  "price": 3.97,
-  "updated": "2026-12-21T00:41:29.963006+00:00",
-  "as_of_date": "2026-12-18",
-  "score": 71,
+  "price": 3.95,
+  "updated": "2026-12-22T02:52:00.031043+00:00",
+  "as_of_date": "2026-12-21",
+  "score": 72,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 35.8,
-      "volume_trend_pct_3d": 27.1,
+      "volume_diff_pct_3m": -8.5,
+      "volume_trend_pct_3d": 27.8,
       "volume_trend_up": true,
-      "daily_change_pct": 1.57,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.19,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 101.5,
-      "forward_pe": 6.508197,
+      "upside_pct": 102.5,
+      "forward_pe": 6.47541,
       "peg": 0.25
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": true,
-      "macd_hist": -0.009,
-      "macd_hist_change": 0.008,
+      "macd_hist": -0.005,
+      "macd_hist_change": 0.005,
       "divergence_present": true,
       "gap_days": 25,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 44.1,
-      "rsi_zscore_1y": -0.54,
-      "zscore_quality": 0.385,
+      "rsi": 43.2,
+      "rsi_zscore_1y": -0.63,
+      "zscore_quality": 0.407,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,35 +58,35 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 2,
-      "adx_reference": 41.4,
+      "wick_days_ago": 3,
+      "adx_reference": 40.9,
       "volume_confirmed": false,
       "trigger_day_volume": 40900,
       "avg_volume_divergence_window": 63988,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 6.2,
-  "score_addon": 45,
+  "entry_atr_stop_pct": 5.9,
+  "score_addon": 44,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 35.8,
-      "volume_trend_pct_3d": 27.1,
+      "volume_diff_pct_3m": -8.5,
+      "volume_trend_pct_3d": 27.8,
       "volume_trend_up": true,
-      "daily_change_pct": 1.57,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.19,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 101.5,
-      "forward_pe": 6.508197,
+      "upside_pct": 102.5,
+      "forward_pe": 6.47541,
       "peg": 0.25
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 44.1,
-      "rsi_zone_quality": 0.163,
+      "rsi": 43.2,
+      "rsi_zone_quality": 0.127,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.0
+      "stop_pct_from_20sma": 3.4
     }
   },
   "sector": "Technology",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 4,
-    "days_since_trend_start": 1,
-    "gain_since_low_pct": 4.7,
-    "divergence_date_index": 246
+    "days_since_divergence": 5,
+    "days_since_trend_start": 2,
+    "gain_since_low_pct": 4.2,
+    "divergence_date_index": 245
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

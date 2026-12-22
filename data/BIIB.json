@@ -1,29 +1,29 @@
 {
   "ticker": "BIIB",
   "name": "Biogen Inc.",
-  "price": 298.74,
-  "updated": "2026-12-21T00:40:33.762503+00:00",
-  "as_of_date": "2026-12-18",
-  "score": 10,
+  "price": 297.38,
+  "updated": "2026-12-22T02:51:04.355898+00:00",
+  "as_of_date": "2026-12-21",
+  "score": 22,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 35.8,
-      "volume_trend_pct_3d": 27.1,
+      "volume_diff_pct_3m": -8.5,
+      "volume_trend_pct_3d": 27.8,
       "volume_trend_up": true,
-      "daily_change_pct": 1.57,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.19,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -0.6,
-      "forward_pe": 18.374537,
+      "upside_pct": 0.7,
+      "forward_pe": 18.290888,
       "peg": 4.04
     },
     "3_divergence_gate": {
@@ -31,26 +31,26 @@
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 0,
+      "retest_days_ago": 1,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.222,
-      "macd_hist_change": -0.403,
+      "macd_hist": -0.667,
+      "macd_hist_change": -0.444,
       "divergence_present": true,
       "gap_days": 27,
-      "signal_fresh": true,
+      "signal_fresh": false,
       "divergence_quality": 0.308,
       "rsi_improvement": 9.3
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 64.1,
-      "rsi_zscore_1y": 1.05,
-      "zscore_quality": 0.05,
+      "rsi": 62.8,
+      "rsi_zscore_1y": 0.91,
+      "zscore_quality": 0.072,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "pass",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,34 +59,41 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 43.8,
+      "adx_reference": 43.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": null
+      "order_block": {
+        "low": 298.74,
+        "high": 299.14,
+        "strong": true,
+        "breach": false,
+        "trigger_day_idx": 250,
+        "gap_confirmed": false
+      }
     }
   },
-  "entry_atr_stop_pct": 5.1,
-  "score_addon": 13,
+  "entry_atr_stop_pct": 5.0,
+  "score_addon": 12,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": 35.8,
-      "volume_trend_pct_3d": 27.1,
+      "volume_diff_pct_3m": -8.5,
+      "volume_trend_pct_3d": 27.8,
       "volume_trend_up": true,
-      "daily_change_pct": 1.57,
-      "volatility_label": "다소변동",
+      "daily_change_pct": 0.19,
+      "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -0.6,
-      "forward_pe": 18.374537,
+      "upside_pct": 0.7,
+      "forward_pe": 18.290888,
       "peg": 4.04
     },
     "3_pullback_gate": {
@@ -105,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 64.1,
-      "rsi_zone_quality": 0.963,
+      "rsi": 62.8,
+      "rsi_zone_quality": 0.912,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.0
+      "stop_pct_from_20sma": 3.8
     }
   },
   "sector": "Healthcare",
@@ -126,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 13,
-    "days_since_trend_start": 11,
-    "gain_since_low_pct": 16.9,
-    "divergence_date_index": 237
+    "days_since_divergence": 14,
+    "days_since_trend_start": 12,
+    "gain_since_low_pct": 16.4,
+    "divergence_date_index": 236
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
