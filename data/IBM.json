@@ -1,9 +1,9 @@
 {
   "ticker": "IBM",
   "name": "International Business Machines",
-  "price": 281.44,
-  "updated": "2026-12-23T01:42:44.078043+00:00",
-  "as_of_date": "2026-12-21",
+  "price": 280.76,
+  "updated": "2026-12-24T01:49:02.043347+00:00",
+  "as_of_date": "2026-12-22",
   "score": 18,
   "stages": {
     "1_market_health": {
@@ -11,19 +11,19 @@
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -28.8,
-      "volume_trend_pct_3d": 14.8,
-      "volume_trend_up": true,
-      "daily_change_pct": 0.41,
+      "volume_diff_pct_3m": -52.4,
+      "volume_trend_pct_3d": -9.9,
+      "volume_trend_up": false,
+      "daily_change_pct": -0.05,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -1.8,
-      "forward_pe": 21.175356,
+      "upside_pct": -1.6,
+      "forward_pe": 21.124067,
       "peg": 0.95
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.461,
-      "macd_hist_change": 0.261,
+      "macd_hist": 0.482,
+      "macd_hist_change": 0.021,
       "divergence_present": false,
       "gap_days": 17,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 65.0,
-      "rsi_zscore_1y": 1.41,
+      "rsi": 64.3,
+      "rsi_zscore_1y": 1.35,
       "zscore_quality": 0.0,
       "zscore_direction_bonus_applied": false
     },
@@ -53,13 +53,13 @@
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "모닝스타",
-      "days_ago": 2,
+      "days_ago": 3,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 2,
-      "adx_reference": 24.9,
+      "wick_days_ago": 3,
+      "adx_reference": 25.2,
       "volume_confirmed": true,
       "trigger_day_volume": 6880100,
       "avg_volume_divergence_window": 6523622,
@@ -68,32 +68,32 @@
         "high": 271.09,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 248,
+        "trigger_day_idx": 247,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 5.1,
-  "score_addon": 38,
+  "entry_atr_stop_pct": 5.0,
+  "score_addon": 37,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -28.8,
-      "volume_trend_pct_3d": 14.8,
-      "volume_trend_up": true,
-      "daily_change_pct": 0.41,
+      "volume_diff_pct_3m": -52.4,
+      "volume_trend_pct_3d": -9.9,
+      "volume_trend_up": false,
+      "daily_change_pct": -0.05,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -1.8,
-      "forward_pe": 21.175356,
+      "upside_pct": -1.6,
+      "forward_pe": 21.124067,
       "peg": 0.95
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 65.0,
-      "rsi_zone_quality": 0.999,
+      "rsi": 64.3,
+      "rsi_zone_quality": 0.972,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 6.3
+      "stop_pct_from_20sma": 5.2
     }
   },
   "sector": "Technology",
