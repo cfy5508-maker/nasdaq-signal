@@ -1,29 +1,29 @@
 {
   "ticker": "AXP",
   "name": "American Express Company",
-  "price": 300.29,
-  "updated": "2026-12-24T01:50:07.416245+00:00",
-  "as_of_date": "2026-12-22",
+  "price": 302.54,
+  "updated": "2026-12-25T01:44:28.771151+00:00",
+  "as_of_date": "2026-12-23",
   "score": 30,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -52.4,
-      "volume_trend_pct_3d": -9.9,
+      "volume_diff_pct_3m": -57.3,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": -0.05,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 21.3,
-      "forward_pe": 14.973515,
+      "upside_pct": 20.4,
+      "forward_pe": 15.177424,
       "peg": 1.29
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.38,
-      "macd_hist_change": 0.361,
+      "macd_hist": 0.05,
+      "macd_hist_change": 0.43,
       "divergence_present": false,
       "gap_days": 17,
       "signal_fresh": null,
@@ -44,22 +44,22 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 43.7,
-      "rsi_zscore_1y": -0.27,
-      "zscore_quality": 0.317,
+      "rsi": 46.2,
+      "rsi_zscore_1y": -0.05,
+      "zscore_quality": 0.262,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "모닝스타",
-      "days_ago": 3,
+      "days_ago": 4,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 4,
-      "adx_reference": 17.6,
+      "wick_days_ago": 5,
+      "adx_reference": 16.7,
       "volume_confirmed": true,
       "trigger_day_volume": 2927500,
       "avg_volume_divergence_window": 2777694,
@@ -68,32 +68,32 @@
         "high": 289.07,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 245,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 3.6,
-  "score_addon": 57,
+  "entry_atr_stop_pct": 3.4,
+  "score_addon": 56,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -52.4,
-      "volume_trend_pct_3d": -9.9,
+      "volume_diff_pct_3m": -57.3,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": -0.05,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 21.3,
-      "forward_pe": 14.973515,
+      "upside_pct": 20.4,
+      "forward_pe": 15.177424,
       "peg": 1.29
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 43.7,
-      "rsi_zone_quality": 0.15,
+      "rsi": 46.2,
+      "rsi_zone_quality": 0.25,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.9
+      "stop_pct_from_20sma": 1.1
     }
   },
   "sector": "Financial Services",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 0,
-    "gain_since_low_pct": 0.1,
-    "divergence_date_index": 243
+    "days_since_divergence": 7,
+    "days_since_trend_start": 1,
+    "gain_since_low_pct": 0.8,
+    "divergence_date_index": 242
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

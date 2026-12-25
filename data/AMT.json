@@ -1,9 +1,9 @@
 {
   "ticker": "AMT",
   "name": "American Tower Corporation (REI",
-  "price": 200.66,
-  "updated": "2026-12-24T01:49:26.170624+00:00",
-  "as_of_date": "2026-12-22",
+  "price": 201.18,
+  "updated": "2026-12-25T01:43:42.594168+00:00",
+  "as_of_date": "2026-12-23",
   "score": 18,
   "stages": {
     "1_market_health": {
@@ -11,19 +11,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -17.9,
-      "volume_trend_pct_3d": -10.4,
+      "volume_diff_pct_3m": -34.3,
+      "volume_trend_pct_3d": -47.8,
       "volume_trend_up": false,
-      "daily_change_pct": -0.38,
+      "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.6,
-      "forward_pe": 28.753841,
+      "upside_pct": 8.3,
+      "forward_pe": 29.198341,
       "peg": 5.35
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 1.318,
-      "macd_hist_change": 0.07,
+      "macd_hist": 1.305,
+      "macd_hist_change": -0.013,
       "divergence_present": false,
       "gap_days": 7,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 69.8,
-      "rsi_zscore_1y": 1.96,
+      "rsi": 70.4,
+      "rsi_zscore_1y": 2.02,
       "zscore_quality": 0.0,
       "zscore_direction_bonus_applied": false
     },
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 20.4,
+      "adx_reference": 22.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 181.78,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 237,
+        "trigger_day_idx": 236,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 3.0,
-  "score_addon": 12,
+  "entry_atr_stop_pct": 2.9,
+  "score_addon": 13,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -17.9,
-      "volume_trend_pct_3d": -10.4,
+      "volume_diff_pct_3m": -34.3,
+      "volume_trend_pct_3d": -47.8,
       "volume_trend_up": false,
-      "daily_change_pct": -0.38,
+      "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.6,
-      "forward_pe": 28.753841,
+      "upside_pct": 8.3,
+      "forward_pe": 29.198341,
       "peg": 5.35
     },
     "3_pullback_gate": {
@@ -108,11 +108,11 @@
       "was_above_20_recently": true,
       "was_above_40_recently": true,
       "is_jeong_baeyeol": true,
-      "ma_spread_widening": false
+      "ma_spread_widening": true
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 69.8,
+      "rsi": 70.4,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 5.7
+      "stop_pct_from_20sma": 5.5
     }
   },
   "sector": "Real Estate",

@@ -1,52 +1,52 @@
 {
   "ticker": "B",
   "name": "Barrick Mining Corporation",
-  "price": 34.92,
-  "updated": "2026-12-24T01:50:05.431125+00:00",
-  "as_of_date": "2026-12-22",
-  "score": 66,
+  "price": 35.43,
+  "updated": "2026-12-25T01:44:26.425573+00:00",
+  "as_of_date": "2026-12-23",
+  "score": 43,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -17.9,
-      "volume_trend_pct_3d": -10.4,
+      "volume_diff_pct_3m": -34.3,
+      "volume_trend_pct_3d": -47.8,
       "volume_trend_up": false,
-      "daily_change_pct": -0.38,
+      "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 38.8,
-      "forward_pe": 8.603586,
+      "upside_pct": 36.8,
+      "forward_pe": 8.669151,
       "peg": 0.32
     },
     "3_divergence_gate": {
-      "status": "pass",
+      "status": "neutral",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": false,
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.063,
-      "macd_hist_change": 0.036,
-      "divergence_present": true,
+      "macd_hist": 0.122,
+      "macd_hist_change": 0.059,
+      "divergence_present": false,
       "gap_days": 15,
-      "signal_fresh": false,
-      "divergence_quality": 1.0,
+      "signal_fresh": null,
+      "divergence_quality": null,
       "rsi_improvement": 12.9
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 46.1,
-      "rsi_zscore_1y": -0.21,
-      "zscore_quality": 0.351,
+      "rsi": 48.8,
+      "rsi_zscore_1y": 0.08,
+      "zscore_quality": 0.279,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -66,7 +66,7 @@
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 5.8,
+  "entry_atr_stop_pct": 5.6,
   "score_addon": 29,
   "stages_addon": {
     "1_market_health": {
@@ -74,19 +74,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -17.9,
-      "volume_trend_pct_3d": -10.4,
+      "volume_diff_pct_3m": -34.3,
+      "volume_trend_pct_3d": -47.8,
       "volume_trend_up": false,
-      "daily_change_pct": -0.38,
+      "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 38.8,
-      "forward_pe": 8.603586,
+      "upside_pct": 36.8,
+      "forward_pe": 8.669151,
       "peg": 0.32
     },
     "3_pullback_gate": {
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 46.1,
-      "rsi_zone_quality": 0.244,
+      "rsi": 48.8,
+      "rsi_zone_quality": 0.35,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.2
+      "stop_pct_from_20sma": 0.0
     }
   },
   "sector": "Basic Materials",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 1,
-    "gain_since_low_pct": 3.7,
-    "divergence_date_index": 243
+    "days_since_divergence": 7,
+    "days_since_trend_start": 2,
+    "gain_since_low_pct": 5.2,
+    "divergence_date_index": 242
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

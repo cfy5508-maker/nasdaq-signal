@@ -1,56 +1,56 @@
 {
   "ticker": "MCD",
   "name": "McDonald's Corporation",
-  "price": 283.91,
-  "updated": "2026-12-24T01:49:33.245504+00:00",
-  "as_of_date": "2026-12-22",
-  "score": 29,
+  "price": 284.84,
+  "updated": "2026-12-25T01:43:50.665415+00:00",
+  "as_of_date": "2026-12-23",
+  "score": 15,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -52.4,
-      "volume_trend_pct_3d": -9.9,
+      "volume_diff_pct_3m": -57.3,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": -0.05,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 5.2,
-      "forward_pe": 20.907528,
+      "upside_pct": 4.9,
+      "forward_pe": 21.068277,
       "peg": 4.1
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
-      "hidden_bullish_divergence": true,
-      "retest_divergence": false,
-      "retest_days_ago": null,
+      "hidden_bullish_divergence": false,
+      "retest_divergence": true,
+      "retest_days_ago": 1,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.894,
-      "macd_hist_change": 0.146,
+      "macd_hist": -0.738,
+      "macd_hist_change": 0.157,
       "divergence_present": true,
       "gap_days": 22,
       "signal_fresh": false,
-      "divergence_quality": 0.528,
+      "divergence_quality": 0.454,
       "rsi_improvement": -8.3
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 59.1,
-      "rsi_zscore_1y": 0.79,
-      "zscore_quality": 0.102,
+      "rsi": 60.2,
+      "rsi_zscore_1y": 0.85,
+      "zscore_quality": 0.087,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "pass",
+      "status": "fail",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,41 +59,34 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 25.5,
+      "adx_reference": 25.3,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": {
-        "low": 278.0,
-        "high": 279.0,
-        "strong": true,
-        "breach": false,
-        "trigger_day_idx": 246,
-        "gap_confirmed": false
-      }
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 2.7,
-  "score_addon": 25,
+  "entry_atr_stop_pct": 2.6,
+  "score_addon": 24,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -52.4,
-      "volume_trend_pct_3d": -9.9,
+      "volume_diff_pct_3m": -57.3,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": -0.05,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 5.2,
-      "forward_pe": 20.907528,
+      "upside_pct": 4.9,
+      "forward_pe": 21.068277,
       "peg": 4.1
     },
     "3_pullback_gate": {
@@ -112,9 +105,9 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 59.1,
-      "rsi_zone_quality": 1.0,
-      "hidden_bullish_divergence": true
+      "rsi": 60.2,
+      "rsi_zone_quality": 0.81,
+      "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
       "status": "fail",
@@ -125,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.9
+      "stop_pct_from_20sma": 1.1
     }
   },
   "sector": "Consumer Cyclical",

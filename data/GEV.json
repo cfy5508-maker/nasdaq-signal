@@ -1,29 +1,29 @@
 {
   "ticker": "GEV",
   "name": "GE Vernova Inc.",
-  "price": 799.2,
-  "updated": "2026-12-24T01:49:20.331176+00:00",
-  "as_of_date": "2026-12-22",
-  "score": 51,
+  "price": 814.77,
+  "updated": "2026-12-25T01:43:35.720462+00:00",
+  "as_of_date": "2026-12-23",
+  "score": 47,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -17.9,
-      "volume_trend_pct_3d": -10.4,
+      "volume_diff_pct_3m": -34.3,
+      "volume_trend_pct_3d": -47.8,
       "volume_trend_up": false,
-      "daily_change_pct": -0.38,
+      "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 37.3,
-      "forward_pe": 30.717731,
+      "upside_pct": 34.7,
+      "forward_pe": 30.794008,
       "peg": 0.04
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 13.398,
-      "macd_hist_change": -0.44,
+      "macd_hist": 13.57,
+      "macd_hist_change": 0.172,
       "divergence_present": false,
       "gap_days": 14,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 53.1,
-      "rsi_zscore_1y": 0.07,
-      "zscore_quality": 0.282,
+      "rsi": 55.2,
+      "rsi_zscore_1y": 0.25,
+      "zscore_quality": 0.237,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 18.4,
+      "adx_reference": 17.5,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,12 +68,12 @@
         "high": 691.39,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 243,
+        "trigger_day_idx": 242,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 7.9,
+  "entry_atr_stop_pct": 7.5,
   "score_addon": 33,
   "stages_addon": {
     "1_market_health": {
@@ -81,19 +81,19 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -17.9,
-      "volume_trend_pct_3d": -10.4,
+      "volume_diff_pct_3m": -34.3,
+      "volume_trend_pct_3d": -47.8,
       "volume_trend_up": false,
-      "daily_change_pct": -0.38,
+      "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": false,
+      "index_trigger_candle": true,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 37.3,
-      "forward_pe": 30.717731,
+      "upside_pct": 34.7,
+      "forward_pe": 30.794008,
       "peg": 0.04
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 53.1,
-      "rsi_zone_quality": 0.525,
+      "rsi": 55.2,
+      "rsi_zone_quality": 0.609,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,18 +125,18 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 4.9
+      "stop_pct_from_20sma": 6.1
     }
   },
   "sector": "Industrials",
   "sector_relative_strength_up": false,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 7,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 16.7,
-    "divergence_date_index": 242
+    "phase": "ongoing",
+    "days_since_divergence": 8,
+    "days_since_trend_start": 6,
+    "gain_since_low_pct": 19.0,
+    "divergence_date_index": 241
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

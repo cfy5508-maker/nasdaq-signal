@@ -1,29 +1,29 @@
 {
   "ticker": "CVX",
   "name": "Chevron Corporation",
-  "price": 208.29,
-  "updated": "2026-12-24T01:49:46.424833+00:00",
-  "as_of_date": "2026-12-22",
-  "score": 56,
+  "price": 208.5,
+  "updated": "2026-12-25T01:44:05.549981+00:00",
+  "as_of_date": "2026-12-23",
+  "score": 54,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -52.4,
-      "volume_trend_pct_3d": -9.9,
+      "volume_diff_pct_3m": -57.3,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": -0.05,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 16.0,
-      "forward_pe": 12.828481,
+      "upside_pct": 15.8,
+      "forward_pe": 12.904166,
       "peg": 0.7
     },
     "3_divergence_gate": {
@@ -31,11 +31,11 @@
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 4,
+      "retest_days_ago": 5,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.11,
-      "macd_hist_change": 0.739,
+      "macd_hist": 0.611,
+      "macd_hist_change": 0.502,
       "divergence_present": true,
       "gap_days": 18,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 51.9,
-      "rsi_zscore_1y": -0.35,
-      "zscore_quality": 0.339,
+      "rsi": 52.2,
+      "rsi_zscore_1y": -0.33,
+      "zscore_quality": 0.333,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 20.5,
+      "adx_reference": 19.3,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,32 +68,32 @@
         "high": 192.81,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 246,
+        "trigger_day_idx": 245,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 3.2,
-  "score_addon": 32,
+  "entry_atr_stop_pct": 3.1,
+  "score_addon": 31,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -52.4,
-      "volume_trend_pct_3d": -9.9,
+      "volume_diff_pct_3m": -57.3,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": -0.05,
+      "daily_change_pct": 0.61,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 16.0,
-      "forward_pe": 12.828481,
+      "upside_pct": 15.8,
+      "forward_pe": 12.904166,
       "peg": 0.7
     },
     "3_pullback_gate": {
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 51.9,
-      "rsi_zone_quality": 0.477,
+      "rsi": 52.2,
+      "rsi_zone_quality": 0.487,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.8
+      "stop_pct_from_20sma": 0.9
     }
   },
   "sector": "Energy",
@@ -133,9 +133,9 @@
   "uptrend_entry_signal": null,
   "divergence_invalidated_signal": {
     "active": true,
-    "prior_divergence_date_index": 241,
-    "days_since_prior_divergence": 8,
-    "price_drop_since_pct": 0.9,
+    "prior_divergence_date_index": 240,
+    "days_since_prior_divergence": 9,
+    "price_drop_since_pct": 0.8,
     "rescue_attempted": true
   },
   "downtrend_signal": null,
