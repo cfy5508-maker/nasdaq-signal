@@ -1,28 +1,28 @@
 {
   "ticker": "UUUU",
   "name": "Energy Fuels Inc",
-  "price": 6.55,
-  "updated": "2026-12-25T01:43:43.024660+00:00",
-  "as_of_date": "2026-12-23",
+  "price": 6.75,
+  "updated": "2026-12-26T01:40:26.817927+00:00",
+  "as_of_date": "2026-12-24",
   "score": 41,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 165.3,
+      "upside_pct": 157.4,
       "forward_pe": 13.917525,
       "peg": null
     },
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.19,
-      "macd_hist_change": 0.041,
+      "macd_hist": 0.222,
+      "macd_hist_change": 0.032,
       "divergence_present": false,
       "gap_days": 17,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 57.6,
-      "rsi_zscore_1y": 1.07,
+      "rsi": 60.0,
+      "rsi_zscore_1y": 1.25,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 26.7,
+      "adx_reference": 26.0,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -73,26 +73,26 @@
       }
     }
   },
-  "entry_atr_stop_pct": 12.1,
-  "score_addon": 34,
+  "entry_atr_stop_pct": 11.9,
+  "score_addon": 35,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 165.3,
+      "upside_pct": 157.4,
       "forward_pe": 13.917525,
       "peg": null
     },
@@ -106,14 +106,14 @@
       "near_ma_count": 0,
       "ma_converged_ignored": false,
       "was_above_20_recently": true,
-      "was_above_40_recently": false,
+      "was_above_40_recently": true,
       "is_jeong_baeyeol": false,
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 57.6,
-      "rsi_zone_quality": 0.705,
+      "status": "pass",
+      "rsi": 60.0,
+      "rsi_zone_quality": 0.802,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 12.2
+      "stop_pct_from_20sma": 13.6
     }
   },
   "sector": "Energy",
@@ -133,9 +133,9 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 5,
-    "days_since_trend_start": 4,
-    "gain_since_low_pct": 27.4,
+    "days_since_divergence": 6,
+    "days_since_trend_start": 5,
+    "gain_since_low_pct": 31.3,
     "divergence_date_index": 244
   },
   "divergence_invalidated_signal": null,

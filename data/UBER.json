@@ -1,41 +1,41 @@
 {
   "ticker": "UBER",
   "name": "Uber Technologies, Inc.",
-  "price": 61.22,
-  "updated": "2026-12-25T01:43:53.462178+00:00",
-  "as_of_date": "2026-12-23",
+  "price": 61.67,
+  "updated": "2026-12-26T01:40:36.325404+00:00",
+  "as_of_date": "2026-12-24",
   "score": 60,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 54.6,
-      "forward_pe": 14.004704,
-      "peg": 0.73
+      "upside_pct": 53.5,
+      "forward_pe": 14.004388,
+      "peg": 0.75
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 4,
+      "retest_days_ago": 5,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.13,
-      "macd_hist_change": 0.145,
+      "macd_hist": 0.261,
+      "macd_hist_change": 0.131,
       "divergence_present": true,
       "gap_days": 5,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 42.3,
-      "rsi_zscore_1y": -0.4,
-      "zscore_quality": 0.349,
+      "rsi": 44.6,
+      "rsi_zscore_1y": -0.13,
+      "zscore_quality": 0.282,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 33.5,
+      "adx_reference": 32.9,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -73,28 +73,28 @@
       }
     }
   },
-  "entry_atr_stop_pct": 4.6,
-  "score_addon": 26,
+  "entry_atr_stop_pct": 4.3,
+  "score_addon": 27,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 54.6,
-      "forward_pe": 14.004704,
-      "peg": 0.73
+      "upside_pct": 53.5,
+      "forward_pe": 14.004388,
+      "peg": 0.75
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 42.3,
-      "rsi_zone_quality": 0.092,
+      "rsi": 44.6,
+      "rsi_zone_quality": 0.185,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 1.8
+      "stop_pct_from_20sma": 0.7
     }
   },
   "sector": "Technology",
@@ -134,8 +134,8 @@
   "divergence_invalidated_signal": {
     "active": true,
     "prior_divergence_date_index": 237,
-    "days_since_prior_divergence": 12,
-    "price_drop_since_pct": 4.1,
+    "days_since_prior_divergence": 13,
+    "price_drop_since_pct": 3.4,
     "rescue_attempted": false
   },
   "downtrend_signal": null,
@@ -145,8 +145,8 @@
   },
   "divergence_stop_signal": {
     "active": true,
-    "days_since_break": 10,
-    "reason": "무효화 이후 10일간 반등시도(음봉고가 돌파) 없음"
+    "days_since_break": 11,
+    "reason": "무효화 이후 11일간 반등시도(음봉고가 돌파) 없음"
   },
   "today_reversal_candle": false,
   "today_reversal_volume_confirmed": false

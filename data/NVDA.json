@@ -1,28 +1,28 @@
 {
   "ticker": "NVDA",
   "name": "NVIDIA Corporation",
-  "price": 140.81,
-  "updated": "2026-12-25T01:44:43.539985+00:00",
-  "as_of_date": "2026-12-23",
-  "score": 50,
+  "price": 141.83,
+  "updated": "2026-12-26T01:41:23.258069+00:00",
+  "as_of_date": "2026-12-24",
+  "score": 49,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -35.9,
-      "volume_trend_pct_3d": -35.5,
+      "volume_diff_pct_3m": -61.5,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": 1.21,
-      "volatility_label": "다소변동",
-      "index_trigger_candle": true,
+      "daily_change_pct": 0.53,
+      "volatility_label": "정상",
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 65.8,
+      "upside_pct": 64.6,
       "forward_pe": 8.523114,
       "peg": 0.16
     },
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 3.259,
-      "macd_hist_change": 0.34,
+      "macd_hist": 3.475,
+      "macd_hist_change": 0.216,
       "divergence_present": false,
       "gap_days": 16,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 46.7,
-      "rsi_zscore_1y": -0.21,
-      "zscore_quality": 0.302,
+      "rsi": 47.4,
+      "rsi_zscore_1y": -0.15,
+      "zscore_quality": 0.286,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,8 +58,8 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 5,
-      "adx_reference": 35.4,
+      "wick_days_ago": 6,
+      "adx_reference": 33.2,
       "volume_confirmed": false,
       "trigger_day_volume": 312834900,
       "avg_volume_divergence_window": 328518765,
@@ -73,26 +73,26 @@
       }
     }
   },
-  "entry_atr_stop_pct": 9.5,
-  "score_addon": 46,
+  "entry_atr_stop_pct": 9.1,
+  "score_addon": 47,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -35.9,
-      "volume_trend_pct_3d": -35.5,
+      "volume_diff_pct_3m": -61.5,
+      "volume_trend_pct_3d": -48.2,
       "volume_trend_up": false,
-      "daily_change_pct": 1.21,
-      "volatility_label": "다소변동",
-      "index_trigger_candle": true,
+      "daily_change_pct": 0.53,
+      "volatility_label": "정상",
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 65.8,
+      "upside_pct": 64.6,
       "forward_pe": 8.523114,
       "peg": 0.16
     },
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 46.7,
-      "rsi_zone_quality": 0.269,
+      "rsi": 47.4,
+      "rsi_zone_quality": 0.298,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,17 +125,17 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.1
+      "stop_pct_from_20sma": 3.0
     }
   },
   "sector": "Technology",
   "sector_relative_strength_up": false,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 18.1,
+    "phase": "ongoing",
+    "days_since_divergence": 7,
+    "days_since_trend_start": 6,
+    "gain_since_low_pct": 19.0,
     "divergence_date_index": 243
   },
   "divergence_invalidated_signal": null,

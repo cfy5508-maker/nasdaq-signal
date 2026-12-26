@@ -1,22 +1,22 @@
 {
   "ticker": "SIF",
   "name": "SIFCO Industries, Inc.",
-  "price": 31.8,
-  "updated": "2026-12-25T01:43:36.192678+00:00",
-  "as_of_date": "2026-12-23",
+  "price": 31.85,
+  "updated": "2026-12-26T01:40:20.250926+00:00",
+  "as_of_date": "2026-12-24",
   "score": 18,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 1.544,
-      "macd_hist_change": 0.307,
+      "macd_hist": 1.649,
+      "macd_hist_change": 0.105,
       "divergence_present": false,
       "gap_days": 10,
       "signal_fresh": null,
@@ -45,7 +45,7 @@
     "4_zscore": {
       "status": "fail",
       "rsi": 81.8,
-      "rsi_zscore_1y": 2.03,
+      "rsi_zscore_1y": 2.01,
       "zscore_quality": 0.0,
       "zscore_direction_bonus_applied": false
     },
@@ -53,13 +53,13 @@
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "불리시엔걸핑",
-      "days_ago": 19,
+      "days_ago": 20,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 19,
-      "adx_reference": 34.4,
+      "wick_days_ago": 20,
+      "adx_reference": 36.6,
       "volume_confirmed": true,
       "trigger_day_volume": 257500,
       "avg_volume_divergence_window": 86418,
@@ -73,20 +73,20 @@
       }
     }
   },
-  "entry_atr_stop_pct": 9.2,
+  "entry_atr_stop_pct": 8.5,
   "score_addon": 38,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
@@ -125,7 +125,7 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 39.2
+      "stop_pct_from_20sma": 36.5
     }
   },
   "sector": "Industrials",
@@ -133,9 +133,9 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 26,
-    "days_since_trend_start": 18,
-    "gain_since_low_pct": 115.7,
+    "days_since_divergence": 27,
+    "days_since_trend_start": 19,
+    "gain_since_low_pct": 116.1,
     "divergence_date_index": 223
   },
   "divergence_invalidated_signal": null,

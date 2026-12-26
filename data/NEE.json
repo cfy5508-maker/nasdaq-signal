@@ -1,52 +1,52 @@
 {
   "ticker": "NEE",
   "name": "NextEra Energy, Inc.",
-  "price": 83.53,
-  "updated": "2026-12-25T01:44:40.168008+00:00",
-  "as_of_date": "2026-12-23",
-  "score": 55,
+  "price": 83.95,
+  "updated": "2026-12-26T01:41:20.034059+00:00",
+  "as_of_date": "2026-12-24",
+  "score": 51,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 13.8,
-      "forward_pe": 19.206482,
-      "peg": 0.41
+      "upside_pct": 13.2,
+      "forward_pe": 19.212196,
+      "peg": 0.42
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 5,
+      "retest_days_ago": 6,
       "recent_bearish_bonus_applied": false,
-      "macd_recovery_bonus_applied": true,
-      "macd_hist": -0.095,
-      "macd_hist_change": 0.152,
+      "macd_recovery_bonus_applied": false,
+      "macd_hist": 0.035,
+      "macd_hist_change": 0.13,
       "divergence_present": true,
       "gap_days": 16,
       "signal_fresh": false,
-      "divergence_quality": 0.53,
+      "divergence_quality": 0.431,
       "rsi_improvement": -18.0
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 52.1,
-      "rsi_zscore_1y": 0.05,
-      "zscore_quality": 0.237,
+      "rsi": 53.9,
+      "rsi_zscore_1y": 0.19,
+      "zscore_quality": 0.203,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 22.5,
+      "adx_reference": 21.2,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -73,38 +73,38 @@
       }
     }
   },
-  "entry_atr_stop_pct": 2.7,
-  "score_addon": 31,
+  "entry_atr_stop_pct": 2.5,
+  "score_addon": 32,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 13.8,
-      "forward_pe": 19.206482,
-      "peg": 0.41
+      "upside_pct": 13.2,
+      "forward_pe": 19.212196,
+      "peg": 0.42
     },
     "3_pullback_gate": {
       "status": "fail",
       "near_sma20": false,
       "near_sma40": false,
-      "near_sma60": true,
+      "near_sma60": false,
       "near_sma120": false,
       "near_sma200": false,
       "near_ma_count": 0,
-      "ma_converged_ignored": true,
+      "ma_converged_ignored": false,
       "was_above_20_recently": false,
       "was_above_40_recently": false,
       "is_jeong_baeyeol": false,
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 52.1,
-      "rsi_zone_quality": 0.484,
+      "rsi": 53.9,
+      "rsi_zone_quality": 0.557,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.2
+      "stop_pct_from_20sma": 0.3
     }
   },
   "sector": "Utilities",
@@ -134,8 +134,8 @@
   "divergence_invalidated_signal": {
     "active": true,
     "prior_divergence_date_index": 239,
-    "days_since_prior_divergence": 10,
-    "price_drop_since_pct": 1.6,
+    "days_since_prior_divergence": 11,
+    "price_drop_since_pct": 1.1,
     "rescue_attempted": true
   },
   "downtrend_signal": null,

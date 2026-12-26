@@ -1,41 +1,41 @@
 {
   "ticker": "BLK",
   "name": "BlackRock, Inc.",
-  "price": 1129.72,
-  "updated": "2026-12-25T01:43:57.937433+00:00",
-  "as_of_date": "2026-12-23",
-  "score": 59,
+  "price": 1142.03,
+  "updated": "2026-12-26T01:40:40.407731+00:00",
+  "as_of_date": "2026-12-24",
+  "score": 56,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 21.5,
+      "upside_pct": 20.2,
       "forward_pe": 17.774527,
-      "peg": 8.03
+      "peg": 8.21
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 5,
+      "retest_days_ago": 6,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 2.157,
-      "macd_hist_change": 2.069,
+      "macd_hist": 4.24,
+      "macd_hist_change": 2.083,
       "divergence_present": true,
       "gap_days": 16,
       "signal_fresh": false,
@@ -44,22 +44,22 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 52.0,
-      "rsi_zscore_1y": 0.11,
-      "zscore_quality": 0.223,
+      "rsi": 55.1,
+      "rsi_zscore_1y": 0.41,
+      "zscore_quality": 0.147,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "불리시엔걸핑",
-      "days_ago": 5,
+      "days_ago": 6,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 4,
-      "adx_reference": 21.6,
+      "wick_days_ago": 5,
+      "adx_reference": 20.2,
       "volume_confirmed": true,
       "trigger_day_volume": 1329800,
       "avg_volume_divergence_window": 681165,
@@ -73,35 +73,35 @@
       }
     }
   },
-  "entry_atr_stop_pct": 3.5,
-  "score_addon": 91,
+  "entry_atr_stop_pct": 3.3,
+  "score_addon": 62,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 21.5,
+      "upside_pct": 20.2,
       "forward_pe": 17.774527,
-      "peg": 8.03
+      "peg": 8.21
     },
     "3_pullback_gate": {
-      "status": "pass",
+      "status": "fail",
       "near_sma20": false,
       "near_sma40": false,
       "near_sma60": false,
-      "near_sma120": true,
+      "near_sma120": false,
       "near_sma200": false,
       "near_ma_count": 0,
       "ma_converged_ignored": false,
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 52.0,
-      "rsi_zone_quality": 0.478,
+      "rsi": 55.1,
+      "rsi_zone_quality": 0.604,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.7
+      "stop_pct_from_20sma": 1.8
     }
   },
   "sector": "Financial Services",
@@ -134,8 +134,8 @@
   "divergence_invalidated_signal": {
     "active": true,
     "prior_divergence_date_index": 237,
-    "days_since_prior_divergence": 12,
-    "price_drop_since_pct": -0.1,
+    "days_since_prior_divergence": 13,
+    "price_drop_since_pct": -1.2,
     "rescue_attempted": false
   },
   "downtrend_signal": null,
@@ -145,8 +145,8 @@
   },
   "divergence_stop_signal": {
     "active": true,
-    "days_since_break": 9,
-    "reason": "무효화 이후 9일간 반등시도(음봉고가 돌파) 없음"
+    "days_since_break": 10,
+    "reason": "무효화 이후 10일간 반등시도(음봉고가 돌파) 없음"
   },
   "today_reversal_candle": false,
   "today_reversal_volume_confirmed": false

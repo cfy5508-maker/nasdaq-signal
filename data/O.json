@@ -1,100 +1,100 @@
 {
   "ticker": "O",
   "name": "Realty Income Corporation",
-  "price": 59.1,
-  "updated": "2026-12-25T01:44:29.977962+00:00",
-  "as_of_date": "2026-12-23",
-  "score": 28,
+  "price": 59.93,
+  "updated": "2026-12-26T01:41:10.499724+00:00",
+  "as_of_date": "2026-12-24",
+  "score": 33,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.1,
-      "forward_pe": 37.803333,
-      "peg": 14.11
+      "upside_pct": 6.6,
+      "forward_pe": 38.58933,
+      "peg": 14.52
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
-      "hidden_bullish_divergence": true,
-      "retest_divergence": false,
-      "retest_days_ago": null,
+      "hidden_bullish_divergence": false,
+      "retest_divergence": true,
+      "retest_days_ago": 1,
       "recent_bearish_bonus_applied": false,
-      "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.108,
-      "macd_hist_change": 0.055,
+      "macd_recovery_bonus_applied": true,
+      "macd_hist": -0.017,
+      "macd_hist_change": 0.091,
       "divergence_present": true,
       "gap_days": 18,
       "signal_fresh": false,
-      "divergence_quality": 0.368,
+      "divergence_quality": 0.673,
       "rsi_improvement": -4.6
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 53.8,
-      "rsi_zscore_1y": 0.17,
-      "zscore_quality": 0.207,
+      "rsi": 59.5,
+      "rsi_zscore_1y": 0.55,
+      "zscore_quality": 0.113,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
       "status": "pass",
-      "breakout_confirmed": true,
-      "pattern": "불리시엔걸핑",
-      "days_ago": 4,
+      "breakout_confirmed": false,
+      "pattern": null,
+      "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 13.5,
+      "adx_reference": 13.2,
       "volume_confirmed": false,
-      "trigger_day_volume": 5633300,
-      "avg_volume_divergence_window": 6380679,
+      "trigger_day_volume": null,
+      "avg_volume_divergence_window": null,
       "order_block": {
-        "low": 57.98,
-        "high": 58.0,
+        "low": 59.1,
+        "high": 59.11,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 245,
-        "gap_confirmed": false
+        "trigger_day_idx": 250,
+        "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 2.2,
-  "score_addon": 13,
+  "entry_atr_stop_pct": 2.1,
+  "score_addon": 10,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -34.3,
-      "volume_trend_pct_3d": -47.8,
+      "volume_diff_pct_3m": -46.1,
+      "volume_trend_pct_3d": -54.0,
       "volume_trend_up": false,
       "daily_change_pct": 0.79,
       "volatility_label": "정상",
-      "index_trigger_candle": true,
+      "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 8.1,
-      "forward_pe": 37.803333,
-      "peg": 14.11
+      "upside_pct": 6.6,
+      "forward_pe": 38.58933,
+      "peg": 14.52
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -111,10 +111,10 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "pass",
-      "rsi": 53.8,
-      "rsi_zone_quality": 1.0,
-      "hidden_bullish_divergence": true
+      "status": "warn",
+      "rsi": 59.5,
+      "rsi_zone_quality": 0.78,
+      "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
       "status": "fail",
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.0
+      "stop_pct_from_20sma": 1.4
     }
   },
   "sector": "Real Estate",

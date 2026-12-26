@@ -1,20 +1,20 @@
 {
   "ticker": "V",
   "name": "Visa Inc.",
-  "price": 440.76,
-  "updated": "2026-12-25T01:44:12.064221+00:00",
-  "as_of_date": "2026-12-23",
-  "score": 8,
+  "price": 447.41,
+  "updated": "2026-12-26T01:40:53.487631+00:00",
+  "as_of_date": "2026-12-24",
+  "score": 6,
   "stages": {
     "1_market_health": {
       "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -57.3,
-      "volume_trend_pct_3d": -48.2,
+      "volume_diff_pct_3m": -60.7,
+      "volume_trend_pct_3d": -58.7,
       "volume_trend_up": false,
-      "daily_change_pct": 0.61,
+      "daily_change_pct": 0.87,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,9 +22,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 5.0,
-      "forward_pe": 26.114573,
-      "peg": 2.07
+      "upside_pct": 3.4,
+      "forward_pe": 26.087059,
+      "peg": 2.14
     },
     "3_divergence_gate": {
       "status": "neutral",
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.256,
-      "macd_hist_change": 0.586,
+      "macd_hist": 0.995,
+      "macd_hist_change": 0.739,
       "divergence_present": false,
       "gap_days": 16,
       "signal_fresh": null,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 62.8,
-      "rsi_zscore_1y": 0.79,
-      "zscore_quality": 0.053,
+      "rsi": 66.6,
+      "rsi_zscore_1y": 1.1,
+      "zscore_quality": 0.0,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 20.1,
+      "adx_reference": 20.6,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -67,17 +67,17 @@
     }
   },
   "entry_atr_stop_pct": 2.6,
-  "score_addon": 26,
+  "score_addon": 13,
   "stages_addon": {
     "1_market_health": {
       "status": "warn",
       "index_name": "다우30",
       "index_symbol": "^DJI",
       "etf": "DIA",
-      "volume_diff_pct_3m": -57.3,
-      "volume_trend_pct_3d": -48.2,
+      "volume_diff_pct_3m": -60.7,
+      "volume_trend_pct_3d": -58.7,
       "volume_trend_up": false,
-      "daily_change_pct": 0.61,
+      "daily_change_pct": 0.87,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,28 +85,28 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 5.0,
-      "forward_pe": 26.114573,
-      "peg": 2.07
+      "upside_pct": 3.4,
+      "forward_pe": 26.087059,
+      "peg": 2.14
     },
     "3_pullback_gate": {
-      "status": "pass",
-      "near_sma20": true,
+      "status": "fail",
+      "near_sma20": false,
       "near_sma40": false,
       "near_sma60": false,
       "near_sma120": false,
       "near_sma200": false,
-      "near_ma_count": 1,
+      "near_ma_count": 0,
       "ma_converged_ignored": false,
-      "was_above_20_recently": true,
+      "was_above_20_recently": false,
       "was_above_40_recently": true,
       "is_jeong_baeyeol": true,
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 62.8,
-      "rsi_zone_quality": 0.912,
+      "rsi": 66.6,
+      "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.4
+      "stop_pct_from_20sma": 3.6
     }
   },
   "sector": "Financial Services",
@@ -126,9 +126,9 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 2,
-    "gain_since_low_pct": 5.7,
+    "days_since_divergence": 7,
+    "days_since_trend_start": 3,
+    "gain_since_low_pct": 7.3,
     "divergence_date_index": 243
   },
   "divergence_invalidated_signal": null,
