@@ -1,20 +1,20 @@
 {
   "ticker": "COIN",
   "name": "Coinbase Global, Inc.",
-  "price": 101.72,
-  "updated": "2026-12-28T01:38:02.495134+00:00",
-  "as_of_date": "2026-12-24",
-  "score": 54,
+  "price": 98.08,
+  "updated": "2026-12-29T03:57:54.536269+00:00",
+  "as_of_date": "2026-12-28",
+  "score": 57,
   "stages": {
     "1_market_health": {
       "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -61.5,
-      "volume_trend_pct_3d": -48.2,
+      "volume_diff_pct_3m": -40.8,
+      "volume_trend_pct_3d": -47.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.53,
+      "daily_change_pct": -0.32,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 66.2,
-      "forward_pe": 40.841564,
+      "upside_pct": 72.3,
+      "forward_pe": 39.38007,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 2.446,
-      "macd_hist_change": 0.37,
+      "macd_hist": 2.405,
+      "macd_hist_change": -0.041,
       "divergence_present": false,
       "gap_days": 8,
       "signal_fresh": null,
@@ -44,22 +44,22 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 46.4,
-      "rsi_zscore_1y": 0.16,
-      "zscore_quality": 0.26,
+      "rsi": 43.3,
+      "rsi_zscore_1y": -0.13,
+      "zscore_quality": 0.334,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
       "status": "pass",
       "breakout_confirmed": true,
       "pattern": "모닝스타",
-      "days_ago": 5,
+      "days_ago": 6,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 37.9,
+      "adx_reference": 36.3,
       "volume_confirmed": false,
       "trigger_day_volume": 9346200,
       "avg_volume_divergence_window": 10965922,
@@ -68,23 +68,23 @@
         "high": 87.97,
         "strong": true,
         "breach": false,
-        "trigger_day_idx": 245,
+        "trigger_day_idx": 244,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 9.8,
-  "score_addon": 28,
+  "entry_atr_stop_pct": 10.0,
+  "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
       "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -61.5,
-      "volume_trend_pct_3d": -48.2,
+      "volume_diff_pct_3m": -40.8,
+      "volume_trend_pct_3d": -47.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.53,
+      "daily_change_pct": -0.32,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,8 +92,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 66.2,
-      "forward_pe": 40.841564,
+      "upside_pct": 72.3,
+      "forward_pe": 39.38007,
       "peg": null
     },
     "3_pullback_gate": {
@@ -105,15 +105,15 @@
       "near_sma200": false,
       "near_ma_count": 0,
       "ma_converged_ignored": false,
-      "was_above_20_recently": false,
+      "was_above_20_recently": true,
       "was_above_40_recently": false,
       "is_jeong_baeyeol": false,
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 46.4,
-      "rsi_zone_quality": 0.254,
+      "rsi": 43.3,
+      "rsi_zone_quality": 0.134,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,18 +125,18 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.1
+      "stop_pct_from_20sma": 0.1
     }
   },
   "sector": "Financial Services",
   "sector_relative_strength_up": false,
   "uptrend_entry_signal": {
     "active": true,
-    "phase": "entry",
-    "days_since_divergence": 6,
-    "days_since_trend_start": 5,
-    "gain_since_low_pct": 17.5,
-    "divergence_date_index": 244
+    "phase": "ongoing",
+    "days_since_divergence": 7,
+    "days_since_trend_start": 6,
+    "gain_since_low_pct": 13.3,
+    "divergence_date_index": 243
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

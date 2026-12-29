@@ -1,9 +1,9 @@
 {
   "ticker": "PXLW",
   "name": "Pixelworks, Inc.",
-  "price": 6.69,
-  "updated": "2026-12-28T01:38:51.681150+00:00",
-  "as_of_date": "2026-12-24",
+  "price": 6.63,
+  "updated": "2026-12-29T03:58:32.813833+00:00",
+  "as_of_date": "2026-12-28",
   "score": 46,
   "stages": {
     "1_market_health": {
@@ -11,10 +11,10 @@
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -61.5,
-      "volume_trend_pct_3d": -48.2,
+      "volume_diff_pct_3m": -40.8,
+      "volume_trend_pct_3d": -47.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.53,
+      "daily_change_pct": -0.32,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 49.5,
-      "forward_pe": -6.4902916,
+      "upside_pct": 50.8,
+      "forward_pe": -6.4368935,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,19 +34,19 @@
       "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.068,
-      "macd_hist_change": -0.0,
+      "macd_hist": -0.07,
+      "macd_hist_change": -0.002,
       "divergence_present": true,
       "gap_days": 6,
       "signal_fresh": true,
-      "divergence_quality": 0.356,
+      "divergence_quality": 0.312,
       "rsi_improvement": -4.3
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 50.5,
-      "rsi_zscore_1y": 0.14,
-      "zscore_quality": 0.265,
+      "rsi": 49.1,
+      "rsi_zscore_1y": -0.01,
+      "zscore_quality": 0.302,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,25 +59,25 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 24.2,
+      "adx_reference": 23.9,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 7.0,
-  "score_addon": 30,
+  "entry_atr_stop_pct": 7.1,
+  "score_addon": 29,
   "stages_addon": {
     "1_market_health": {
       "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -61.5,
-      "volume_trend_pct_3d": -48.2,
+      "volume_diff_pct_3m": -40.8,
+      "volume_trend_pct_3d": -47.1,
       "volume_trend_up": false,
-      "daily_change_pct": 0.53,
+      "daily_change_pct": -0.32,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 49.5,
-      "forward_pe": -6.4902916,
+      "upside_pct": 50.8,
+      "forward_pe": -6.4368935,
       "peg": null
     },
     "3_pullback_gate": {
@@ -98,15 +98,15 @@
       "near_sma200": false,
       "near_ma_count": 0,
       "ma_converged_ignored": false,
-      "was_above_20_recently": true,
+      "was_above_20_recently": false,
       "was_above_40_recently": true,
       "is_jeong_baeyeol": true,
       "ma_spread_widening": true
     },
     "4_rsi_zone": {
-      "status": "warn",
-      "rsi": 50.5,
-      "rsi_zone_quality": 0.418,
+      "status": "fail",
+      "rsi": 49.1,
+      "rsi_zone_quality": 0.365,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 3.0
+      "stop_pct_from_20sma": 3.6
     }
   },
   "sector": "Technology",
