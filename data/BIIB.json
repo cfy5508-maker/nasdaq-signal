@@ -1,20 +1,20 @@
 {
   "ticker": "BIIB",
   "name": "Biogen Inc.",
-  "price": 303.62,
-  "updated": "2026-12-30T02:10:11.179444+00:00",
-  "as_of_date": "2026-12-28",
-  "score": 10,
+  "price": 305.87,
+  "updated": "2026-12-31T01:54:23.959577+00:00",
+  "as_of_date": "2026-12-29",
+  "score": 19,
   "stages": {
     "1_market_health": {
       "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -40.5,
-      "volume_trend_pct_3d": -47.0,
+      "volume_diff_pct_3m": -47.2,
+      "volume_trend_pct_3d": -36.1,
       "volume_trend_up": false,
-      "daily_change_pct": -0.32,
+      "daily_change_pct": -0.58,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,69 +22,62 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -1.4,
-      "forward_pe": 18.81308,
-      "peg": 4.14
+      "upside_pct": -2.1,
+      "forward_pe": 18.721436,
+      "peg": 4.17
     },
     "3_divergence_gate": {
-      "status": "warn",
+      "status": "neutral",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
-      "retest_divergence": true,
-      "retest_days_ago": 5,
+      "retest_divergence": false,
+      "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.977,
-      "macd_hist_change": -0.031,
-      "divergence_present": true,
+      "macd_hist": -0.908,
+      "macd_hist_change": 0.069,
+      "divergence_present": false,
       "gap_days": 27,
-      "signal_fresh": false,
-      "divergence_quality": 0.308,
+      "signal_fresh": null,
+      "divergence_quality": null,
       "rsi_improvement": 9.3
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 66.0,
-      "rsi_zscore_1y": 1.32,
+      "rsi": 67.3,
+      "rsi_zscore_1y": 1.5,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "pass",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
-      "bullish_engulfing": false,
+      "bullish_engulfing": true,
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 43.7,
+      "adx_reference": 43.3,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": {
-        "low": 298.74,
-        "high": 299.14,
-        "strong": true,
-        "breach": true,
-        "trigger_day_idx": 245,
-        "gap_confirmed": false
-      }
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 4.2,
-  "score_addon": 13,
+  "entry_atr_stop_pct": 4.1,
+  "score_addon": 45,
   "stages_addon": {
     "1_market_health": {
       "status": "warn",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -40.5,
-      "volume_trend_pct_3d": -47.0,
+      "volume_diff_pct_3m": -47.2,
+      "volume_trend_pct_3d": -36.1,
       "volume_trend_up": false,
-      "daily_change_pct": -0.32,
+      "daily_change_pct": -0.58,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +85,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -1.4,
-      "forward_pe": 18.81308,
-      "peg": 4.14
+      "upside_pct": -2.1,
+      "forward_pe": 18.721436,
+      "peg": 4.17
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -112,17 +105,17 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 66.0,
+      "rsi": 67.3,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "fail",
-      "has_reversal_candle": false,
+      "status": "pass",
+      "has_reversal_candle": true,
       "reversal_volume_confirmed": false,
       "wick_present": false,
       "wick_volume_confirmed": false,
-      "trigger_weight_tier": null
+      "trigger_weight_tier": "reversal_only"
     },
     "9_position_sizing": {
       "stop_pct_from_20sma": 3.2
@@ -133,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 18,
-    "days_since_trend_start": 16,
-    "gain_since_low_pct": 18.8,
-    "divergence_date_index": 231
+    "days_since_divergence": 19,
+    "days_since_trend_start": 17,
+    "gain_since_low_pct": 19.7,
+    "divergence_date_index": 230
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
@@ -145,6 +138,6 @@
     "stopped_out": false
   },
   "divergence_stop_signal": null,
-  "today_reversal_candle": false,
+  "today_reversal_candle": true,
   "today_reversal_volume_confirmed": false
 }

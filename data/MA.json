@@ -1,20 +1,20 @@
 {
   "ticker": "MA",
   "name": "Mastercard Incorporated",
-  "price": 682.01,
-  "updated": "2026-12-30T02:10:47.542871+00:00",
-  "as_of_date": "2026-12-28",
-  "score": 17,
+  "price": 683.18,
+  "updated": "2026-12-31T01:54:52.592672+00:00",
+  "as_of_date": "2026-12-29",
+  "score": 16,
   "stages": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -26.1,
-      "volume_trend_pct_3d": -48.4,
+      "volume_diff_pct_3m": -36.7,
+      "volume_trend_pct_3d": -22.0,
       "volume_trend_up": false,
-      "daily_change_pct": -0.22,
+      "daily_change_pct": -0.31,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,20 +22,20 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 7.7,
-      "forward_pe": 29.463009,
-      "peg": 1.91
+      "upside_pct": 7.6,
+      "forward_pe": 29.181477,
+      "peg": 1.92
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 6,
+      "retest_days_ago": 7,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 1.516,
-      "macd_hist_change": 0.58,
+      "macd_hist": 1.824,
+      "macd_hist_change": 0.308,
       "divergence_present": true,
       "gap_days": 16,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 62.8,
-      "rsi_zscore_1y": 0.86,
-      "zscore_quality": 0.036,
+      "rsi": 63.3,
+      "rsi_zscore_1y": 0.9,
+      "zscore_quality": 0.026,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -59,7 +59,7 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 19.8,
+      "adx_reference": 20.1,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
@@ -68,23 +68,23 @@
         "high": 645.77,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 244,
+        "trigger_day_idx": 243,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 2.6,
+  "entry_atr_stop_pct": 2.4,
   "score_addon": 26,
   "stages_addon": {
     "1_market_health": {
-      "status": "neutral",
+      "status": "warn",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -26.1,
-      "volume_trend_pct_3d": -48.4,
+      "volume_diff_pct_3m": -36.7,
+      "volume_trend_pct_3d": -22.0,
       "volume_trend_up": false,
-      "daily_change_pct": -0.22,
+      "daily_change_pct": -0.31,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 7.7,
-      "forward_pe": 29.463009,
-      "peg": 1.91
+      "upside_pct": 7.6,
+      "forward_pe": 29.181477,
+      "peg": 1.92
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 62.8,
-      "rsi_zone_quality": 0.914,
+      "rsi": 63.3,
+      "rsi_zone_quality": 0.933,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.5
+      "stop_pct_from_20sma": 2.6
     }
   },
   "sector": "Financial Services",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 9,
-    "days_since_trend_start": 1,
-    "gain_since_low_pct": 3.9,
-    "divergence_date_index": 240
+    "days_since_divergence": 10,
+    "days_since_trend_start": 2,
+    "gain_since_low_pct": 4.0,
+    "divergence_date_index": 239
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
