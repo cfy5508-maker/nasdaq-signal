@@ -1,20 +1,20 @@
 {
   "ticker": "PGR",
   "name": "Progressive Corporation (The)",
-  "price": 232.33,
-  "updated": "2026-12-31T01:54:54.429984+00:00",
-  "as_of_date": "2026-12-29",
-  "score": 27,
+  "price": 231.75,
+  "updated": "2027-01-01T02:04:49.814577+00:00",
+  "as_of_date": "2026-12-30",
+  "score": 28,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -22.0,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.31,
+      "volume_diff_pct_3m": -1.6,
+      "volume_trend_pct_3d": 15.8,
+      "volume_trend_up": true,
+      "daily_change_pct": -0.9,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,20 +22,20 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 0.6,
-      "forward_pe": 14.542409,
-      "peg": 0.5
+      "upside_pct": 0.8,
+      "forward_pe": 14.44389,
+      "peg": 0.49
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 5,
+      "retest_days_ago": 6,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.722,
-      "macd_hist_change": 0.217,
+      "macd_hist": 0.789,
+      "macd_hist_change": 0.067,
       "divergence_present": true,
       "gap_days": 9,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 57.8,
-      "rsi_zscore_1y": 0.79,
-      "zscore_quality": 0.052,
+      "rsi": 56.5,
+      "rsi_zscore_1y": 0.64,
+      "zscore_quality": 0.09,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,8 +58,8 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 4,
-      "adx_reference": 9.3,
+      "wick_days_ago": 5,
+      "adx_reference": 9.5,
       "volume_confirmed": true,
       "trigger_day_volume": 3475500,
       "avg_volume_divergence_window": 2447300,
@@ -68,23 +68,23 @@
         "high": 226.39,
         "strong": false,
         "breach": false,
-        "trigger_day_idx": 245,
+        "trigger_day_idx": 244,
         "gap_confirmed": true
       }
     }
   },
-  "entry_atr_stop_pct": 2.7,
-  "score_addon": 34,
+  "entry_atr_stop_pct": 2.6,
+  "score_addon": 33,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -22.0,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.31,
+      "volume_diff_pct_3m": -1.6,
+      "volume_trend_pct_3d": 15.8,
+      "volume_trend_up": true,
+      "daily_change_pct": -0.9,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 0.6,
-      "forward_pe": 14.542409,
-      "peg": 0.5
+      "upside_pct": 0.8,
+      "forward_pe": 14.44389,
+      "peg": 0.49
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -112,8 +112,8 @@
     },
     "4_rsi_zone": {
       "status": "warn",
-      "rsi": 57.8,
-      "rsi_zone_quality": 0.711,
+      "rsi": 56.5,
+      "rsi_zone_quality": 0.662,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": "wick_volume"
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 2.2
+      "stop_pct_from_20sma": 1.8
     }
   },
   "sector": "Financial Services",
@@ -133,10 +133,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "entry",
-    "days_since_divergence": 12,
-    "days_since_trend_start": 4,
-    "gain_since_low_pct": 2.2,
-    "divergence_date_index": 237
+    "days_since_divergence": 13,
+    "days_since_trend_start": 5,
+    "gain_since_low_pct": 1.9,
+    "divergence_date_index": 236
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,

@@ -1,20 +1,20 @@
 {
   "ticker": "S",
   "name": "SentinelOne, Inc.",
-  "price": 36.58,
-  "updated": "2026-12-31T01:55:23.818419+00:00",
-  "as_of_date": "2026-12-29",
+  "price": 39.41,
+  "updated": "2027-01-01T02:05:16.779246+00:00",
+  "as_of_date": "2026-12-30",
   "score": 14,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -22.0,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.31,
+      "volume_diff_pct_3m": -1.6,
+      "volume_trend_pct_3d": 15.8,
+      "volume_trend_up": true,
+      "daily_change_pct": -0.9,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,8 +22,8 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -10.3,
-      "forward_pe": 85.50476,
+      "upside_pct": -16.8,
+      "forward_pe": 81.288536,
       "peg": null
     },
     "3_divergence_gate": {
@@ -34,8 +34,8 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.195,
-      "macd_hist_change": 0.061,
+      "macd_hist": 0.382,
+      "macd_hist_change": 0.187,
       "divergence_present": false,
       "gap_days": 18,
       "signal_fresh": null,
@@ -44,8 +44,8 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 77.5,
-      "rsi_zscore_1y": 2.05,
+      "rsi": 82.3,
+      "rsi_zscore_1y": 2.48,
       "zscore_quality": 0.05,
       "zscore_direction_bonus_applied": true
     },
@@ -58,26 +58,26 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 9,
-      "adx_reference": 32.0,
+      "wick_days_ago": 10,
+      "adx_reference": 34.4,
       "volume_confirmed": false,
       "trigger_day_volume": 10916500,
       "avg_volume_divergence_window": 14373679,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 6.5,
+  "entry_atr_stop_pct": 6.9,
   "score_addon": 31,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -22.0,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.31,
+      "volume_diff_pct_3m": -1.6,
+      "volume_trend_pct_3d": 15.8,
+      "volume_trend_up": true,
+      "daily_change_pct": -0.9,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,8 +85,8 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": -10.3,
-      "forward_pe": 85.50476,
+      "upside_pct": -16.8,
+      "forward_pe": 81.288536,
       "peg": null
     },
     "3_pullback_gate": {
@@ -105,7 +105,7 @@
     },
     "4_rsi_zone": {
       "status": "pass",
-      "rsi": 77.5,
+      "rsi": 82.3,
       "rsi_zone_quality": 1.0,
       "hidden_bullish_divergence": false
     },
@@ -118,7 +118,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 12.6
+      "stop_pct_from_20sma": 17.2
     }
   },
   "sector": "Technology",
@@ -126,10 +126,10 @@
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 28,
-    "days_since_trend_start": 27,
-    "gain_since_low_pct": 73.0,
-    "divergence_date_index": 221
+    "days_since_divergence": 29,
+    "days_since_trend_start": 28,
+    "gain_since_low_pct": 86.3,
+    "divergence_date_index": 220
   },
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
