@@ -1,52 +1,52 @@
 {
   "ticker": "LAES",
   "name": "SEALSQ Corp",
-  "price": 1.93,
-  "updated": "2027-01-01T02:06:10.793797+00:00",
-  "as_of_date": "2026-12-30",
-  "score": 30,
+  "price": 2.0,
+  "updated": "2027-01-02T02:11:58.079290+00:00",
+  "as_of_date": "2026-12-31",
+  "score": 48,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -4.3,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.75,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": -27.7,
+      "volume_trend_pct_3d": 15.5,
+      "volume_trend_up": true,
+      "daily_change_pct": -1.06,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 230.3,
+      "upside_pct": 218.8,
       "forward_pe": -7.4074073,
       "peg": null
     },
     "3_divergence_gate": {
-      "status": "fail",
+      "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
-      "retest_divergence": false,
-      "retest_days_ago": null,
+      "retest_divergence": true,
+      "retest_days_ago": 0,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -0.202,
-      "macd_hist_change": -0.012,
-      "divergence_present": false,
+      "macd_hist": -0.197,
+      "macd_hist_change": 0.006,
+      "divergence_present": true,
       "gap_days": 26,
-      "signal_fresh": null,
-      "divergence_quality": null,
+      "signal_fresh": true,
+      "divergence_quality": 0.309,
       "rsi_improvement": 14.1
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 41.1,
-      "rsi_zscore_1y": -0.25,
-      "zscore_quality": 0.363,
+      "rsi": 42.4,
+      "rsi_zscore_1y": -0.15,
+      "zscore_quality": 0.338,
       "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
@@ -59,33 +59,33 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 31.0,
+      "adx_reference": 28.9,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
       "order_block": null
     }
   },
-  "entry_atr_stop_pct": 34.5,
+  "entry_atr_stop_pct": 32.0,
   "score_addon": 27,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -4.3,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.75,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": -27.7,
+      "volume_trend_pct_3d": 15.5,
+      "volume_trend_up": true,
+      "daily_change_pct": -1.06,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 230.3,
+      "upside_pct": 218.8,
       "forward_pe": -7.4074073,
       "peg": null
     },
@@ -105,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 41.1,
-      "rsi_zone_quality": 0.046,
+      "rsi": 42.4,
+      "rsi_zone_quality": 0.096,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -118,17 +118,17 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 55.6
+      "stop_pct_from_20sma": 47.6
     }
   },
   "sector": "Technology",
-  "sector_relative_strength_up": false,
+  "sector_relative_strength_up": true,
   "uptrend_entry_signal": {
     "active": true,
     "phase": "ongoing",
-    "days_since_divergence": 26,
-    "days_since_trend_start": 25,
-    "gain_since_low_pct": 100.6,
+    "days_since_divergence": 27,
+    "days_since_trend_start": 26,
+    "gain_since_low_pct": 107.9,
     "divergence_date_index": 223
   },
   "divergence_invalidated_signal": null,

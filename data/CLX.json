@@ -1,20 +1,20 @@
 {
   "ticker": "CLX",
   "name": "Clorox Company (The)",
-  "price": 102.74,
-  "updated": "2027-01-01T02:05:53.594374+00:00",
-  "as_of_date": "2026-12-30",
-  "score": 14,
+  "price": 101.58,
+  "updated": "2027-01-02T02:11:40.094567+00:00",
+  "as_of_date": "2026-12-31",
+  "score": 28,
   "stages": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -1.6,
-      "volume_trend_pct_3d": 15.8,
+      "volume_diff_pct_3m": 27.6,
+      "volume_trend_pct_3d": 48.1,
       "volume_trend_up": true,
-      "daily_change_pct": -0.9,
+      "daily_change_pct": -0.85,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,9 +22,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 4.6,
+      "upside_pct": 5.8,
       "forward_pe": 16.429504,
-      "peg": 1.88
+      "peg": 1.86
     },
     "3_divergence_gate": {
       "status": "fail",
@@ -34,50 +34,50 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": -1.325,
-      "macd_hist_change": 0.028,
+      "macd_hist": -1.32,
+      "macd_hist_change": 0.005,
       "divergence_present": false,
-      "gap_days": 25,
+      "gap_days": 5,
       "signal_fresh": null,
       "divergence_quality": null,
-      "rsi_improvement": -21.6
+      "rsi_improvement": -2.8
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 40.5,
-      "rsi_zscore_1y": -0.7,
-      "zscore_quality": 0.425,
+      "rsi": 38.2,
+      "rsi_zscore_1y": -0.84,
+      "zscore_quality": 0.46,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
-      "status": "fail",
+      "status": "pass",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
       "hammer": false,
       "bullish_engulfing": false,
       "morning_star": false,
-      "long_lower_wick": false,
-      "wick_days_ago": null,
-      "adx_reference": 24.1,
-      "volume_confirmed": false,
-      "trigger_day_volume": null,
-      "avg_volume_divergence_window": null,
+      "long_lower_wick": true,
+      "wick_days_ago": 0,
+      "adx_reference": 24.4,
+      "volume_confirmed": true,
+      "trigger_day_volume": 1622100,
+      "avg_volume_divergence_window": 1591417,
       "order_block": null
     }
   },
   "entry_atr_stop_pct": 4.1,
-  "score_addon": 19,
+  "score_addon": 39,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -1.6,
-      "volume_trend_pct_3d": 15.8,
+      "volume_diff_pct_3m": 27.6,
+      "volume_trend_pct_3d": 48.1,
       "volume_trend_up": true,
-      "daily_change_pct": -0.9,
+      "daily_change_pct": -0.85,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -85,9 +85,9 @@
     },
     "2_fundamentals": {
       "status": "fail",
-      "upside_pct": 4.6,
+      "upside_pct": 5.8,
       "forward_pe": 16.429504,
-      "peg": 1.88
+      "peg": 1.86
     },
     "3_pullback_gate": {
       "status": "pass",
@@ -105,20 +105,20 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 40.5,
-      "rsi_zone_quality": 0.019,
+      "rsi": 38.2,
+      "rsi_zone_quality": 0.0,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
-      "status": "fail",
+      "status": "warn",
       "has_reversal_candle": false,
       "reversal_volume_confirmed": false,
-      "wick_present": false,
+      "wick_present": true,
       "wick_volume_confirmed": false,
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 6.1
+      "stop_pct_from_20sma": 6.9
     }
   },
   "sector": "Consumer Defensive",
@@ -127,7 +127,7 @@
   "divergence_invalidated_signal": null,
   "downtrend_signal": null,
   "pullback_stop_signal": {
-    "stop_reference_price": 102.74,
+    "stop_reference_price": 101.58,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

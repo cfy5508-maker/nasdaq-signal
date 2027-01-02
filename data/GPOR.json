@@ -1,9 +1,9 @@
 {
   "ticker": "GPOR",
   "name": "Gulfport Energy Corporation",
-  "price": 150.5,
-  "updated": "2027-01-01T02:05:43.344418+00:00",
-  "as_of_date": "2026-12-30",
+  "price": 151.25,
+  "updated": "2027-01-02T02:11:29.347224+00:00",
+  "as_of_date": "2026-12-31",
   "score": 60,
   "stages": {
     "1_market_health": {
@@ -11,10 +11,10 @@
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -1.6,
-      "volume_trend_pct_3d": 15.8,
+      "volume_diff_pct_3m": 27.6,
+      "volume_trend_pct_3d": 48.1,
       "volume_trend_up": true,
-      "daily_change_pct": -0.9,
+      "daily_change_pct": -0.85,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -22,20 +22,20 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 32.2,
-      "forward_pe": 6.5593233,
-      "peg": 3.08
+      "upside_pct": 31.5,
+      "forward_pe": 6.3005395,
+      "peg": 3.09
     },
     "3_divergence_gate": {
       "status": "warn",
       "bullish_divergence": false,
       "hidden_bullish_divergence": false,
       "retest_divergence": true,
-      "retest_days_ago": 6,
+      "retest_days_ago": 7,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.88,
-      "macd_hist_change": 0.22,
+      "macd_hist": 1.052,
+      "macd_hist_change": 0.172,
       "divergence_present": true,
       "gap_days": 16,
       "signal_fresh": false,
@@ -44,9 +44,9 @@
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 49.3,
-      "rsi_zscore_1y": 0.24,
-      "zscore_quality": 0.19,
+      "rsi": 50.3,
+      "rsi_zscore_1y": 0.33,
+      "zscore_quality": 0.166,
       "zscore_direction_bonus_applied": false
     },
     "5_trigger_candle": {
@@ -58,8 +58,8 @@
       "bullish_engulfing": false,
       "morning_star": false,
       "long_lower_wick": true,
-      "wick_days_ago": 4,
-      "adx_reference": 17.1,
+      "wick_days_ago": 5,
+      "adx_reference": 16.1,
       "volume_confirmed": false,
       "trigger_day_volume": 155400,
       "avg_volume_divergence_window": 271606,
@@ -74,17 +74,17 @@
     }
   },
   "entry_atr_stop_pct": 5.0,
-  "score_addon": 49,
+  "score_addon": 50,
   "stages_addon": {
     "1_market_health": {
       "status": "neutral",
       "index_name": "S&P500",
       "index_symbol": "^GSPC",
       "etf": "SPY",
-      "volume_diff_pct_3m": -1.6,
-      "volume_trend_pct_3d": 15.8,
+      "volume_diff_pct_3m": 27.6,
+      "volume_trend_pct_3d": 48.1,
       "volume_trend_up": true,
-      "daily_change_pct": -0.9,
+      "daily_change_pct": -0.85,
       "volatility_label": "정상",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
@@ -92,9 +92,9 @@
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 32.2,
-      "forward_pe": 6.5593233,
-      "peg": 3.08
+      "upside_pct": 31.5,
+      "forward_pe": 6.3005395,
+      "peg": 3.09
     },
     "3_pullback_gate": {
       "status": "fail",
@@ -111,9 +111,9 @@
       "ma_spread_widening": false
     },
     "4_rsi_zone": {
-      "status": "fail",
-      "rsi": 49.3,
-      "rsi_zone_quality": 0.372,
+      "status": "warn",
+      "rsi": 50.3,
+      "rsi_zone_quality": 0.413,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,7 +125,7 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 0.3
+      "stop_pct_from_20sma": 1.1
     }
   },
   "sector": "Energy",
@@ -134,8 +134,8 @@
   "divergence_invalidated_signal": {
     "active": true,
     "prior_divergence_date_index": 236,
-    "days_since_prior_divergence": 13,
-    "price_drop_since_pct": 3.8,
+    "days_since_prior_divergence": 14,
+    "price_drop_since_pct": 3.3,
     "rescue_attempted": false
   },
   "downtrend_signal": null,
@@ -145,8 +145,8 @@
   },
   "divergence_stop_signal": {
     "active": true,
-    "days_since_break": 12,
-    "reason": "무효화 이후 12일간 반등시도(음봉고가 돌파) 없음"
+    "days_since_break": 13,
+    "reason": "무효화 이후 13일간 반등시도(음봉고가 돌파) 없음"
   },
   "today_reversal_candle": false,
   "today_reversal_volume_confirmed": false

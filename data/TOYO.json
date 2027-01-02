@@ -1,28 +1,28 @@
 {
   "ticker": "TOYO",
   "name": "TOYO Co., Ltd",
-  "price": 3.7,
-  "updated": "2027-01-01T02:04:44.395167+00:00",
-  "as_of_date": "2026-12-30",
+  "price": 3.38,
+  "updated": "2027-01-02T02:10:26.298189+00:00",
+  "as_of_date": "2026-12-31",
   "score": 30,
   "stages": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -4.3,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.75,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": -27.7,
+      "volume_trend_pct_3d": 15.5,
+      "volume_trend_up": true,
+      "daily_change_pct": -1.06,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 278.4,
+      "upside_pct": 314.2,
       "forward_pe": 0.8325124,
       "peg": 0.0
     },
@@ -34,23 +34,23 @@
       "retest_days_ago": null,
       "recent_bearish_bonus_applied": false,
       "macd_recovery_bonus_applied": false,
-      "macd_hist": 0.067,
-      "macd_hist_change": -0.014,
+      "macd_hist": 0.035,
+      "macd_hist_change": -0.032,
       "divergence_present": false,
-      "gap_days": 5,
+      "gap_days": 12,
       "signal_fresh": null,
       "divergence_quality": null,
-      "rsi_improvement": -0.8
+      "rsi_improvement": 10.6
     },
     "4_zscore": {
       "status": "fail",
-      "rsi": 49.3,
-      "rsi_zscore_1y": 0.07,
-      "zscore_quality": 0.234,
-      "zscore_direction_bonus_applied": false
+      "rsi": 42.4,
+      "rsi_zscore_1y": -0.42,
+      "zscore_quality": 0.404,
+      "zscore_direction_bonus_applied": true
     },
     "5_trigger_candle": {
-      "status": "pass",
+      "status": "fail",
       "breakout_confirmed": false,
       "pattern": null,
       "days_ago": null,
@@ -59,40 +59,33 @@
       "morning_star": false,
       "long_lower_wick": false,
       "wick_days_ago": null,
-      "adx_reference": 18.9,
+      "adx_reference": 19.1,
       "volume_confirmed": false,
       "trigger_day_volume": null,
       "avg_volume_divergence_window": null,
-      "order_block": {
-        "low": 2.92,
-        "high": 3.08,
-        "strong": true,
-        "breach": false,
-        "trigger_day_idx": 239,
-        "gap_confirmed": true
-      }
+      "order_block": null
     }
   },
-  "entry_atr_stop_pct": 11.3,
-  "score_addon": 31,
+  "entry_atr_stop_pct": 12.9,
+  "score_addon": 27,
   "stages_addon": {
     "1_market_health": {
-      "status": "warn",
+      "status": "neutral",
       "index_name": "나스닥",
       "index_symbol": "^IXIC",
       "etf": "QQQ",
-      "volume_diff_pct_3m": -36.7,
-      "volume_trend_pct_3d": -4.3,
-      "volume_trend_up": false,
-      "daily_change_pct": -0.75,
-      "volatility_label": "정상",
+      "volume_diff_pct_3m": -27.7,
+      "volume_trend_pct_3d": 15.5,
+      "volume_trend_up": true,
+      "daily_change_pct": -1.06,
+      "volatility_label": "다소변동",
       "index_trigger_candle": false,
       "golden_cross_recent": false,
       "dead_cross_recent": false
     },
     "2_fundamentals": {
       "status": "pass",
-      "upside_pct": 278.4,
+      "upside_pct": 314.2,
       "forward_pe": 0.8325124,
       "peg": 0.0
     },
@@ -112,8 +105,8 @@
     },
     "4_rsi_zone": {
       "status": "fail",
-      "rsi": 49.3,
-      "rsi_zone_quality": 0.371,
+      "rsi": 42.4,
+      "rsi_zone_quality": 0.094,
       "hidden_bullish_divergence": false
     },
     "5_trigger_confirmed": {
@@ -125,23 +118,22 @@
       "trigger_weight_tier": null
     },
     "9_position_sizing": {
-      "stop_pct_from_20sma": 4.9
+      "stop_pct_from_20sma": 3.9
     }
   },
   "sector": "Technology",
-  "sector_relative_strength_up": true,
-  "uptrend_entry_signal": {
-    "active": true,
-    "phase": "ongoing",
-    "days_since_divergence": 17,
-    "days_since_trend_start": 9,
-    "gain_since_low_pct": 6.6,
-    "divergence_date_index": 232
-  },
+  "sector_relative_strength_up": false,
+  "uptrend_entry_signal": null,
   "divergence_invalidated_signal": null,
-  "downtrend_signal": null,
+  "downtrend_signal": {
+    "active": true,
+    "phase": "entry",
+    "days_since_trend_start": 0,
+    "divergence_date_index": 232,
+    "price_vs_low_pct": -2.6
+  },
   "pullback_stop_signal": {
-    "stop_reference_price": 2.92,
+    "stop_reference_price": 3.38,
     "stopped_out": false
   },
   "divergence_stop_signal": null,

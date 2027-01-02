@@ -1,27 +1,66 @@
 {
-  "updated": "2027-01-01T02:06:12.695063+00:00",
+  "updated": "2027-01-02T02:11:59.972622+00:00",
   "rankings": [
     {
       "ticker": "UBER",
       "name": "Uber Technologies, Inc.",
-      "score": 74,
-      "score_addon": 26,
-      "price": 58.27,
-      "upside_pct": 62.3,
-      "rsi": 33.0,
+      "score": 80,
+      "score_addon": 45,
+      "price": 58.37,
+      "upside_pct": 62.0,
+      "rsi": 33.6,
       "divergence": "pass",
-      "trigger": "fail",
+      "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 73
+        "change": 6,
+        "prev_score": 74
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 25
+        "change": 19,
+        "prev_score": 26
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "score": 72,
+      "score_addon": 67,
+      "price": 281.25,
+      "upside_pct": 39.9,
+      "rsi": 46.7,
+      "divergence": "pass",
+      "trigger": "warn",
+      "signal": {
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 7,
+        "prev_score": 65
+      },
+      "signal_addon": {
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 21,
+        "prev_score": 46
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -34,80 +73,22 @@
       "ticker": "TER",
       "name": "Teradyne, Inc.",
       "score": 71,
-      "score_addon": 28,
-      "price": 217.18,
-      "upside_pct": 73.5,
-      "rsi": 43.1,
+      "score_addon": 27,
+      "price": 215.25,
+      "upside_pct": 75.1,
+      "rsi": 42.5,
       "divergence": "pass",
       "trigger": "fail",
       "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 70
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 27
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "VRT",
-      "name": "Vertiv Holdings, LLC",
-      "score": 68,
-      "score_addon": 45,
-      "price": 180.58,
-      "upside_pct": 69.9,
-      "rsi": 46.1,
-      "divergence": "pass",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 11,
-        "prev_score": 57
-      },
-      "signal_addon": {
         "signal": "none",
         "reasons": [],
         "change": 0,
-        "prev_score": 45
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "B",
-      "name": "Barrick Mining Corporation",
-      "score": 68,
-      "score_addon": 28,
-      "price": 34.52,
-      "upside_pct": 40.4,
-      "rsi": 43.9,
-      "divergence": "pass",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 65
+        "prev_score": 71
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 0,
+        "change": -1,
         "prev_score": 28
       },
       "uptrend_entry_signal": null,
@@ -118,26 +99,122 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "FSLR",
-      "name": "First Solar, Inc.",
-      "score": 66,
-      "score_addon": 43,
-      "price": 146.54,
-      "upside_pct": 63.5,
-      "rsi": 43.3,
+      "ticker": "GLW",
+      "name": "Corning Incorporated",
+      "score": 71,
+      "score_addon": 27,
+      "price": 102.44,
+      "upside_pct": 65.9,
+      "rsi": 42.3,
+      "divergence": "pass",
+      "trigger": "fail",
+      "signal": {
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "급등 기준 (+25 이상)",
+            "detail": "전일 30 → 오늘 71 (전일 대비 +41)"
+          },
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 41,
+        "prev_score": 30
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 28
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "BLK",
+      "name": "BlackRock, Inc.",
+      "score": 68,
+      "score_addon": 28,
+      "price": 1104.59,
+      "upside_pct": 24.3,
+      "rsi": 43.8,
       "divergence": "pass",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 4,
-        "prev_score": 62
+        "change": 8,
+        "prev_score": 60
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -32,
+        "prev_score": 60
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "AXP",
+      "name": "American Express Company",
+      "score": 68,
+      "score_addon": 27,
+      "price": 298.79,
+      "upside_pct": 22.0,
+      "rsi": 42.3,
+      "divergence": "pass",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 38,
+        "prev_score": 30
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -31,
+        "prev_score": 58
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy, Inc.",
+      "score": 67,
+      "score_addon": 29,
+      "price": 82.25,
+      "upside_pct": 15.6,
+      "rsi": 45.0,
+      "divergence": "pass",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 11,
+        "prev_score": 56
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
         "change": -2,
-        "prev_score": 45
+        "prev_score": 31
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -151,135 +228,126 @@
       "name": "NuScale Power Corporation",
       "score": 66,
       "score_addon": 26,
-      "price": 2.85,
-      "upside_pct": 156.8,
-      "rsi": 38.1,
+      "price": 2.86,
+      "upside_pct": 155.9,
+      "rsi": 38.4,
       "divergence": "pass",
       "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 11,
-        "prev_score": 55
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 25
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": {
-        "active": true,
-        "phase": "entry",
-        "days_since_trend_start": 5,
-        "divergence_date_index": 237,
-        "price_vs_low_pct": 4.0
-      },
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
-      "score": 65,
-      "score_addon": 46,
-      "price": 282.05,
-      "upside_pct": 39.5,
-      "rsi": 47.4,
-      "divergence": "pass",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 2,
-        "prev_score": 63
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 47
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "BLK",
-      "name": "BlackRock, Inc.",
-      "score": 60,
-      "score_addon": 60,
-      "price": 1121.94,
-      "upside_pct": 22.4,
-      "rsi": 48.7,
-      "divergence": "warn",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 57
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 61
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": {
-        "active": true,
-        "prior_divergence_date_index": 233,
-        "days_since_prior_divergence": 16,
-        "price_drop_since_pct": 0.6,
-        "rescue_attempted": false
-      },
-      "downtrend_signal": null,
-      "divergence_stop_signal": {
-        "active": true,
-        "days_since_break": 13,
-        "reason": "무효화 이후 13일간 반등시도(음봉고가 돌파) 없음"
-      },
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "LLY",
-      "name": "Eli Lilly and Company",
-      "score": 60,
-      "score_addon": 29,
-      "price": 1339.25,
-      "upside_pct": 14.3,
-      "rsi": 45.5,
-      "divergence": "warn",
-      "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
         "change": 0,
-        "prev_score": 60
+        "prev_score": 66
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -61,
-        "prev_score": 90
+        "change": 0,
+        "prev_score": 26
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_trend_start": 14,
-        "divergence_date_index": 220,
-        "price_vs_low_pct": -5.4
+        "days_since_trend_start": 6,
+        "divergence_date_index": 237,
+        "price_vs_low_pct": 4.4
       },
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "B",
+      "name": "Barrick Mining Corporation",
+      "score": 66,
+      "score_addon": 29,
+      "price": 34.88,
+      "upside_pct": 38.9,
+      "rsi": 46.2,
+      "divergence": "pass",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -2,
+        "prev_score": 68
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 28
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "FSLR",
+      "name": "First Solar, Inc.",
+      "score": 65,
+      "score_addon": 44,
+      "price": 147.05,
+      "upside_pct": 62.9,
+      "rsi": 44.1,
+      "divergence": "pass",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 66
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 43
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "WATT",
+      "name": "Energous Corporation",
+      "score": 60,
+      "score_addon": 29,
+      "price": 7.18,
+      "upside_pct": 201.0,
+      "rsi": 46.2,
+      "divergence": "neutral",
+      "trigger": "pass",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 59
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 30
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 11,
+        "days_since_trend_start": 10,
+        "gain_since_low_pct": 15.5,
+        "divergence_date_index": 239
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
       "divergence_stop_signal": null,
       "today_reversal_candle": false,
       "today_reversal_volume_confirmed": false
@@ -289,29 +357,29 @@
       "name": "Merck & Company, Inc.",
       "score": 60,
       "score_addon": 29,
-      "price": 137.2,
-      "upside_pct": 17.6,
-      "rsi": 45.1,
+      "price": 137.39,
+      "upside_pct": 17.5,
+      "rsi": 45.7,
       "divergence": "warn",
       "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 6,
-        "prev_score": 54
+        "change": 0,
+        "prev_score": 60
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 28
+        "change": 0,
+        "prev_score": 29
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "entry",
-        "days_since_divergence": 9,
-        "days_since_trend_start": 3,
-        "gain_since_low_pct": 2.2,
+        "days_since_divergence": 10,
+        "days_since_trend_start": 4,
+        "gain_since_low_pct": 2.3,
         "divergence_date_index": 240
       },
       "divergence_invalidated_signal": null,
@@ -324,10 +392,10 @@
       "ticker": "CI",
       "name": "The Cigna Group",
       "score": 60,
-      "score_addon": 29,
-      "price": 264.25,
-      "upside_pct": 29.5,
-      "rsi": 46.9,
+      "score_addon": 63,
+      "price": 264.13,
+      "upside_pct": 29.6,
+      "rsi": 46.7,
       "divergence": "warn",
       "trigger": "pass",
       "signal": {
@@ -339,30 +407,30 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -1,
-        "prev_score": 30
+        "change": 34,
+        "prev_score": 29
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": {
         "active": true,
         "phase": "entry",
-        "days_since_trend_start": 0,
+        "days_since_trend_start": 1,
         "divergence_date_index": 236,
         "price_vs_low_pct": -0.4
       },
       "divergence_stop_signal": null,
-      "today_reversal_candle": false,
+      "today_reversal_candle": true,
       "today_reversal_volume_confirmed": false
     },
     {
       "ticker": "GPOR",
       "name": "Gulfport Energy Corporation",
       "score": 60,
-      "score_addon": 49,
-      "price": 150.5,
-      "upside_pct": 32.2,
-      "rsi": 49.3,
+      "score_addon": 50,
+      "price": 151.25,
+      "upside_pct": 31.5,
+      "rsi": 50.3,
       "divergence": "warn",
       "trigger": "pass",
       "signal": {
@@ -374,22 +442,22 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 2,
-        "prev_score": 47
+        "change": 1,
+        "prev_score": 49
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": {
         "active": true,
         "prior_divergence_date_index": 236,
-        "days_since_prior_divergence": 13,
-        "price_drop_since_pct": 3.8,
+        "days_since_prior_divergence": 14,
+        "price_drop_since_pct": 3.3,
         "rescue_attempted": false
       },
       "downtrend_signal": null,
       "divergence_stop_signal": {
         "active": true,
-        "days_since_break": 12,
-        "reason": "무효화 이후 12일간 반등시도(음봉고가 돌파) 없음"
+        "days_since_break": 13,
+        "reason": "무효화 이후 13일간 반등시도(음봉고가 돌파) 없음"
       },
       "today_reversal_candle": false,
       "today_reversal_volume_confirmed": false
@@ -399,9 +467,9 @@
       "name": "Ambarella, Inc.",
       "score": 60,
       "score_addon": 45,
-      "price": 31.22,
-      "upside_pct": 65.9,
-      "rsi": 32.4,
+      "price": 31.16,
+      "upside_pct": 66.2,
+      "rsi": 32.3,
       "divergence": "warn",
       "trigger": "warn",
       "signal": {
@@ -413,8 +481,8 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 20,
-        "prev_score": 25
+        "change": 0,
+        "prev_score": 45
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -427,12 +495,12 @@
       "ticker": "AMCR",
       "name": "Amcor plc",
       "score": 60,
-      "score_addon": 45,
-      "price": 40.72,
-      "upside_pct": 20.9,
-      "rsi": 37.2,
+      "score_addon": 26,
+      "price": 40.1,
+      "upside_pct": 22.8,
+      "rsi": 33.6,
       "divergence": "warn",
-      "trigger": "warn",
+      "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
@@ -442,56 +510,10 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 2,
-        "prev_score": 43
+        "change": -19,
+        "prev_score": 45
       },
       "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": {
-        "active": true,
-        "prior_divergence_date_index": 238,
-        "days_since_prior_divergence": 11,
-        "price_drop_since_pct": 3.3,
-        "rescue_attempted": false
-      },
-      "downtrend_signal": null,
-      "divergence_stop_signal": {
-        "active": true,
-        "days_since_break": 10,
-        "reason": "무효화 이후 10일간 반등시도(음봉고가 돌파) 없음"
-      },
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "WATT",
-      "name": "Energous Corporation",
-      "score": 59,
-      "score_addon": 30,
-      "price": 7.46,
-      "upside_pct": 189.9,
-      "rsi": 48.7,
-      "divergence": "neutral",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 56
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 29
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 9,
-        "gain_since_low_pct": 19.9,
-        "divergence_date_index": 239
-      },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -499,26 +521,158 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase Global, Inc.",
-      "score": 57,
-      "score_addon": 26,
-      "price": 93.3,
-      "upside_pct": 77.5,
-      "rsi": 39.5,
+      "ticker": "LLY",
+      "name": "Eli Lilly and Company",
+      "score": 59,
+      "score_addon": 27,
+      "price": 1326.73,
+      "upside_pct": 15.4,
+      "rsi": 42.4,
       "divergence": "warn",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 27,
-        "prev_score": 30
+        "change": -1,
+        "prev_score": 60
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -16,
-        "prev_score": 42
+        "change": -2,
+        "prev_score": 29
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings, LLC",
+      "score": 59,
+      "score_addon": 28,
+      "price": 176.13,
+      "upside_pct": 74.2,
+      "rsi": 43.8,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -9,
+        "prev_score": 68
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -17,
+        "prev_score": 45
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN LIMITED",
+      "score": 57,
+      "score_addon": 27,
+      "price": 12.63,
+      "upside_pct": 266.8,
+      "rsi": 41.0,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 3,
+        "prev_score": 54
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -19,
+        "prev_score": 46
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "score": 57,
+      "score_addon": 73,
+      "price": 215.87,
+      "upside_pct": 11.9,
+      "rsi": 60.1,
+      "divergence": "warn",
+      "trigger": "pass",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 4,
+        "prev_score": 53
+      },
+      "signal_addon": {
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "급등 기준 (+25 이상)",
+            "detail": "전일 34 → 오늘 73 (전일 대비 +39)"
+          },
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 39,
+        "prev_score": 34
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "entry",
+        "days_since_divergence": 14,
+        "days_since_trend_start": 3,
+        "gain_since_low_pct": 2.8,
+        "divergence_date_index": 236
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": true,
+      "today_reversal_volume_confirmed": true
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "score": 56,
+      "score_addon": 27,
+      "price": 94.46,
+      "upside_pct": 75.3,
+      "rsi": 40.9,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 57
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 26
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -530,102 +684,72 @@
     {
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
-      "score": 56,
-      "score_addon": 26,
-      "price": 81.02,
-      "upside_pct": 82.4,
-      "rsi": 39.9,
+      "score": 55,
+      "score_addon": 27,
+      "price": 81.63,
+      "upside_pct": 81.0,
+      "rsi": 41.5,
       "divergence": "warn",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 0,
+        "change": -1,
         "prev_score": 56
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
         "change": 1,
-        "prev_score": 25
+        "prev_score": 26
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": {
         "active": true,
         "phase": "entry",
-        "days_since_trend_start": 2,
+        "days_since_trend_start": 3,
         "divergence_date_index": 236,
-        "price_vs_low_pct": 1.3
+        "price_vs_low_pct": 2.1
       },
       "divergence_stop_signal": null,
       "today_reversal_candle": false,
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "NEE",
-      "name": "NextEra Energy, Inc.",
-      "score": 56,
-      "score_addon": 31,
-      "price": 83.12,
-      "upside_pct": 14.3,
-      "rsi": 49.2,
+      "ticker": "NXT",
+      "name": "Nextpower Inc.",
+      "score": 54,
+      "score_addon": 68,
+      "price": 75.36,
+      "upside_pct": 60.0,
+      "rsi": 48.4,
       "divergence": "warn",
       "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 6,
-        "prev_score": 50
+        "change": 7,
+        "prev_score": 47
       },
       "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 32
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": {
-        "active": true,
-        "prior_divergence_date_index": 235,
-        "days_since_prior_divergence": 14,
-        "price_drop_since_pct": 2.1,
-        "rescue_attempted": true
-      },
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "IREN",
-      "name": "IREN LIMITED",
-      "score": 54,
-      "score_addon": 46,
-      "price": 13.04,
-      "upside_pct": 265.6,
-      "rsi": 42.5,
-      "divergence": "neutral",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 5,
-        "prev_score": 49
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 46
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 21,
+        "prev_score": 47
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 11,
-        "days_since_trend_start": 9,
-        "gain_since_low_pct": 13.0,
-        "divergence_date_index": 238
+        "days_since_divergence": 14,
+        "days_since_trend_start": 12,
+        "gain_since_low_pct": 10.4,
+        "divergence_date_index": 236
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -634,13 +758,13 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "PXLW",
-      "name": "Pixelworks, Inc.",
+      "ticker": "ABSI",
+      "name": "Absci Corporation",
       "score": 54,
-      "score_addon": 53,
-      "price": 6.39,
-      "upside_pct": 56.5,
-      "rsi": 45.4,
+      "score_addon": 51,
+      "price": 7.8,
+      "upside_pct": 102.8,
+      "rsi": 40.9,
       "divergence": "warn",
       "trigger": "fail",
       "signal": {
@@ -652,8 +776,37 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 3,
-        "prev_score": 50
+        "change": 0,
+        "prev_score": 51
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "PXLW",
+      "name": "Pixelworks, Inc.",
+      "score": 54,
+      "score_addon": 52,
+      "price": 6.21,
+      "upside_pct": 61.0,
+      "rsi": 42.3,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 0,
+        "prev_score": 54
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 53
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -666,23 +819,23 @@
       "ticker": "QCOM",
       "name": "QUALCOMM Incorporated",
       "score": 54,
-      "score_addon": 46,
-      "price": 160.38,
-      "upside_pct": 17.8,
-      "rsi": 47.6,
+      "score_addon": 45,
+      "price": 158.28,
+      "upside_pct": 19.3,
+      "rsi": 45.8,
       "divergence": "warn",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 2,
-        "prev_score": 52
+        "change": 0,
+        "prev_score": 54
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
         "change": -1,
-        "prev_score": 47
+        "prev_score": 46
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -692,70 +845,34 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
+      "ticker": "IONQ",
+      "name": "IonQ, Inc.",
       "score": 54,
-      "score_addon": 66,
-      "price": 136.67,
-      "upside_pct": 69.7,
-      "rsi": 43.8,
+      "score_addon": 63,
+      "price": 32.49,
+      "upside_pct": 64.5,
+      "rsi": 53.0,
       "divergence": "neutral",
-      "trigger": "warn",
+      "trigger": "pass",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 4,
-        "prev_score": 50
+        "change": 3,
+        "prev_score": 51
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 0,
-        "prev_score": 66
+        "change": -2,
+        "prev_score": 65
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 9,
-        "gain_since_low_pct": 14.6,
-        "divergence_date_index": 239
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "CVX",
-      "name": "Chevron Corporation",
-      "score": 53,
-      "score_addon": 34,
-      "price": 213.12,
-      "upside_pct": 13.3,
-      "rsi": 56.9,
-      "divergence": "warn",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 5,
-        "prev_score": 48
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 35
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "entry",
-        "days_since_divergence": 13,
-        "days_since_trend_start": 2,
-        "gain_since_low_pct": 1.4,
-        "divergence_date_index": 236
+        "days_since_divergence": 28,
+        "days_since_trend_start": 24,
+        "gain_since_low_pct": 43.1,
+        "divergence_date_index": 222
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -768,248 +885,24 @@
       "name": "Oklo Inc.",
       "score": 52,
       "score_addon": 43,
-      "price": 19.45,
-      "upside_pct": 140.5,
-      "rsi": 42.7,
+      "price": 19.24,
+      "upside_pct": 143.2,
+      "rsi": 41.9,
       "divergence": "warn",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 22,
-        "prev_score": 30
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 44
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "score": 51,
-      "score_addon": 33,
-      "price": 807.05,
-      "upside_pct": 36.0,
-      "rsi": 53.6,
-      "divergence": "neutral",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 48
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 32
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 12,
-        "days_since_trend_start": 10,
-        "gain_since_low_pct": 17.8,
-        "divergence_date_index": 237
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "IONQ",
-      "name": "IonQ, Inc.",
-      "score": 51,
-      "score_addon": 65,
-      "price": 33.92,
-      "upside_pct": 57.6,
-      "rsi": 56.4,
-      "divergence": "neutral",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 5,
-        "prev_score": 46
-      },
-      "signal_addon": {
-        "signal": "up",
-        "reasons": [
-          {
-            "label": "급등 기준 (+25 이상)",
-            "detail": "전일 31 → 오늘 65 (전일 대비 +34)"
-          },
-          {
-            "label": "구간 상향 돌파(초록 진입)",
-            "detail": null
-          }
-        ],
-        "change": 34,
-        "prev_score": 31
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 27,
-        "days_since_trend_start": 23,
-        "gain_since_low_pct": 49.4,
-        "divergence_date_index": 222
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "BAER",
-      "name": "Bridger Aerospace Group Holding",
-      "score": 49,
-      "score_addon": 13,
-      "price": 0.16,
-      "upside_pct": 487.6,
-      "rsi": 33.5,
-      "divergence": "pass",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -3,
+        "change": 0,
         "prev_score": 52
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 12
+        "change": 0,
+        "prev_score": 43
       },
       "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": {
-        "active": true,
-        "prior_divergence_date_index": 247,
-        "days_since_prior_divergence": 2,
-        "price_drop_since_pct": 7.7,
-        "rescue_attempted": false
-      },
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "ONDS",
-      "name": "Ondas Inc",
-      "score": 48,
-      "score_addon": 52,
-      "price": 4.89,
-      "upside_pct": 241.0,
-      "rsi": 54.3,
-      "divergence": "neutral",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 45
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 51
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 8,
-        "gain_since_low_pct": 34.7,
-        "divergence_date_index": 239
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "NXT",
-      "name": "Nextpower Inc.",
-      "score": 47,
-      "score_addon": 47,
-      "price": 76.13,
-      "upside_pct": 58.4,
-      "rsi": 49.8,
-      "divergence": "warn",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -4,
-        "prev_score": 51
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -13,
-        "prev_score": 60
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 13,
-        "days_since_trend_start": 11,
-        "gain_since_low_pct": 11.5,
-        "divergence_date_index": 236
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies ",
-      "score": 46,
-      "score_addon": 34,
-      "price": 151.0,
-      "upside_pct": 66.7,
-      "rsi": 56.0,
-      "divergence": "neutral",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 5,
-        "prev_score": 41
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -2,
-        "prev_score": 36
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 16,
-        "days_since_trend_start": 15,
-        "gain_since_low_pct": 17.8,
-        "divergence_date_index": 122
-      },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -1019,71 +912,168 @@
     {
       "ticker": "PFE",
       "name": "Pfizer, Inc.",
-      "score": 44,
+      "score": 50,
       "score_addon": 19,
-      "price": 26.55,
-      "upside_pct": 11.8,
-      "rsi": 40.4,
-      "divergence": "warn",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -3,
-        "prev_score": 47
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -26,
-        "prev_score": 45
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": {
-        "active": true,
-        "prior_divergence_date_index": 237,
-        "days_since_prior_divergence": 12,
-        "price_drop_since_pct": 4.6,
-        "rescue_attempted": false
-      },
-      "downtrend_signal": null,
-      "divergence_stop_signal": {
-        "active": true,
-        "days_since_break": 10,
-        "reason": "무효화 이후 10일간 반등시도(음봉고가 돌파) 없음"
-      },
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "UUUU",
-      "name": "Energy Fuels Inc",
-      "score": 43,
-      "score_addon": 34,
-      "price": 6.64,
-      "upside_pct": 161.7,
-      "rsi": 56.0,
-      "divergence": "neutral",
+      "price": 26.41,
+      "upside_pct": 12.4,
+      "rsi": 39.0,
+      "divergence": "pass",
       "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 2,
-        "prev_score": 41
+        "change": 6,
+        "prev_score": 44
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
+        "change": 0,
+        "prev_score": 19
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "BAER",
+      "name": "Bridger Aerospace Group Holding",
+      "score": 50,
+      "score_addon": 13,
+      "price": 0.15,
+      "upside_pct": 519.4,
+      "rsi": 32.4,
+      "divergence": "pass",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
         "change": 1,
-        "prev_score": 33
+        "prev_score": 49
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 0,
+        "prev_score": 13
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": {
+        "active": true,
+        "prior_divergence_date_index": 247,
+        "days_since_prior_divergence": 3,
+        "price_drop_since_pct": 12.4,
+        "rescue_attempted": false
+      },
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "BMNR",
+      "name": "BitMine Immersion Technologies,",
+      "score": 48,
+      "score_addon": 28,
+      "price": 12.71,
+      "upside_pct": 256.4,
+      "rsi": 44.0,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 18,
+        "prev_score": 30
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -15,
+        "prev_score": 43
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 9,
-        "days_since_trend_start": 8,
-        "gain_since_low_pct": 29.2,
-        "divergence_date_index": 240
+        "days_since_divergence": 11,
+        "days_since_trend_start": 9,
+        "gain_since_low_pct": 17.0,
+        "divergence_date_index": 239
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "ONDS",
+      "name": "Ondas Inc",
+      "score": 48,
+      "score_addon": 51,
+      "price": 4.83,
+      "upside_pct": 245.2,
+      "rsi": 53.2,
+      "divergence": "neutral",
+      "trigger": "pass",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 0,
+        "prev_score": 48
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 52
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 11,
+        "days_since_trend_start": 9,
+        "gain_since_low_pct": 33.1,
+        "divergence_date_index": 239
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "LAES",
+      "name": "SEALSQ Corp",
+      "score": 48,
+      "score_addon": 27,
+      "price": 2.0,
+      "upside_pct": 218.8,
+      "rsi": 42.4,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 18,
+        "prev_score": 30
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 0,
+        "prev_score": 27
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 107.9,
+        "divergence_date_index": 223
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -1094,24 +1084,24 @@
     {
       "ticker": "EVRG",
       "name": "Evergy, Inc.",
-      "score": 41,
-      "score_addon": 46,
-      "price": 83.31,
-      "upside_pct": 11.2,
-      "rsi": 45.2,
-      "divergence": "warn",
-      "trigger": "pass",
+      "score": 45,
+      "score_addon": 25,
+      "price": 82.57,
+      "upside_pct": 12.2,
+      "rsi": 41.6,
+      "divergence": "pass",
+      "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
         "change": 4,
-        "prev_score": 37
+        "prev_score": 41
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -4,
-        "prev_score": 50
+        "change": -21,
+        "prev_score": 46
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -1121,63 +1111,136 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "AEP",
-      "name": "American Electric Power Company",
-      "score": 38,
-      "score_addon": 4,
-      "price": 124.86,
-      "upside_pct": 13.5,
-      "rsi": 47.5,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "score": 44,
+      "score_addon": 35,
+      "price": 152.34,
+      "upside_pct": 65.2,
+      "rsi": 57.5,
+      "divergence": "neutral",
+      "trigger": "warn",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -2,
+        "prev_score": 46
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 34
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 17,
+        "days_since_trend_start": 16,
+        "gain_since_low_pct": 18.8,
+        "divergence_date_index": 122
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "UUUU",
+      "name": "Energy Fuels Inc",
+      "score": 44,
+      "score_addon": 33,
+      "price": 6.56,
+      "upside_pct": 164.9,
+      "rsi": 54.7,
+      "divergence": "neutral",
+      "trigger": "warn",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 43
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 34
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 10,
+        "days_since_trend_start": 9,
+        "gain_since_low_pct": 27.6,
+        "divergence_date_index": 240
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "EIX",
+      "name": "Edison International",
+      "score": 40,
+      "score_addon": 49,
+      "price": 64.0,
+      "upside_pct": -0.3,
+      "rsi": 55.4,
+      "divergence": "pass",
+      "trigger": "warn",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 26,
+        "prev_score": 14
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 18,
+        "prev_score": 31
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "PGR",
+      "name": "Progressive Corporation (The)",
+      "score": 32,
+      "score_addon": 31,
+      "price": 230.18,
+      "upside_pct": 1.5,
+      "rsi": 53.2,
       "divergence": "warn",
       "trigger": "pass",
       "signal": {
         "signal": "none",
         "reasons": [],
         "change": 4,
-        "prev_score": 34
+        "prev_score": 28
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -3,
-        "prev_score": 7
+        "change": -2,
+        "prev_score": 33
       },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": {
+      "uptrend_entry_signal": {
         "active": true,
-        "phase": "entry",
-        "days_since_trend_start": 0,
-        "divergence_date_index": 234,
-        "price_vs_low_pct": -1.1
+        "phase": "ongoing",
+        "days_since_divergence": 14,
+        "days_since_trend_start": 6,
+        "gain_since_low_pct": 1.3,
+        "divergence_date_index": 236
       },
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "KO",
-      "name": "Coca-Cola Company (The)",
-      "score": 35,
-      "score_addon": 23,
-      "price": 94.11,
-      "upside_pct": 7.7,
-      "rsi": 48.4,
-      "divergence": "warn",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -4,
-        "prev_score": 39
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 24
-      },
-      "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -1187,24 +1250,53 @@
     {
       "ticker": "PEP",
       "name": "Pepsico, Inc.",
-      "score": 33,
-      "score_addon": 5,
-      "price": 138.78,
-      "upside_pct": 2.0,
-      "rsi": 50.2,
+      "score": 32,
+      "score_addon": 6,
+      "price": 139.26,
+      "upside_pct": 1.6,
+      "rsi": 51.4,
       "divergence": "pass",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 5,
-        "prev_score": 28
+        "change": -1,
+        "prev_score": 33
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -36,
-        "prev_score": 41
+        "change": 1,
+        "prev_score": 5
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola Company (The)",
+      "score": 32,
+      "score_addon": 2,
+      "price": 93.24,
+      "upside_pct": 8.7,
+      "rsi": 43.7,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -3,
+        "prev_score": 35
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -21,
+        "prev_score": 23
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -1217,12 +1309,12 @@
       "ticker": "TOYO",
       "name": "TOYO Co., Ltd",
       "score": 30,
-      "score_addon": 31,
-      "price": 3.7,
-      "upside_pct": 278.4,
-      "rsi": 49.3,
+      "score_addon": 27,
+      "price": 3.38,
+      "upside_pct": 314.2,
+      "rsi": 42.4,
       "divergence": "fail",
-      "trigger": "pass",
+      "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
@@ -1232,19 +1324,18 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 30
+        "change": -4,
+        "prev_score": 31
       },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 17,
-        "days_since_trend_start": 9,
-        "gain_since_low_pct": 6.6,
-        "divergence_date_index": 232
-      },
+      "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
+      "downtrend_signal": {
+        "active": true,
+        "phase": "entry",
+        "days_since_trend_start": 0,
+        "divergence_date_index": 232,
+        "price_vs_low_pct": -2.6
+      },
       "divergence_stop_signal": null,
       "today_reversal_candle": false,
       "today_reversal_volume_confirmed": false
@@ -1254,31 +1345,31 @@
       "name": "Constellation Brands, Inc.",
       "score": 30,
       "score_addon": 26,
-      "price": 128.14,
-      "upside_pct": 22.1,
-      "rsi": 31.7,
+      "price": 127.32,
+      "upside_pct": 22.9,
+      "rsi": 30.7,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -30,
-        "prev_score": 60
+        "change": 0,
+        "prev_score": 30
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -41,
-        "prev_score": 67
+        "change": 0,
+        "prev_score": 26
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_trend_start": 11,
+        "days_since_trend_start": 12,
         "divergence_date_index": 222,
-        "price_vs_low_pct": -9.4
+        "price_vs_low_pct": -10.0
       },
       "divergence_stop_signal": null,
       "today_reversal_candle": false,
@@ -1288,32 +1379,25 @@
       "ticker": "AMSC",
       "name": "American Superconductor Corpora",
       "score": 30,
-      "score_addon": 47,
-      "price": 24.82,
-      "upside_pct": 104.5,
-      "rsi": 49.4,
+      "score_addon": 46,
+      "price": 24.5,
+      "upside_pct": 107.1,
+      "rsi": 47.8,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -13,
-        "prev_score": 43
+        "change": 0,
+        "prev_score": 30
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -2,
-        "prev_score": 49
+        "change": -1,
+        "prev_score": 47
       },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 30,
-        "days_since_trend_start": 20,
-        "gain_since_low_pct": 8.9,
-        "divergence_date_index": 219
-      },
+      "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -1324,12 +1408,12 @@
       "ticker": "RKLB",
       "name": "Rocket Lab Corporation",
       "score": 30,
-      "score_addon": 47,
-      "price": 53.46,
-      "upside_pct": 67.9,
-      "rsi": 45.1,
+      "score_addon": 27,
+      "price": 51.95,
+      "upside_pct": 72.8,
+      "rsi": 42.7,
       "divergence": "fail",
-      "trigger": "warn",
+      "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
@@ -1339,15 +1423,15 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 20,
-        "prev_score": 27
+        "change": -20,
+        "prev_score": 47
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 17.7,
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 14.4,
         "divergence_date_index": 223
       },
       "divergence_invalidated_signal": null,
@@ -1360,23 +1444,23 @@
       "ticker": "AVEX",
       "name": "AEVEX Corp.",
       "score": 30,
-      "score_addon": 36,
-      "price": 19.16,
-      "upside_pct": 22.1,
-      "rsi": 60.1,
+      "score_addon": 34,
+      "price": 18.46,
+      "upside_pct": 26.8,
+      "rsi": 56.3,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 29
+        "change": 0,
+        "prev_score": 30
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 35
+        "change": -2,
+        "prev_score": 36
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -1390,9 +1474,9 @@
       "name": "nLIGHT, Inc.",
       "score": 30,
       "score_addon": 50,
-      "price": 40.51,
-      "upside_pct": 40.7,
-      "rsi": 49.4,
+      "price": 39.01,
+      "upside_pct": 46.1,
+      "rsi": 45.9,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1418,12 +1502,12 @@
       "ticker": "VOYG",
       "name": "Voyager Technologies, Inc.",
       "score": 30,
-      "score_addon": 46,
-      "price": 21.44,
-      "upside_pct": 80.0,
-      "rsi": 47.6,
+      "score_addon": 67,
+      "price": 21.29,
+      "upside_pct": 81.3,
+      "rsi": 46.9,
       "divergence": "fail",
-      "trigger": "fail",
+      "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
@@ -1431,17 +1515,22 @@
         "prev_score": 30
       },
       "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 47
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 21,
+        "prev_score": 46
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 9,
-        "days_since_trend_start": 8,
-        "gain_since_low_pct": 16.1,
+        "days_since_divergence": 10,
+        "days_since_trend_start": 9,
+        "gain_since_low_pct": 15.3,
         "divergence_date_index": 240
       },
       "divergence_invalidated_signal": null,
@@ -1454,10 +1543,10 @@
       "ticker": "INFQ",
       "name": "Infleqtion, Inc.",
       "score": 30,
-      "score_addon": 52,
-      "price": 9.0,
-      "upside_pct": 98.6,
-      "rsi": 49.8,
+      "score_addon": 50,
+      "price": 8.62,
+      "upside_pct": 107.4,
+      "rsi": 46.5,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1469,15 +1558,15 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -1,
-        "prev_score": 53
+        "change": -2,
+        "prev_score": 52
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 27,
-        "days_since_trend_start": 20,
-        "gain_since_low_pct": 23.3,
+        "days_since_divergence": 28,
+        "days_since_trend_start": 21,
+        "gain_since_low_pct": 18.1,
         "divergence_date_index": 192
       },
       "divergence_invalidated_signal": null,
@@ -1490,46 +1579,10 @@
       "ticker": "QNT",
       "name": "Quantinuum Inc.",
       "score": 30,
-      "score_addon": 36,
-      "price": 59.54,
-      "upside_pct": 26.6,
-      "rsi": 59.6,
-      "divergence": "fail",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 29
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 2,
-        "prev_score": 34
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 114.6,
-        "divergence_date_index": 118
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "score": 30,
-      "score_addon": 46,
-      "price": 157.96,
-      "upside_pct": 61.3,
-      "rsi": 47.9,
+      "score_addon": 54,
+      "price": 57.79,
+      "upside_pct": 30.4,
+      "rsi": 56.7,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1541,15 +1594,96 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
+        "change": 18,
+        "prev_score": 36
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 108.3,
+        "divergence_date_index": 118
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "score": 30,
+      "score_addon": 70,
+      "price": 796.68,
+      "upside_pct": 37.8,
+      "rsi": 51.5,
+      "divergence": "fail",
+      "trigger": "warn",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -21,
+        "prev_score": 51
+      },
+      "signal_addon": {
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "급등 기준 (+25 이상)",
+            "detail": "전일 33 → 오늘 70 (전일 대비 +37)"
+          },
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 37,
+        "prev_score": 33
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 13,
+        "days_since_trend_start": 11,
+        "gain_since_low_pct": 16.3,
+        "divergence_date_index": 237
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "score": 30,
+      "score_addon": 45,
+      "price": 155.54,
+      "upside_pct": 63.9,
+      "rsi": 46.4,
+      "divergence": "fail",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
         "change": 0,
+        "prev_score": 30
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
         "prev_score": 46
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 29.2,
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 27.2,
         "divergence_date_index": 223
       },
       "divergence_invalidated_signal": null,
@@ -1562,10 +1696,10 @@
       "ticker": "COHR",
       "name": "Coherent Corp.",
       "score": 30,
-      "score_addon": 51,
-      "price": 244.52,
-      "upside_pct": 50.9,
-      "rsi": 48.2,
+      "score_addon": 50,
+      "price": 239.46,
+      "upside_pct": 54.1,
+      "rsi": 46.6,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1578,7 +1712,7 @@
         "signal": "none",
         "reasons": [],
         "change": -1,
-        "prev_score": 52
+        "prev_score": 51
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -1591,10 +1725,10 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "score": 30,
-      "score_addon": 28,
-      "price": 698.22,
-      "upside_pct": 78.9,
-      "rsi": 43.3,
+      "score_addon": 27,
+      "price": 680.03,
+      "upside_pct": 83.7,
+      "rsi": 41.5,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1606,46 +1740,17 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -16,
-        "prev_score": 44
+        "change": -1,
+        "prev_score": 28
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 17.5,
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 14.4,
         "divergence_date_index": 223
       },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "ABSI",
-      "name": "Absci Corporation",
-      "score": 30,
-      "score_addon": 51,
-      "price": 7.69,
-      "upside_pct": 105.7,
-      "rsi": 39.9,
-      "divergence": "fail",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 30
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 51
-      },
-      "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -1656,46 +1761,10 @@
       "ticker": "VST",
       "name": "Vistra Corp.",
       "score": 30,
-      "score_addon": 57,
-      "price": 142.48,
-      "upside_pct": 39.6,
-      "rsi": 56.0,
-      "divergence": "fail",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 29
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 21,
-        "prev_score": 36
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 23.8,
-        "divergence_date_index": 223
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "GLW",
-      "name": "Corning Incorporated",
-      "score": 30,
-      "score_addon": 28,
-      "price": 104.44,
-      "upside_pct": 62.7,
-      "rsi": 44.4,
+      "score_addon": 55,
+      "price": 138.68,
+      "upside_pct": 43.4,
+      "rsi": 51.2,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1707,16 +1776,16 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -38,
-        "prev_score": 66
+        "change": -2,
+        "prev_score": 57
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 9,
-        "gain_since_low_pct": 5.3,
-        "divergence_date_index": 239
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 20.5,
+        "divergence_date_index": 223
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -1728,10 +1797,10 @@
       "ticker": "LITE",
       "name": "Lumentum Holdings Inc.",
       "score": 30,
-      "score_addon": 47,
-      "price": 620.41,
-      "upside_pct": 65.5,
-      "rsi": 49.5,
+      "score_addon": 46,
+      "price": 605.44,
+      "upside_pct": 69.6,
+      "rsi": 47.2,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1743,52 +1812,16 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 0,
+        "change": -1,
         "prev_score": 47
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 34.7,
+        "days_since_divergence": 27,
+        "days_since_trend_start": 26,
+        "gain_since_low_pct": 31.5,
         "divergence_date_index": 223
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "BMNR",
-      "name": "BitMine Immersion Technologies,",
-      "score": 30,
-      "score_addon": 43,
-      "price": 12.55,
-      "upside_pct": 261.0,
-      "rsi": 42.7,
-      "divergence": "fail",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -27,
-        "prev_score": 57
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -40,
-        "prev_score": 83
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 8,
-        "gain_since_low_pct": 15.6,
-        "divergence_date_index": 239
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -1801,9 +1834,9 @@
       "name": "Robinhood Markets, Inc.",
       "score": 30,
       "score_addon": 44,
-      "price": 70.28,
-      "upside_pct": 63.2,
-      "rsi": 44.7,
+      "price": 69.96,
+      "upside_pct": 62.8,
+      "rsi": 44.2,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
@@ -1815,46 +1848,17 @@
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -1,
-        "prev_score": 45
+        "change": 0,
+        "prev_score": 44
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 8,
-        "gain_since_low_pct": 9.9,
+        "days_since_divergence": 11,
+        "days_since_trend_start": 9,
+        "gain_since_low_pct": 9.4,
         "divergence_date_index": 239
       },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "O",
-      "name": "Realty Income Corporation",
-      "score": 30,
-      "score_addon": 12,
-      "price": 58.91,
-      "upside_pct": 8.4,
-      "rsi": 50.1,
-      "divergence": "warn",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 31
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 9
-      },
-      "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -1865,23 +1869,32 @@
       "ticker": "CRMD",
       "name": "CorMedix Inc.",
       "score": 30,
-      "score_addon": 49,
-      "price": 5.88,
-      "upside_pct": 134.7,
-      "rsi": 52.1,
+      "score_addon": 89,
+      "price": 5.78,
+      "upside_pct": 138.8,
+      "rsi": 49.9,
       "divergence": "fail",
-      "trigger": "fail",
+      "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -15,
-        "prev_score": 45
+        "change": 0,
+        "prev_score": 30
       },
       "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 15,
-        "prev_score": 34
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "급등 기준 (+25 이상)",
+            "detail": "전일 49 → 오늘 89 (전일 대비 +40)"
+          },
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 40,
+        "prev_score": 49
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -1895,131 +1908,65 @@
       "name": "B.O.S. Better Online Solutions",
       "score": 30,
       "score_addon": 26,
-      "price": 3.73,
-      "upside_pct": 114.5,
-      "rsi": 33.1,
+      "price": 3.65,
+      "upside_pct": 119.2,
+      "rsi": 30.0,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -39,
-        "prev_score": 69
+        "change": 0,
+        "prev_score": 30
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 25
+        "change": 0,
+        "prev_score": 26
       },
       "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "AXP",
-      "name": "American Express Company",
-      "score": 30,
-      "score_addon": 58,
-      "price": 301.47,
-      "upside_pct": 20.9,
-      "rsi": 45.0,
-      "divergence": "fail",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 30
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 58
-      },
-      "uptrend_entry_signal": {
+      "divergence_invalidated_signal": {
         "active": true,
-        "phase": "entry",
-        "days_since_divergence": 11,
-        "days_since_trend_start": 5,
-        "gain_since_low_pct": 0.5,
-        "divergence_date_index": 238
+        "prior_divergence_date_index": 248,
+        "days_since_prior_divergence": 2,
+        "price_drop_since_pct": 3.4,
+        "rescue_attempted": false
       },
-      "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
       "today_reversal_candle": false,
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "LAES",
-      "name": "SEALSQ Corp",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
       "score": 30,
-      "score_addon": 27,
-      "price": 1.93,
-      "upside_pct": 230.3,
-      "rsi": 41.1,
+      "score_addon": 43,
+      "price": 134.85,
+      "upside_pct": 72.0,
+      "rsi": 42.6,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 0,
-        "prev_score": 30
+        "change": -24,
+        "prev_score": 54
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -21,
-        "prev_score": 48
+        "change": -23,
+        "prev_score": 66
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 26,
-        "days_since_trend_start": 25,
-        "gain_since_low_pct": 100.6,
-        "divergence_date_index": 223
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "PGR",
-      "name": "Progressive Corporation (The)",
-      "score": 28,
-      "score_addon": 33,
-      "price": 231.75,
-      "upside_pct": 0.8,
-      "rsi": 56.5,
-      "divergence": "warn",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 1,
-        "prev_score": 27
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 34
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "entry",
-        "days_since_divergence": 13,
-        "days_since_trend_start": 5,
-        "gain_since_low_pct": 1.9,
-        "divergence_date_index": 236
+        "days_since_divergence": 11,
+        "days_since_trend_start": 10,
+        "gain_since_low_pct": 13.1,
+        "divergence_date_index": 239
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -2030,24 +1977,82 @@
     {
       "ticker": "MCD",
       "name": "McDonald's Corporation",
-      "score": 22,
-      "score_addon": 11,
-      "price": 288.72,
+      "score": 28,
+      "score_addon": 43,
+      "price": 288.55,
       "upside_pct": 3.5,
-      "rsi": 63.3,
+      "rsi": 63.0,
       "divergence": "warn",
-      "trigger": "warn",
+      "trigger": "pass",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 0,
+        "change": 6,
         "prev_score": 22
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -16,
-        "prev_score": 27
+        "change": 32,
+        "prev_score": 11
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": true,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "CLX",
+      "name": "Clorox Company (The)",
+      "score": 28,
+      "score_addon": 39,
+      "price": 101.58,
+      "upside_pct": 5.8,
+      "rsi": 38.2,
+      "divergence": "fail",
+      "trigger": "pass",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 14,
+        "prev_score": 14
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 20,
+        "prev_score": 19
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "AEP",
+      "name": "American Electric Power Company",
+      "score": 28,
+      "score_addon": 2,
+      "price": 123.77,
+      "upside_pct": 14.5,
+      "rsi": 44.1,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -10,
+        "prev_score": 38
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -2,
+        "prev_score": 4
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -2059,33 +2064,154 @@
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "score": 21,
-      "score_addon": 49,
-      "price": 387.54,
-      "upside_pct": 5.1,
-      "rsi": 52.4,
+      "score": 27,
+      "score_addon": 65,
+      "price": 389.99,
+      "upside_pct": 4.5,
+      "rsi": 53.5,
       "divergence": "warn",
-      "trigger": "warn",
+      "trigger": "pass",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": 12,
+        "change": 6,
+        "prev_score": 21
+      },
+      "signal_addon": {
+        "signal": "up",
+        "reasons": [
+          {
+            "label": "구간 상향 돌파(초록 진입)",
+            "detail": null
+          }
+        ],
+        "change": 16,
+        "prev_score": 49
+      },
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 14,
+        "days_since_trend_start": 12,
+        "gain_since_low_pct": 12.1,
+        "divergence_date_index": 236
+      },
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": true,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble Company (The)",
+      "score": 26,
+      "score_addon": 29,
+      "price": 172.63,
+      "upside_pct": 5.1,
+      "rsi": 49.7,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 9,
+        "prev_score": 17
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 6,
+        "prev_score": 23
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "score": 25,
+      "score_addon": 22,
+      "price": 434.24,
+      "upside_pct": 6.5,
+      "rsi": 52.6,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 16,
         "prev_score": 9
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 43,
-        "prev_score": 6
+        "change": -1,
+        "prev_score": 23
       },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 13,
-        "days_since_trend_start": 11,
-        "gain_since_low_pct": 11.4,
-        "divergence_date_index": 236
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "O",
+      "name": "Realty Income Corporation",
+      "score": 23,
+      "score_addon": 12,
+      "price": 57.68,
+      "upside_pct": 10.7,
+      "rsi": 43.4,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -7,
+        "prev_score": 30
       },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": 0,
+        "prev_score": 12
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "score": 21,
+      "score_addon": 24,
+      "price": 663.6,
+      "upside_pct": 10.7,
+      "rsi": 50.7,
+      "divergence": "warn",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": 1,
+        "prev_score": 20
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -1,
+        "prev_score": 25
+      },
+      "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -2096,72 +2222,36 @@
       "ticker": "NOC",
       "name": "Northrop Grumman Corporation",
       "score": 20,
-      "score_addon": 37,
-      "price": 587.76,
-      "upside_pct": 7.7,
-      "rsi": 63.5,
+      "score_addon": 43,
+      "price": 586.22,
+      "upside_pct": 8.0,
+      "rsi": 62.3,
       "divergence": "warn",
       "trigger": "pass",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -1,
-        "prev_score": 21
+        "change": 0,
+        "prev_score": 20
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 36
+        "change": 6,
+        "prev_score": 37
       },
       "uptrend_entry_signal": {
         "active": true,
-        "phase": "entry",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 5,
-        "gain_since_low_pct": 5.3,
+        "phase": "ongoing",
+        "days_since_divergence": 11,
+        "days_since_trend_start": 6,
+        "gain_since_low_pct": 5.0,
         "divergence_date_index": 239
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard Incorporated",
-      "score": 20,
-      "score_addon": 25,
-      "price": 676.52,
-      "upside_pct": 8.6,
-      "rsi": 58.6,
-      "divergence": "warn",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 4,
-        "prev_score": 16
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -1,
-        "prev_score": 26
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "entry",
-        "days_since_divergence": 11,
-        "days_since_trend_start": 3,
-        "gain_since_low_pct": 3.0,
-        "divergence_date_index": 238
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
+      "today_reversal_candle": true,
       "today_reversal_volume_confirmed": false
     },
     {
@@ -2169,9 +2259,9 @@
       "name": "Cloudflare, Inc.",
       "score": 20,
       "score_addon": 31,
-      "price": 417.01,
-      "upside_pct": -9.0,
-      "rsi": 67.4,
+      "price": 410.41,
+      "upside_pct": -7.6,
+      "rsi": 64.9,
       "divergence": "neutral",
       "trigger": "pass",
       "signal": {
@@ -2191,75 +2281,10 @@
       "downtrend_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_trend_start": 26,
+        "days_since_trend_start": 27,
         "divergence_date_index": 208,
-        "price_vs_low_pct": 48.6
+        "price_vs_low_pct": 46.2
       },
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "SIF",
-      "name": "SIFCO Industries, Inc.",
-      "score": 18,
-      "score_addon": 38,
-      "price": 31.83,
-      "upside_pct": null,
-      "rsi": 81.7,
-      "divergence": "neutral",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 18
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 38
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 30,
-        "days_since_trend_start": 22,
-        "gain_since_low_pct": 115.9,
-        "divergence_date_index": 219
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "IBM",
-      "name": "International Business Machines",
-      "score": 18,
-      "score_addon": 38,
-      "price": 285.59,
-      "upside_pct": -3.2,
-      "rsi": 65.6,
-      "divergence": "neutral",
-      "trigger": "pass",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 18
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 0,
-        "prev_score": 38
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
       "divergence_stop_signal": null,
       "today_reversal_candle": false,
       "today_reversal_volume_confirmed": false
@@ -2267,31 +2292,31 @@
     {
       "ticker": "LMT",
       "name": "Lockheed Martin Corporation",
-      "score": 17,
-      "score_addon": 30,
-      "price": 634.31,
-      "upside_pct": 4.9,
-      "rsi": 63.6,
+      "score": 19,
+      "score_addon": 44,
+      "price": 628.87,
+      "upside_pct": 5.9,
+      "rsi": 60.3,
       "divergence": "warn",
       "trigger": "warn",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -2,
-        "prev_score": 19
+        "change": 2,
+        "prev_score": 17
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 1,
-        "prev_score": 29
+        "change": 14,
+        "prev_score": 30
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 6,
-        "gain_since_low_pct": 7.8,
+        "days_since_divergence": 11,
+        "days_since_trend_start": 7,
+        "gain_since_low_pct": 6.9,
         "divergence_date_index": 239
       },
       "divergence_invalidated_signal": null,
@@ -2301,28 +2326,35 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "PG",
-      "name": "Procter & Gamble Company (The)",
-      "score": 17,
-      "score_addon": 23,
-      "price": 173.85,
-      "upside_pct": 4.4,
-      "rsi": 53.7,
-      "divergence": "warn",
-      "trigger": "fail",
+      "ticker": "SIF",
+      "name": "SIFCO Industries, Inc.",
+      "score": 18,
+      "score_addon": 38,
+      "price": 31.82,
+      "upside_pct": null,
+      "rsi": 81.6,
+      "divergence": "neutral",
+      "trigger": "pass",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -9,
-        "prev_score": 26
+        "change": 0,
+        "prev_score": 18
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -4,
-        "prev_score": 27
+        "change": 0,
+        "prev_score": 38
       },
-      "uptrend_entry_signal": null,
+      "uptrend_entry_signal": {
+        "active": true,
+        "phase": "ongoing",
+        "days_since_divergence": 31,
+        "days_since_trend_start": 23,
+        "gain_since_low_pct": 115.9,
+        "divergence_date_index": 219
+      },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
       "divergence_stop_signal": null,
@@ -2334,9 +2366,9 @@
       "name": "SentinelOne, Inc.",
       "score": 14,
       "score_addon": 31,
-      "price": 39.41,
-      "upside_pct": -16.8,
-      "rsi": 82.3,
+      "price": 39.29,
+      "upside_pct": -16.5,
+      "rsi": 81.5,
       "divergence": "neutral",
       "trigger": "warn",
       "signal": {
@@ -2354,9 +2386,9 @@
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 29,
-        "days_since_trend_start": 28,
-        "gain_since_low_pct": 86.3,
+        "days_since_divergence": 30,
+        "days_since_trend_start": 29,
+        "gain_since_low_pct": 85.8,
         "divergence_date_index": 220
       },
       "divergence_invalidated_signal": null,
@@ -2366,128 +2398,34 @@
       "today_reversal_volume_confirmed": false
     },
     {
-      "ticker": "CLX",
-      "name": "Clorox Company (The)",
-      "score": 14,
-      "score_addon": 19,
-      "price": 102.74,
-      "upside_pct": 4.6,
-      "rsi": 40.5,
-      "divergence": "fail",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": -14,
-        "prev_score": 28
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": -20,
-        "prev_score": 39
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "EIX",
-      "name": "Edison International",
-      "score": 14,
-      "score_addon": 31,
-      "price": 64.27,
-      "upside_pct": -0.7,
-      "rsi": 57.4,
-      "divergence": "fail",
-      "trigger": "warn",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 11
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 19,
-        "prev_score": 12
-      },
-      "uptrend_entry_signal": null,
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
       "ticker": "BIIB",
       "name": "Biogen Inc.",
-      "score": 9,
-      "score_addon": 29,
-      "price": 304.38,
-      "upside_pct": -1.7,
-      "rsi": 65.5,
+      "score": 10,
+      "score_addon": 28,
+      "price": 302.69,
+      "upside_pct": -1.1,
+      "rsi": 63.3,
       "divergence": "warn",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -10,
-        "prev_score": 19
+        "change": 1,
+        "prev_score": 9
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -16,
-        "prev_score": 45
+        "change": -1,
+        "prev_score": 29
       },
       "uptrend_entry_signal": {
         "active": true,
         "phase": "ongoing",
-        "days_since_divergence": 20,
-        "days_since_trend_start": 18,
-        "gain_since_low_pct": 19.1,
+        "days_since_divergence": 21,
+        "days_since_trend_start": 19,
+        "gain_since_low_pct": 18.4,
         "divergence_date_index": 229
-      },
-      "divergence_invalidated_signal": null,
-      "downtrend_signal": null,
-      "divergence_stop_signal": null,
-      "today_reversal_candle": false,
-      "today_reversal_volume_confirmed": false
-    },
-    {
-      "ticker": "V",
-      "name": "Visa Inc.",
-      "score": 9,
-      "score_addon": 23,
-      "price": 443.11,
-      "upside_pct": 4.4,
-      "rsi": 61.6,
-      "divergence": "neutral",
-      "trigger": "fail",
-      "signal": {
-        "signal": "none",
-        "reasons": [],
-        "change": 3,
-        "prev_score": 6
-      },
-      "signal_addon": {
-        "signal": "none",
-        "reasons": [],
-        "change": 10,
-        "prev_score": 13
-      },
-      "uptrend_entry_signal": {
-        "active": true,
-        "phase": "ongoing",
-        "days_since_divergence": 10,
-        "days_since_trend_start": 6,
-        "gain_since_low_pct": 6.2,
-        "divergence_date_index": 239
       },
       "divergence_invalidated_signal": null,
       "downtrend_signal": null,
@@ -2498,24 +2436,24 @@
     {
       "ticker": "AMT",
       "name": "American Tower Corporation (REI",
-      "score": 4,
-      "score_addon": 25,
-      "price": 196.76,
-      "upside_pct": 10.7,
-      "rsi": 59.0,
+      "score": 6,
+      "score_addon": 24,
+      "price": 195.84,
+      "upside_pct": 11.2,
+      "rsi": 57.0,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -14,
-        "prev_score": 18
+        "change": 2,
+        "prev_score": 4
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": 12,
-        "prev_score": 13
+        "change": -1,
+        "prev_score": 25
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
@@ -2527,24 +2465,53 @@
     {
       "ticker": "FLNC",
       "name": "Fluence Energy, Inc.",
-      "score": 2,
-      "score_addon": 7,
-      "price": 6.04,
-      "upside_pct": 7.0,
-      "rsi": 54.0,
+      "score": 5,
+      "score_addon": 17,
+      "price": 5.81,
+      "upside_pct": 11.2,
+      "rsi": 50.5,
       "divergence": "fail",
       "trigger": "fail",
       "signal": {
         "signal": "none",
         "reasons": [],
-        "change": -17,
-        "prev_score": 19
+        "change": 3,
+        "prev_score": 2
       },
       "signal_addon": {
         "signal": "none",
         "reasons": [],
-        "change": -2,
-        "prev_score": 9
+        "change": 10,
+        "prev_score": 7
+      },
+      "uptrend_entry_signal": null,
+      "divergence_invalidated_signal": null,
+      "downtrend_signal": null,
+      "divergence_stop_signal": null,
+      "today_reversal_candle": false,
+      "today_reversal_volume_confirmed": false
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines",
+      "score": 2,
+      "score_addon": 25,
+      "price": 279.22,
+      "upside_pct": -1.0,
+      "rsi": 58.4,
+      "divergence": "fail",
+      "trigger": "fail",
+      "signal": {
+        "signal": "none",
+        "reasons": [],
+        "change": -16,
+        "prev_score": 18
+      },
+      "signal_addon": {
+        "signal": "none",
+        "reasons": [],
+        "change": -13,
+        "prev_score": 38
       },
       "uptrend_entry_signal": null,
       "divergence_invalidated_signal": null,
